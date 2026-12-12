@@ -1,0 +1,302 @@
+{
+  "fresh": {
+    "conditions": {
+      "interior": {
+        "graph": 32,
+        "graph_abstentions": 0,
+        "graph_correct_answers": 64,
+        "graph_only": 20,
+        "holds": 0,
+        "pairs": 32,
+        "phase4b": 12,
+        "phase4b_abstentions": 0,
+        "phase4b_correct_answers": 38,
+        "phase4b_only": 0,
+        "shortcut": 0,
+        "shortcut_abstentions": 0,
+        "shortcut_correct_answers": 32
+      },
+      "irrelevant": {
+        "graph": 32,
+        "graph_abstentions": 0,
+        "graph_correct_answers": 64,
+        "graph_only": 0,
+        "holds": 32,
+        "pairs": 32,
+        "phase4b": 32,
+        "phase4b_abstentions": 0,
+        "phase4b_correct_answers": 64,
+        "phase4b_only": 0,
+        "shortcut": 32,
+        "shortcut_abstentions": 0,
+        "shortcut_correct_answers": 64
+      },
+      "membership": {
+        "graph": 32,
+        "graph_abstentions": 0,
+        "graph_correct_answers": 64,
+        "graph_only": 32,
+        "holds": 0,
+        "pairs": 32,
+        "phase4b": 0,
+        "phase4b_abstentions": 0,
+        "phase4b_correct_answers": 32,
+        "phase4b_only": 0,
+        "shortcut": 0,
+        "shortcut_abstentions": 0,
+        "shortcut_correct_answers": 32
+      },
+      "rewire": {
+        "graph": 32,
+        "graph_abstentions": 0,
+        "graph_correct_answers": 64,
+        "graph_only": 32,
+        "holds": 0,
+        "pairs": 32,
+        "phase4b": 0,
+        "phase4b_abstentions": 0,
+        "phase4b_correct_answers": 32,
+        "phase4b_only": 0,
+        "shortcut": 0,
+        "shortcut_abstentions": 0,
+        "shortcut_correct_answers": 32
+      }
+    },
+    "policy": "open",
+    "totals": {
+      "graph": 128,
+      "graph_abstentions": 0,
+      "graph_correct_answers": 256,
+      "graph_only": 84,
+      "holds": 32,
+      "pairs": 128,
+      "phase4b": 44,
+      "phase4b_abstentions": 0,
+      "phase4b_correct_answers": 166,
+      "phase4b_only": 0,
+      "shortcut": 32,
+      "shortcut_abstentions": 0,
+      "shortcut_correct_answers": 160
+    }
+  },
+  "geometry": {
+    "cases": 128,
+    "conditions": {
+      "conflict": {
+        "cases": 32,
+        "correct": 32,
+        "unsupported": 0
+      },
+      "consistent": {
+        "cases": 32,
+        "correct": 32,
+        "unsupported": 0
+      },
+      "disconnected": {
+        "cases": 32,
+        "correct": 32,
+        "unsupported": 0
+      },
+      "motion": {
+        "cases": 32,
+        "correct": 32,
+        "unsupported": 0
+      }
+    },
+    "correct": 128
+  },
+  "geometry_sha256": "29c508614eaca9c33c2bbb909141deec95dccde880b09abd4cdedb79b9c7f592",
+  "logic_sha256": "834f7b98b93fa38ae90c5d8c7df0433b79cf4a04355dfb5225bfd0422b33dbd9",
+  "minibench": {
+    "conditions": {
+      "C1": {
+        "graph": 500,
+        "graph_abstentions": 0,
+        "graph_correct_answers": 1000,
+        "holds": 0,
+        "pairs": 500,
+        "shortcut": 500,
+        "shortcut_abstentions": 0,
+        "shortcut_correct_answers": 1000
+      },
+      "C2": {
+        "graph": 500,
+        "graph_abstentions": 0,
+        "graph_correct_answers": 1000,
+        "holds": 0,
+        "pairs": 500,
+        "shortcut": 500,
+        "shortcut_abstentions": 0,
+        "shortcut_correct_answers": 1000
+      },
+      "C4": {
+        "graph": 500,
+        "graph_abstentions": 0,
+        "graph_correct_answers": 1000,
+        "holds": 0,
+        "pairs": 500,
+        "shortcut": 500,
+        "shortcut_abstentions": 0,
+        "shortcut_correct_answers": 1000
+      },
+      "D1": {
+        "graph": 500,
+        "graph_abstentions": 0,
+        "graph_correct_answers": 1000,
+        "holds": 0,
+        "pairs": 500,
+        "shortcut": 500,
+        "shortcut_abstentions": 0,
+        "shortcut_correct_answers": 1000
+      },
+      "D2": {
+        "graph": 500,
+        "graph_abstentions": 0,
+        "graph_correct_answers": 1000,
+        "holds": 0,
+        "pairs": 500,
+        "shortcut": 500,
+        "shortcut_abstentions": 0,
+        "shortcut_correct_answers": 1000
+      },
+      "D3": {
+        "graph": 500,
+        "graph_abstentions": 0,
+        "graph_correct_answers": 1000,
+        "holds": 0,
+        "pairs": 500,
+        "shortcut": 500,
+        "shortcut_abstentions": 0,
+        "shortcut_correct_answers": 1000
+      }
+    },
+    "curriculum_sha256": "ac390874bf76eda7c0c8c6d16e87d2954ac51eabce885818e59e46412bdec7b4",
+    "policy": "minibench",
+    "totals": {
+      "graph": 3000,
+      "graph_abstentions": 0,
+      "graph_correct_answers": 6000,
+      "holds": 0,
+      "pairs": 3000,
+      "shortcut": 3000,
+      "shortcut_abstentions": 0,
+      "shortcut_correct_answers": 6000
+    }
+  },
+  "minibench_overlap": 0,
+  "model_sha256": "da91ab1805a21484ed85dc62001e247e19cc5eb3a167830b13a91f84a92451b9",
+  "regression": {
+    "conditions": {
+      "branch_rewired": {
+        "graph": 48,
+        "graph_abstentions": 0,
+        "graph_correct_answers": 96,
+        "graph_only": 48,
+        "holds": 0,
+        "pairs": 48,
+        "phase4b": 0,
+        "phase4b_abstentions": 0,
+        "phase4b_correct_answers": 48,
+        "phase4b_only": 0,
+        "shortcut": 0,
+        "shortcut_abstentions": 0,
+        "shortcut_correct_answers": 48
+      },
+      "comparison_endpoints": {
+        "graph": 48,
+        "graph_abstentions": 0,
+        "graph_correct_answers": 96,
+        "graph_only": 0,
+        "holds": 0,
+        "pairs": 48,
+        "phase4b": 48,
+        "phase4b_abstentions": 0,
+        "phase4b_correct_answers": 96,
+        "phase4b_only": 0,
+        "shortcut": 48,
+        "shortcut_abstentions": 0,
+        "shortcut_correct_answers": 96
+      },
+      "comparison_interior": {
+        "graph": 48,
+        "graph_abstentions": 0,
+        "graph_correct_answers": 96,
+        "graph_only": 26,
+        "holds": 0,
+        "pairs": 48,
+        "phase4b": 22,
+        "phase4b_abstentions": 0,
+        "phase4b_correct_answers": 56,
+        "phase4b_only": 0,
+        "shortcut": 0,
+        "shortcut_abstentions": 0,
+        "shortcut_correct_answers": 48
+      },
+      "one_word": {
+        "graph": 32,
+        "graph_abstentions": 0,
+        "graph_correct_answers": 64,
+        "graph_only": 32,
+        "holds": 0,
+        "pairs": 32,
+        "phase4b": 0,
+        "phase4b_abstentions": 0,
+        "phase4b_correct_answers": 32,
+        "phase4b_only": 0,
+        "shortcut": 0,
+        "shortcut_abstentions": 0,
+        "shortcut_correct_answers": 32
+      },
+      "property_repeated": {
+        "graph": 48,
+        "graph_abstentions": 0,
+        "graph_correct_answers": 96,
+        "graph_only": 24,
+        "holds": 0,
+        "pairs": 48,
+        "phase4b": 24,
+        "phase4b_abstentions": 0,
+        "phase4b_correct_answers": 72,
+        "phase4b_only": 0,
+        "shortcut": 25,
+        "shortcut_abstentions": 0,
+        "shortcut_correct_answers": 73
+      },
+      "property_unique": {
+        "graph": 48,
+        "graph_abstentions": 0,
+        "graph_correct_answers": 96,
+        "graph_only": 0,
+        "holds": 0,
+        "pairs": 48,
+        "phase4b": 48,
+        "phase4b_abstentions": 0,
+        "phase4b_correct_answers": 96,
+        "phase4b_only": 0,
+        "shortcut": 48,
+        "shortcut_abstentions": 0,
+        "shortcut_correct_answers": 96
+      }
+    },
+    "policy": "open",
+    "totals": {
+      "graph": 272,
+      "graph_abstentions": 0,
+      "graph_correct_answers": 544,
+      "graph_only": 130,
+      "holds": 0,
+      "pairs": 272,
+      "phase4b": 142,
+      "phase4b_abstentions": 0,
+      "phase4b_correct_answers": 400,
+      "phase4b_only": 0,
+      "shortcut": 121,
+      "shortcut_abstentions": 0,
+      "shortcut_correct_answers": 393
+    }
+  },
+  "regression_overlap": 0,
+  "seed": "4f05f29f9a69276a14a06f82c576535d",
+  "seed_sha256": "25e4051d72cba5270ce35416b7c606902aebcbfe01c2282c62461b856e80308d",
+  "unique_fresh_prompts": 256
+}

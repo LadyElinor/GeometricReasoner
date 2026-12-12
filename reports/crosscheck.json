@@ -1,0 +1,32 @@
+{
+  "official_minibench_score": {
+    "abstentions": 0,
+    "flip_pairs": 3000,
+    "hold_pairs": 0,
+    "hold_success_rate": 0.0,
+    "hold_successes": 0,
+    "original_accuracy": 1.0,
+    "original_correct": 3000,
+    "perturbed_accuracy": 1.0,
+    "perturbed_correct": 3000,
+    "spurious_change_rate": 0.0,
+    "spurious_changes": 0,
+    "spurious_flip_rate": 0.0,
+    "spurious_flips": 0,
+    "strict_flip_rate": 1.0,
+    "strict_flips": 3000,
+    "total": 3000
+  },
+  "qsd_fresh": {
+    "answer_events": 256,
+    "disagreements": [],
+    "distinct_prompts": 256
+  },
+  "qsd_regression": {
+    "answer_events": 544,
+    "disagreements": [],
+    "distinct_prompts": 496
+  },
+  "qsd_revision": "97bbd423779f41859f4a05fd47658cad5cb86269",
+  "sophontic_revision": "df9caf53b5a0f43f6fa61e9fd96b1a74fd497b60"
+}

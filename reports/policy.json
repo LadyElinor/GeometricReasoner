@@ -1,0 +1,132 @@
+{
+  "minibench": {
+    "C1": {
+      "conflict": 0,
+      "correct": 1000,
+      "determinate_errors": 0,
+      "pairs": 500,
+      "strict": 500,
+      "unknown": 0,
+      "unsupported": 0
+    },
+    "C2": {
+      "conflict": 0,
+      "correct": 1000,
+      "determinate_errors": 0,
+      "pairs": 500,
+      "strict": 500,
+      "unknown": 0,
+      "unsupported": 0
+    },
+    "C4": {
+      "conflict": 0,
+      "correct": 1000,
+      "determinate_errors": 0,
+      "pairs": 500,
+      "strict": 500,
+      "unknown": 0,
+      "unsupported": 0
+    },
+    "D1": {
+      "conflict": 0,
+      "correct": 1000,
+      "determinate_errors": 0,
+      "pairs": 500,
+      "strict": 500,
+      "unknown": 0,
+      "unsupported": 0
+    },
+    "D2": {
+      "conflict": 0,
+      "correct": 1000,
+      "determinate_errors": 0,
+      "pairs": 500,
+      "strict": 500,
+      "unknown": 0,
+      "unsupported": 0
+    },
+    "D3": {
+      "conflict": 0,
+      "correct": 1000,
+      "determinate_errors": 0,
+      "pairs": 500,
+      "strict": 500,
+      "unknown": 0,
+      "unsupported": 0
+    },
+    "total": {
+      "conflict": 0,
+      "correct": 6000,
+      "determinate_errors": 0,
+      "pairs": 3000,
+      "strict": 3000,
+      "unknown": 0,
+      "unsupported": 0
+    }
+  },
+  "open": {
+    "C1": {
+      "conflict": 0,
+      "correct": 1000,
+      "determinate_errors": 0,
+      "pairs": 500,
+      "strict": 500,
+      "unknown": 0,
+      "unsupported": 0
+    },
+    "C2": {
+      "conflict": 0,
+      "correct": 1000,
+      "determinate_errors": 0,
+      "pairs": 500,
+      "strict": 500,
+      "unknown": 0,
+      "unsupported": 0
+    },
+    "C4": {
+      "conflict": 0,
+      "correct": 1000,
+      "determinate_errors": 0,
+      "pairs": 500,
+      "strict": 500,
+      "unknown": 0,
+      "unsupported": 0
+    },
+    "D1": {
+      "conflict": 0,
+      "correct": 1000,
+      "determinate_errors": 0,
+      "pairs": 500,
+      "strict": 500,
+      "unknown": 0,
+      "unsupported": 0
+    },
+    "D2": {
+      "conflict": 1000,
+      "correct": 0,
+      "determinate_errors": 0,
+      "pairs": 500,
+      "strict": 0,
+      "unknown": 0,
+      "unsupported": 0
+    },
+    "D3": {
+      "conflict": 0,
+      "correct": 1000,
+      "determinate_errors": 0,
+      "pairs": 500,
+      "strict": 500,
+      "unknown": 0,
+      "unsupported": 0
+    },
+    "total": {
+      "conflict": 1000,
+      "correct": 5000,
+      "determinate_errors": 0,
+      "pairs": 3000,
+      "strict": 2500,
+      "unknown": 0,
+      "unsupported": 0
+    }
+  }
+}

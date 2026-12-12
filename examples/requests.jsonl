@@ -1,0 +1,8 @@
+{"prompt":"Every fern is green. Every rose is not green. Fay is a rose. True or false: Fay is green.","investigate":true}
+{"prompt":"Every fern is green. Every rose is not green. Fay is a fern. True or false: Fay is green."}
+{"prompt":"True or false: Fay is green."}
+{"prompt":"Ida is a bird. Every bird is quiet. Ida is a pet. Things that are both birds and pets are not quiet. True or false: Ida is quiet."}
+{"prompt":"Ida is a bird. Every bird is quiet. Ida is a pet. Things that are both birds and pets are not quiet. True or false: Ida is quiet.","policy":"minibench"}
+{"prompt":"Pia is faster than Ben. Ben is faster than Uma. True or false: Uma is faster than Pia."}
+{"from":"pier","to":"boat","edges":[{"from":"boat","to":"pier","delta":["-1/3",2],"unit":"m"}]}
+{"from":"a","to":"b","edges":[{"from":"a","to":"b","delta":[2,0],"unit":"m"},{"from":"a","to":"b","delta":[201,0],"unit":"cm"}]}

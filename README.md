@@ -2,6 +2,10 @@
 
 A small graph model for controlled English deductions and 2D motion. It follows the links from the subject to a claim, checks every deduction and reports which premises matter. The default answers are **True**, **False**, **Unknown** and **Conflict**.
 
+On **128 new pairs of controlled questions**, this model got both answers right on **128 pairs**. Sophontic Phase 4b got 44 and a text shortcut got 32. Across all 64 pairs that changed the starting class or rewired two rules, Phase 4b kept the same answer on both sides. This model followed the changed path each time.
+
+[See the comparison and its limits](docs/results.md) · [Input formats and evidence](docs/guide.md) · [Formal checks in Lean](formal/Local.lean)
+
 ## Run it
 
 Use Python 3.11 or newer from this checkout. The reasoner and its tests need only the standard library.
@@ -10,6 +14,7 @@ Use Python 3.11 or newer from this checkout. The reasoner and its tests need onl
 python -m geometric_reasoner ask --investigate \
   "Every fern is green. Every rose is not green. Fay is a rose. True or false: Fay is green."
 python -m geometric_reasoner locate examples/motion.json
+python -m geometric_reasoner batch < examples/requests.jsonl
 python -m unittest discover
 ```
 
@@ -45,4 +50,23 @@ python -m geometric_reasoner --checkpoint /tmp/fit.json locate examples/motion.j
 
 ## Evaluation
 
-The [evaluation plan](docs/protocol.md) distinguishes known regressions, the original MiniBench archive and new generated cases. Use `python -m bench.evaluate --seed development` for a local development run. The scoring code and examples are separate from the installable package.
+| Task | GeometricReasoner | Sophontic Phase 4b |
+| --- | ---: | ---: |
+| Fresh logic, both answers correct | 128/128 | 44/128 live |
+| Known regression pairs | 272/272 | 142/272 recorded |
+| Original MiniBench with benchmark rules | 3,000/3,000 | 3,000/3,000 published |
+| Separate geometry and motion cases | 128/128 | No comparison |
+
+The default policy reports contradictory evidence on all 500 original D2 pairs, giving **2,500/3,000** on the archive. Explicitly selecting `--policy minibench` gives priority to the two-class rule. The fresh comparison and regression tests use the default policy.
+
+These are synthetic problems in a narrow, known grammar. The results measure a specialized solver. They give no estimate of open-ended language ability.
+
+The [evaluation plan](docs/protocol.md) and [frozen implementation](https://github.com/LadyElinor/GeometricReasoner/commit/1097cca9a09a620106576762cba1a210e64300f6) precede the first use of the committed seed. Reproduce the scores with the saved baseline or inspect a single pair, including both explanations.
+
+```sh
+python -m verification.replay
+python -m verification.replay --show membership --index 0
+python -m verification.replay --show conflict --index 3
+```
+
+[Reproduction instructions](docs/results.md#reproduce-the-run) include live Phase 4b inference, the external curriculum, the original scorer and a separate QSD check of the labels.
