@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geometric-reasoner"
+version = "0.1.0"
+description = "A small trained graph reasoner with checked deductions and exact displacements"
+requires-python = ">=3.11"
+dependencies = []
+readme = "README.md"
+
+[project.scripts]
+geometric-reasoner = "geometric_reasoner.cli:main"
+
+[tool.setuptools]
+packages = ["geometric_reasoner"]
+
+[tool.setuptools.package-data]
+geometric_reasoner = ["checkpoint.json"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "B", "I", "PLW1510", "C408", "RUF007", "FURB167"]

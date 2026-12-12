@@ -1,0 +1,9 @@
+{
+  "from": "station",
+  "to": "park",
+  "edges": [
+    {"from": "station", "to": "bridge", "velocity": [3, 0], "unit": "km/h", "duration": 2, "time_unit": "min"},
+    {"from": "park", "to": "bridge", "delta": [0, -400], "unit": "cm"},
+    {"from": "station", "to": "park", "delta": [100, 4], "unit": "m"}
+  ]
+}
