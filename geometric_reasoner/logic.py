@@ -2,6 +2,7 @@
 
 from hashlib import sha256
 
+from .findings import qualify
 from .graph import evidence, propagate, verify_closure
 from .language import Question, compile_rules, parse
 from .model import Model, default_model
@@ -68,10 +69,13 @@ def solve(
         verify_closure(active, trace)
         return _read(q, trace, policy), trace
 
-    (answer, goals, override, reason), trace = run(rules)
+    readout, trace = run(rules)
+    answer, goals, override, reason = readout
+    finding = qualify(clauses, q, rules, trace, readout, model)
     steps = evidence(trace, goals + override)
     used = sorted({s["premise"] for s in steps if s["premise"]})
     result = {
+        "finding": finding,
         "answer": answer,
         "policy": policy,
         "reason": reason,
@@ -91,14 +95,32 @@ def solve(
         )
     if answer == "Conflict":
         result["inquiry"] = "Resolve the conflicting premises before using the label."
+    if finding["status"] == "Conditional":
+        result["inquiry"] = (
+            "Resolve the disputed evidence or supply an independent derivation."
+        )
     if investigate:
         # Remove the premise across every grounding and recompute from scratch.
         changes = []
+        finding_changes = []
         for line in range(1, len(clauses) + 1):
-            (new, _, _, _), _ = run([r for r in rules if r.line != line])
+            remaining = [r for r in rules if r.line != line]
+            new_readout, new_trace = run(remaining)
+            new = new_readout[0]
+            reduced = qualify(clauses, q, remaining, new_trace, new_readout, model)
+            if (new, reduced["status"]) != (answer, finding["status"]):
+                finding_changes.append(
+                    {
+                        "premise": line,
+                        "text": clauses[line - 1].text,
+                        "without_answer": new,
+                        "without_status": reduced["status"],
+                    }
+                )
             if new != answer:
                 changes.append(
                     {"premise": line, "text": clauses[line - 1].text, "without": new}
                 )
         result["changes_on_removal"] = changes
+        result["finding_changes_on_removal"] = finding_changes
     return result

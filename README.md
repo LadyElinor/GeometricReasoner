@@ -1,6 +1,6 @@
 # GeometricReasoner
 
-A small graph model for controlled English deductions and 2D motion. It follows the links from the subject to a claim, checks every deduction and reports which premises matter. The default answers are **True**, **False**, **Unknown** and **Conflict**.
+A small graph model for controlled English deductions and 2D motion. It follows the links from the subject to a claim, checks every deduction and reports which premises matter. The default answers are **True**, **False**, **Unknown** and **Conflict**. Each logical finding shows whether the answer depends on a disputed premise and gives an independent proof when one exists.
 
 On **128 new pairs of controlled questions**, this model got both answers right on **128 pairs**. Sophontic Phase 4b got 44 and a text shortcut got 32. Across all 64 pairs that changed the starting class or rewired two rules, Phase 4b kept the same answer on both sides. This model followed the changed path each time.
 
