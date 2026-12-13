@@ -1,0 +1,47 @@
+{
+  "archive": "https://www.nasa.gov/history/rogersrep/",
+  "records": {
+    "chart": {
+      "packet": 1, "origin": "Thiokol pre-caucus chart, Jan 27, Vol V p940 upper portion",
+      "page": "v5p940.htm", "family": "teleconference",
+      "facts": ["initial_hold", "-basis_sufficient"], "boundary_F": 53
+    },
+    "notes": {
+      "packet": 2, "origin": "Marshall, Lovingood, lower portion of same sheet, Jan 27. Attachment key pp942–943, Feb 17",
+      "page": "v5p940.htm", "family": "teleconference",
+      "facts": ["oral_go_heard", "marshall_aware"]
+    },
+    "signed": {
+      "packet": 3, "origin": "Thiokol, Kilminster, Jan 27, Vol V p941",
+      "page": "v5p941.htm", "family": "teleconference",
+      "facts": ["written_go_issued", "basis_sufficient", "prediction_inconclusive"]
+    },
+    "narrative": {
+      "packet": 4, "origin": "Commission I, ch V pp82, 108–110, teleconference, fax retrieval by McDonald at Kennedy and management meeting",
+      "page": "v1ch5.htm", "family": "review",
+      "facts": ["initial_hold", "-basis_sufficient", "marshall_aware", "written_go_issued", "written_go_received_ksc", "continuing_dissent", "review_meeting"],
+      "meeting": "1986-01-28T09:00-05:00"
+    },
+    "aldrich": {
+      "packet": 4, "origin": "Aldrich testimony, Vol V pp1019–1020 and 1025–1026, telephone call, chair role and briefing Moore",
+      "page": "v5part2.htm", "family": "hearing",
+      "facts": ["chair_contact", "-dispute_relayed_on_call", "chair_to_final_authority"],
+      "call": "1986-01-27T23:30-05:00"
+    },
+    "operations": {
+      "packet": 4, "origin": "Commission I, ch II, Jan 28 T-9 poll and liftoff",
+      "page": "v1ch2.htm", "family": "review",
+      "facts": ["launch_poll_go", "launched"], "liftoff": "1986-01-28T11:38:00.010-05:00"
+    },
+    "thermal": {
+      "packet": 4, "origin": "Commission I, ch IV finding 6a, estimated right aft field joint cold point",
+      "page": "v1ch4.htm", "family": "review",
+      "facts": [], "estimate_F": 28, "plus_minus_F": 5
+    },
+    "boisjoly": {
+      "packet": 5, "origin": "Boisjoly Feb 13 retrospective notes, Vol IV pp682–684, typed second sheet items 12–16",
+      "page": "v4p684.htm", "family": "participant",
+      "facts": ["continuing_dissent", "four_manager_poll", "-basis_sufficient"]
+    }
+  }
+}

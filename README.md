@@ -6,6 +6,8 @@ On **128 new pairs of controlled questions**, this model got both answers right 
 
 [See the comparison and its limits](docs/results.md) · [Input formats and evidence](docs/guide.md) · [Formal checks in Lean](formal/Local.lean)
 
+[Challenger launch decision](docs/challenger.md) runs a hand-coded historical case with source withdrawals, timed escalation and a reopened finding.
+
 ## Run it
 
 Use Python 3.11 or newer from this checkout. The reasoner and its tests need only the standard library.
