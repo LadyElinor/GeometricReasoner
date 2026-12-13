@@ -1,0 +1,9 @@
+# Prospective adapter-free probe
+
+Freeze the English discovery code before obtaining the new case documents. The event category is its observed lemmatized predicate with argument structure, independent of the evaluation labels. Unique patterns are candidates. A recurrent type requires two different normalized sentence texts. A candidate assertion has a source and a span even when its pattern occurs only once.
+
+Inputs are normalized text, opaque document ID and origin group. The group is provenance metadata for testing overlap. No case labels, domain vocabulary, domain-specific clock rules, speaker roles, case reader or case ontology are supplied. The language parser, dependency features, grammatical condition markers and generic calendar parsing are prior knowledge. The user has already described the case. The evaluator and programmer are the same author.
+
+After freezing, select public records and freeze the reference before inspecting predictions. Use exact reference anchors inside raw source texts to align independently named events. Require the predicate and specified participants at their locations with the right syntactic roles, polarity and modal status. Report missing, partial and exact coverage. Gold anchors are unavailable during inference. Include a later source and remove original sources one group at a time. Recompute links, recurrence, conflicts and inference after removal. Test path endpoints and their connection, timed constraints, unresolved outcomes and reopening separately. Co-occurrence or a gold label never supplies an implication. Count abstentions separately from positive recovery. Do not claim that distinct origin groups establish independence or that linguistic support establishes historical truth.
+
+Use synthetic controls separately for mechanisms absent from the documents. Keep failures and do not edit the frozen extractor after seeing historical predictions.
