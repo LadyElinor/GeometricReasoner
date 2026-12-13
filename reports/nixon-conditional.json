@@ -1,0 +1,948 @@
+{
+  "source_hashes": {
+    "d1": "db708aeb2b8afc16c8d0c7e51dbd300e32c6628298b20a323434c536726f5615",
+    "d2": "d1bb82a465c22bde3bc32a89349891f45d913157cdd519f33c6f2f46f9389439",
+    "d3": "b24181d77393293dccd52578f79d029191ee182aad7e774f26077b8ede0e5951",
+    "d4": "dc032c1297e41582ff49be70437cfb2a65bcc09713bb1739f861a9c536d76e87",
+    "d5": "c15382e1bf5eaadc110b63576cd7b8e3505e47d0173fe8bd1528ca0088c6dd5d",
+    "d6": "572608103ba99fe325ec50ae4d115baa72d45334d6aa13d7b54306f5ba4d8094"
+  },
+  "phases": {
+    "early": {
+      "anchors": 29,
+      "located": 28,
+      "exact": 25,
+      "links": {
+        "request_role": false,
+        "subpoena_to_direction": false,
+        "motion_to_claim": false,
+        "motion_to_denial": false,
+        "oral_and_opinion_denial": true,
+        "order_and_appeal": true,
+        "denial_and_stay": true
+      },
+      "witness_coverage": {
+        "motion_denied": "covered",
+        "presumption_acknowledged": "covered",
+        "delivery_duty_with_return_date": "covered",
+        "conditional_stay": "covered",
+        "timely_appeal": "covered",
+        "affirmance": "covered",
+        "limited_turnover_report": "absent",
+        "copying_report": "absent",
+        "permission_subject_to_condition": "covered"
+      },
+      "dependencies": {
+        "stay_effect": true,
+        "invocation": true
+      },
+      "deadlines": {
+        "delivery_duty": true,
+        "stay_condition": true
+      }
+    },
+    "statement_added": {
+      "anchors": 33,
+      "located": 32,
+      "exact": 29,
+      "links": {
+        "request_role": false,
+        "subpoena_to_direction": false,
+        "motion_to_claim": false,
+        "motion_to_denial": false,
+        "oral_and_opinion_denial": true,
+        "order_and_appeal": true,
+        "denial_and_stay": true
+      },
+      "witness_coverage": {
+        "motion_denied": "covered",
+        "presumption_acknowledged": "covered",
+        "delivery_duty_with_return_date": "covered",
+        "conditional_stay": "covered",
+        "timely_appeal": "covered",
+        "affirmance": "covered",
+        "limited_turnover_report": "covered",
+        "copying_report": "absent",
+        "permission_subject_to_condition": "covered"
+      },
+      "dependencies": {
+        "stay_effect": true,
+        "invocation": true
+      },
+      "deadlines": {
+        "delivery_duty": true,
+        "stay_condition": true
+      }
+    },
+    "testimony_added": {
+      "anchors": 35,
+      "located": 33,
+      "exact": 30,
+      "links": {
+        "request_role": false,
+        "subpoena_to_direction": false,
+        "motion_to_claim": false,
+        "motion_to_denial": false,
+        "oral_and_opinion_denial": true,
+        "order_and_appeal": true,
+        "denial_and_stay": true
+      },
+      "witness_coverage": {
+        "motion_denied": "covered",
+        "presumption_acknowledged": "covered",
+        "delivery_duty_with_return_date": "covered",
+        "conditional_stay": "covered",
+        "timely_appeal": "covered",
+        "affirmance": "covered",
+        "limited_turnover_report": "covered",
+        "copying_report": "absent",
+        "permission_subject_to_condition": "covered"
+      },
+      "dependencies": {
+        "stay_effect": true,
+        "invocation": true
+      },
+      "deadlines": {
+        "delivery_duty": true,
+        "stay_condition": true
+      }
+    },
+    "full": {
+      "anchors": 40,
+      "located": 38,
+      "exact": 32,
+      "links": {
+        "request_role": false,
+        "subpoena_to_direction": false,
+        "motion_to_claim": false,
+        "motion_to_denial": false,
+        "oral_and_opinion_denial": true,
+        "order_and_appeal": true,
+        "denial_and_stay": true,
+        "same_production": false,
+        "later_account_of_denial": true
+      },
+      "witness_coverage": {
+        "motion_denied": "covered",
+        "presumption_acknowledged": "covered",
+        "delivery_duty_with_return_date": "covered",
+        "conditional_stay": "covered",
+        "timely_appeal": "covered",
+        "affirmance": "covered",
+        "limited_turnover_report": "covered",
+        "copying_report": "missed",
+        "permission_subject_to_condition": "covered"
+      },
+      "dependencies": {
+        "stay_effect": true,
+        "invocation": true
+      },
+      "deadlines": {
+        "delivery_duty": true,
+        "stay_condition": true
+      }
+    },
+    "without_opinion": {
+      "anchors": 26,
+      "located": 24,
+      "exact": 19,
+      "links": {
+        "request_role": false,
+        "same_production": false,
+        "later_account_of_denial": true
+      },
+      "witness_coverage": {
+        "motion_denied": "covered",
+        "presumption_acknowledged": "covered",
+        "delivery_duty_with_return_date": "covered",
+        "conditional_stay": "covered",
+        "timely_appeal": "absent",
+        "affirmance": "absent",
+        "limited_turnover_report": "covered",
+        "copying_report": "missed",
+        "permission_subject_to_condition": "absent"
+      },
+      "dependencies": {
+        "stay_effect": true
+      },
+      "deadlines": {
+        "delivery_duty": true,
+        "stay_condition": true
+      }
+    },
+    "without_judicial_accounts": {
+      "anchors": 10,
+      "located": 8,
+      "exact": 8,
+      "links": {},
+      "witness_coverage": {
+        "motion_denied": "covered",
+        "presumption_acknowledged": "absent",
+        "delivery_duty_with_return_date": "absent",
+        "conditional_stay": "absent",
+        "timely_appeal": "absent",
+        "affirmance": "absent",
+        "limited_turnover_report": "covered",
+        "copying_report": "absent",
+        "permission_subject_to_condition": "absent"
+      },
+      "dependencies": {},
+      "deadlines": {}
+    },
+    "without_presidential_sources": {
+      "anchors": 34,
+      "located": 33,
+      "exact": 27,
+      "links": {
+        "request_role": false,
+        "subpoena_to_direction": false,
+        "motion_to_claim": false,
+        "motion_to_denial": false,
+        "oral_and_opinion_denial": true,
+        "order_and_appeal": true,
+        "denial_and_stay": true,
+        "later_account_of_denial": true
+      },
+      "witness_coverage": {
+        "motion_denied": "covered",
+        "presumption_acknowledged": "covered",
+        "delivery_duty_with_return_date": "covered",
+        "conditional_stay": "covered",
+        "timely_appeal": "covered",
+        "affirmance": "covered",
+        "limited_turnover_report": "covered",
+        "copying_report": "missed",
+        "permission_subject_to_condition": "covered"
+      },
+      "dependencies": {
+        "stay_effect": true,
+        "invocation": true
+      },
+      "deadlines": {
+        "delivery_duty": true,
+        "stay_condition": true
+      }
+    }
+  },
+  "repairs": [
+    {
+      "source": "d3",
+      "span": [
+        62719,
+        62760
+      ],
+      "modal": [
+        62722,
+        62725
+      ],
+      "verb": [
+        62754,
+        62760
+      ]
+    }
+  ],
+  "targets": {
+    "delivery_duty": {
+      "id": "d1:9530",
+      "source": "d1",
+      "span": [
+        9130,
+        10131
+      ],
+      "passage": "e4e380d72ecfc22c55b008f92983dad885001d4468fdcba968b85f71e6ecf51a",
+      "predicate": "deliver",
+      "verb": [
+        9530,
+        9537
+      ],
+      "actor": {
+        "name": "president",
+        "head": "president",
+        "span": [
+          9336,
+          9345
+        ],
+        "shape": "PROPN",
+        "canonical": "president"
+      },
+      "object": {
+        "name": "original",
+        "head": "original",
+        "span": [
+          9555,
+          9564
+        ],
+        "shape": "NOUN",
+        "canonical": "original"
+      },
+      "adjuncts": [
+        {
+          "via": "to",
+          "target": {
+            "name": "court",
+            "head": "court",
+            "span": [
+              9545,
+              9550
+            ],
+            "shape": "ORG",
+            "canonical": "court"
+          }
+        }
+      ],
+      "passive": false,
+      "positive": true,
+      "modals": [
+        "shall"
+      ],
+      "times": [
+        {
+          "kind": "deadline",
+          "cue": "on or before",
+          "raw": "May 31, 1974",
+          "date": "1974-05-31",
+          "span": [
+            9318,
+            9330
+          ]
+        },
+        {
+          "kind": "time",
+          "cue": "on",
+          "raw": "April 18, 1974",
+          "date": "1974-04-18",
+          "span": [
+            9508,
+            9522
+          ]
+        }
+      ],
+      "window": {
+        "days": null,
+        "fits": null
+      },
+      "condition": null,
+      "requires": [],
+      "embedded": true,
+      "cutoffs": [
+        {
+          "date": "1974-05-31",
+          "clock": null,
+          "inclusive": true,
+          "span": [
+            9305,
+            9330
+          ]
+        }
+      ],
+      "guards": []
+    },
+    "stay_condition": {
+      "id": "d1:9969",
+      "source": "d1",
+      "span": [
+        9130,
+        10131
+      ],
+      "passage": "e4e380d72ecfc22c55b008f92983dad885001d4468fdcba968b85f71e6ecf51a",
+      "predicate": "initiate",
+      "verb": [
+        9969,
+        9977
+      ],
+      "actor": {
+        "name": "president",
+        "head": "president",
+        "span": [
+          9959,
+          9968
+        ],
+        "shape": "PROPN",
+        "canonical": "president"
+      },
+      "object": {
+        "name": "appellate review",
+        "head": "review",
+        "span": [
+          9978,
+          9994
+        ],
+        "shape": "NOUN",
+        "canonical": "president"
+      },
+      "adjuncts": [],
+      "passive": false,
+      "positive": true,
+      "modals": [
+        "should"
+      ],
+      "times": [
+        {
+          "kind": "time",
+          "cue": "",
+          "raw": "Friday",
+          "date": null,
+          "span": [
+            10037,
+            10043
+          ]
+        },
+        {
+          "kind": "deadline",
+          "cue": "prior to",
+          "raw": "May 24, 1974",
+          "date": "1974-05-24",
+          "span": [
+            10045,
+            10057
+          ]
+        }
+      ],
+      "window": {
+        "days": null,
+        "fits": null
+      },
+      "condition": "should",
+      "requires": [],
+      "embedded": true,
+      "cutoffs": [
+        {
+          "date": "1974-05-24",
+          "clock": "16:00",
+          "inclusive": false,
+          "span": [
+            10016,
+            10057
+          ]
+        }
+      ],
+      "guards": []
+    },
+    "stay_effect": {
+      "id": "d1:10086",
+      "source": "d1",
+      "span": [
+        9130,
+        10131
+      ],
+      "passage": "e4e380d72ecfc22c55b008f92983dad885001d4468fdcba968b85f71e6ecf51a",
+      "predicate": "stay",
+      "verb": [
+        10086,
+        10092
+      ],
+      "actor": null,
+      "object": {
+        "name": "court order",
+        "head": "order",
+        "span": [
+          10063,
+          10076
+        ],
+        "shape": "NOUN",
+        "canonical": "court order"
+      },
+      "adjuncts": [
+        {
+          "via": "pending",
+          "target": {
+            "name": "completion",
+            "head": "completion",
+            "span": [
+              10105,
+              10115
+            ],
+            "shape": "NOUN",
+            "canonical": "completion"
+          }
+        }
+      ],
+      "passive": true,
+      "positive": true,
+      "modals": [
+        "shall"
+      ],
+      "times": [],
+      "window": {
+        "days": null,
+        "fits": null
+      },
+      "condition": null,
+      "requires": [
+        "d1:9969"
+      ],
+      "embedded": true,
+      "cutoffs": [],
+      "guards": [
+        {
+          "operator": "pending",
+          "cue": [
+            10093,
+            10100
+          ],
+          "span": [
+            10093,
+            10130
+          ],
+          "premise": null,
+          "truth": "Unknown",
+          "for": [],
+          "against": [],
+          "separate_origins": false
+        },
+        {
+          "operator": "requires",
+          "cue": [
+            9948,
+            9954
+          ],
+          "span": [
+            9948,
+            10057
+          ],
+          "premise": "d1:9969",
+          "truth": "Unknown",
+          "for": [],
+          "against": [],
+          "separate_origins": false
+        }
+      ]
+    },
+    "invocation_condition": {
+      "id": "d3:62634",
+      "source": "d3",
+      "span": [
+        62619,
+        62812
+      ],
+      "passage": "cc789ba4decf2b30d774aaf6d45ae598431958c4ec45b4432667a7e23c5c01c9",
+      "predicate": "conclude",
+      "verb": [
+        62634,
+        62643
+      ],
+      "actor": {
+        "name": "president",
+        "head": "president",
+        "span": [
+          62624,
+          62633
+        ],
+        "shape": "PROPN",
+        "canonical": "president"
+      },
+      "object": null,
+      "adjuncts": [],
+      "passive": false,
+      "positive": true,
+      "modals": [],
+      "times": [],
+      "window": {
+        "days": null,
+        "fits": null
+      },
+      "condition": "if",
+      "requires": [],
+      "embedded": true,
+      "cutoffs": [],
+      "guards": []
+    },
+    "invocation": {
+      "id": "d3:62754",
+      "source": "d3",
+      "span": [
+        62619,
+        62812
+      ],
+      "passage": "cc789ba4decf2b30d774aaf6d45ae598431958c4ec45b4432667a7e23c5c01c9",
+      "predicate": "invoke",
+      "verb": [
+        62754,
+        62760
+      ],
+      "actor": {
+        "name": "he",
+        "head": "he",
+        "span": [
+          62719,
+          62721
+        ],
+        "shape": "PRON",
+        "canonical": "he"
+      },
+      "object": {
+        "name": "claim",
+        "head": "claim",
+        "span": [
+          62763,
+          62768
+        ],
+        "shape": "NOUN",
+        "canonical": "united states"
+      },
+      "adjuncts": [
+        {
+          "via": "on",
+          "target": {
+            "name": "return",
+            "head": "return",
+            "span": [
+              62789,
+              62795
+            ],
+            "shape": "NOUN",
+            "canonical": "return"
+          }
+        }
+      ],
+      "passive": false,
+      "positive": true,
+      "modals": [
+        "may"
+      ],
+      "times": [],
+      "window": {
+        "days": null,
+        "fits": null
+      },
+      "condition": null,
+      "requires": [
+        "d3:62634"
+      ],
+      "embedded": false,
+      "cutoffs": [],
+      "guards": [
+        {
+          "operator": "requires",
+          "cue": [
+            62619,
+            62621
+          ],
+          "span": [
+            62619,
+            62718
+          ],
+          "premise": "d3:62634",
+          "truth": "Unknown",
+          "for": [],
+          "against": [],
+          "separate_origins": false
+        }
+      ]
+    }
+  },
+  "modal_paths": {
+    "d1:10086": {
+      "interval": null,
+      "mode": "requirement",
+      "positive": true,
+      "scoped": false,
+      "status": "Unknown",
+      "guards": [
+        "Unknown",
+        "Unknown"
+      ],
+      "fits": null,
+      "usable": null
+    },
+    "d2:78570": {
+      "interval": null,
+      "mode": "permission",
+      "positive": true,
+      "scoped": true,
+      "status": "Unknown",
+      "guards": [
+        "Unknown"
+      ],
+      "fits": null,
+      "usable": null
+    },
+    "d2:81040": {
+      "interval": null,
+      "mode": "permission",
+      "positive": true,
+      "scoped": false,
+      "status": "Unknown",
+      "guards": [
+        "Unknown"
+      ],
+      "fits": null,
+      "usable": null
+    },
+    "d3:33032": {
+      "interval": null,
+      "mode": "permission",
+      "positive": true,
+      "scoped": false,
+      "status": "Unknown",
+      "guards": [
+        "Unknown"
+      ],
+      "fits": null,
+      "usable": null
+    },
+    "d3:62754": {
+      "interval": null,
+      "mode": "permission",
+      "positive": true,
+      "scoped": true,
+      "status": "Unknown",
+      "guards": [
+        "Unknown"
+      ],
+      "fits": null,
+      "usable": null
+    },
+    "d6:38529": {
+      "interval": null,
+      "mode": "requirement",
+      "positive": true,
+      "scoped": true,
+      "status": "Unknown",
+      "guards": [
+        "Unknown"
+      ],
+      "fits": null,
+      "usable": null
+    }
+  },
+  "modal_evidence": {
+    "d1:10086": {
+      "source": "d1",
+      "verb": [
+        10086,
+        10092
+      ],
+      "span": [
+        9130,
+        10131
+      ],
+      "guards": [
+        {
+          "operator": "pending",
+          "cue": [
+            10093,
+            10100
+          ],
+          "span": [
+            10093,
+            10130
+          ],
+          "premise": null,
+          "truth": "Unknown",
+          "for": [],
+          "against": [],
+          "separate_origins": false
+        },
+        {
+          "operator": "requires",
+          "cue": [
+            9948,
+            9954
+          ],
+          "span": [
+            9948,
+            10057
+          ],
+          "premise": "d1:9969",
+          "truth": "Unknown",
+          "for": [],
+          "against": [],
+          "separate_origins": false
+        }
+      ]
+    },
+    "d2:78570": {
+      "source": "d2",
+      "verb": [
+        78570,
+        78572
+      ],
+      "span": [
+        78477,
+        78600
+      ],
+      "guards": [
+        {
+          "operator": "requires",
+          "cue": [
+            78481,
+            78483
+          ],
+          "span": [
+            78481,
+            78558
+          ],
+          "premise": "d2:78520",
+          "truth": "Unknown",
+          "for": [],
+          "against": [],
+          "separate_origins": false
+        }
+      ]
+    },
+    "d2:81040": {
+      "source": "d2",
+      "verb": [
+        81040,
+        81044
+      ],
+      "span": [
+        80888,
+        81095
+      ],
+      "guards": [
+        {
+          "operator": "requires",
+          "cue": [
+            80924,
+            80926
+          ],
+          "span": [
+            80924,
+            81031
+          ],
+          "premise": "d2:80964",
+          "truth": "Unknown",
+          "for": [],
+          "against": [],
+          "separate_origins": false
+        }
+      ]
+    },
+    "d3:33032": {
+      "source": "d3",
+      "verb": [
+        33032,
+        33039
+      ],
+      "span": [
+        33000,
+        33117
+      ],
+      "guards": [
+        {
+          "operator": "requires",
+          "cue": [
+            33040,
+            33042
+          ],
+          "span": [
+            33040,
+            33096
+          ],
+          "premise": "d3:33066",
+          "truth": "Unknown",
+          "for": [],
+          "against": [],
+          "separate_origins": false
+        }
+      ]
+    },
+    "d3:62754": {
+      "source": "d3",
+      "verb": [
+        62754,
+        62760
+      ],
+      "span": [
+        62619,
+        62812
+      ],
+      "guards": [
+        {
+          "operator": "requires",
+          "cue": [
+            62619,
+            62621
+          ],
+          "span": [
+            62619,
+            62718
+          ],
+          "premise": "d3:62634",
+          "truth": "Unknown",
+          "for": [],
+          "against": [],
+          "separate_origins": false
+        }
+      ]
+    },
+    "d6:38529": {
+      "source": "d6",
+      "verb": [
+        38529,
+        38533
+      ],
+      "span": [
+        38436,
+        38740
+      ],
+      "guards": [
+        {
+          "operator": "unless",
+          "cue": [
+            38625,
+            38631
+          ],
+          "span": [
+            38625,
+            38739
+          ],
+          "premise": "d6:38653",
+          "truth": "Unknown",
+          "for": [],
+          "against": [],
+          "separate_origins": false
+        }
+      ]
+    }
+  },
+  "alignment_changes": {
+    "stay_condition": {
+      "before": {
+        "missing": [
+          "deadline"
+        ],
+        "event": "d1:9969",
+        "predicate": "initiate",
+        "status": "Unknown"
+      },
+      "after": {
+        "missing": [],
+        "event": "d1:9969",
+        "predicate": "initiate",
+        "status": "Unknown"
+      }
+    },
+    "stay_effect": {
+      "before": {
+        "missing": [
+          "condition"
+        ],
+        "event": "d1:10086",
+        "predicate": "stay",
+        "status": "Unknown"
+      },
+      "after": {
+        "missing": [],
+        "event": "d1:10086",
+        "predicate": "stay",
+        "status": "Unknown"
+      }
+    },
+    "invocation": {
+      "before": {
+        "missing": [
+          "predicate"
+        ]
+      },
+      "after": {
+        "missing": [],
+        "event": "d3:62754",
+        "predicate": "invoke",
+        "status": "Unknown"
+      }
+    }
+  }
+}
