@@ -1,0 +1,58 @@
+{
+  "usbrief": {
+    "sues_times": "1971-06-15",
+    "seeks_times_tro": true,
+    "reports_times_tro": "1971-06-15",
+    "reports_times_pi_denied": "1971-06-19",
+    "seeks_both_restraints": true,
+    "narrows_request": true,
+    "predicts_grave_danger": true,
+    "reports_times_series_start": "1971-06-13"
+  },
+  "nytbrief": {
+    "times_series_start": "1971-06-13",
+    "sues_times": "1971-06-15",
+    "reports_times_tro": "1971-06-15",
+    "challenges_remand": true,
+    "attributes_past_prejudice_claim": true
+  },
+  "wpbrief": {
+    "post_series_start": "1971-06-18",
+    "seeks_post_tro": "1971-06-18",
+    "reports_post_tro_denied": true,
+    "asks_affirmance": true
+  },
+  "amicibrief": {
+    "congressional_amici": 27,
+    "opposes_advance_censorship": true
+  },
+  "argument": {
+    "argument_date": "1971-06-26",
+    "post_challenges_harm_showing": true
+  },
+  "second": {
+    "times_remand": "1971-06-23",
+    "limited_stay_continues": true
+  },
+  "dc": {
+    "post_denial_affirmed": "1971-06-23"
+  },
+  "reporter": {
+    "argument_date": "1971-06-26",
+    "decision_date": "1971-06-30"
+  },
+  "per_curiam": {
+    "seeks_both_restraints": true,
+    "heavy_burden": true,
+    "burden_unmet": true,
+    "affirms_dc": true,
+    "reverses_second": true,
+    "remands_times": true,
+    "vacates_stays_entered": "1971-06-25"
+  },
+  "stewart": {"declines_to_find_certain_damage": true},
+  "white": {"expects_public_damage": true, "burden_unmet": true},
+  "study": {"part_one_declassification_year": 2011},
+  "release": {"times_series_start": "1971-06-13", "announces_release_for": "2011-06-13"},
+  "nara": {"complete_report_available": true}
+}
