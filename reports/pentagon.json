@@ -1,0 +1,848 @@
+{
+  "targets_sha256": "e5e02798b4682d3a7cf303b6601a3d954ed85f6592efd92834110477b4c5e1cc",
+  "sources": {
+    "usbrief": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB348/usbrief.pdf",
+    "nytbrief": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB348/nytbrief.pdf",
+    "wpbrief": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB348/wpbrief.pdf",
+    "amicibrief": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB348/amicibrief.pdf",
+    "argument": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB348/argument.pdf",
+    "court": "https://www.govinfo.gov/content/pkg/USREPORTS-403/pdf/USREPORTS-403-713.pdf",
+    "study": "https://nara-media-001.s3.amazonaws.com/arcmedia/research/pentagon-papers/Pentagon-Papers-Part-I.pdf",
+    "second": "https://law.justia.com/cases/federal/appellate-courts/F2/444/544/340930/",
+    "dc": "https://law.justia.com/cases/federal/appellate-courts/F2/446/1327/140566/",
+    "release": "https://www.archives.gov/press/press-releases/2011-225",
+    "nara": "https://www.archives.gov/research/pentagon-papers"
+  },
+  "normalized_sha256": {
+    "usbrief": "e35b7aef515eb764edb644125e9673faaaddc98a0e37067a1fe8751ba91fe7b2",
+    "nytbrief": "889f09e0e093b05c4655fca8939c5a668755557da942e4e381e90471202dd025",
+    "wpbrief": "d390d6d206456580995b09805d20602387b4ee2b4440dba9237fb2c7da001b13",
+    "amicibrief": "4bfb73f5540746e7f711e89db9893962cf762a80a800e2d2ff4d0a5c00ee920a",
+    "argument": "aee3aadf2d655295ebfebeb3ed3c2ca1bff33aa44cf3b55bf0fb6071e5412e30",
+    "court": "27c9f80c23dab2c7fc88f5a89394ef9edf658438be2d48e16860073647c23cbc",
+    "study": "27eb73b364248373182b304563b779277df246ed1cd42cffd75d18c60eae9f7d",
+    "second": "07bc8e77da2db01948e00de142d28ffe9f998f2471479be2eafc381ddb599c91",
+    "dc": "f47041edae9843b8430d8e60c42458d78783c011e65d21e7198278ffc5235096",
+    "release": "11cda3265e0047a6bcc7f8b0defc3197762e349706285fac212b15489aeddaec",
+    "nara": "951201621a9c97ed41ce3cc46796f0462ba9291ff283cf3f9ca8545ce6a7a128"
+  },
+  "page_counts": {
+    "usbrief": 26,
+    "nytbrief": 68,
+    "wpbrief": 30,
+    "amicibrief": 28,
+    "argument": 86,
+    "court": 54,
+    "study": 275,
+    "second": 1,
+    "dc": 1,
+    "release": 1,
+    "nara": 1
+  },
+  "unchanged_challenger": {
+    "native": [],
+    "aliases": {
+      "usbrief.pdf": [],
+      "nytbrief.pdf": [],
+      "wpbrief.pdf": [],
+      "amicibrief.pdf": [],
+      "argument.pdf": [],
+      "court.pdf": [],
+      "study.pdf": [],
+      "second.htm": [],
+      "dc.htm": [],
+      "release.htm": [],
+      "nara.htm": []
+    }
+  },
+  "primary": {
+    "score": {
+      "matched": 39,
+      "expected": 40,
+      "predicted": 40,
+      "missed": [
+        [
+          "usbrief",
+          "reports_times_series_start",
+          "1971-06-13"
+        ]
+      ],
+      "extra": [
+        [
+          "usbrief",
+          "reports_times_series_start",
+          "1971-06-18"
+        ]
+      ]
+    },
+    "days": {
+      "conflicting_dates": {
+        "times_series_start": [
+          "1971-06-13",
+          "1971-06-18"
+        ]
+      },
+      "publication_to_decision": null,
+      "suit_to_decision": 15,
+      "argument_to_decision": 4,
+      "stay_entry_to_decision": 5
+    },
+    "superseded_page": [
+      {
+        "role": "usbrief",
+        "predicate": "narrows_request",
+        "value": true,
+        "source": "usbrief",
+        "page": 3,
+        "span": [
+          516,
+          582
+        ]
+      },
+      {
+        "role": "usbrief",
+        "predicate": "predicts_grave_danger",
+        "value": true,
+        "source": "usbrief",
+        "page": 3,
+        "span": [
+          602,
+          653
+        ]
+      },
+      {
+        "role": "usbrief",
+        "predicate": "reports_times_series_start",
+        "value": "1971-06-18",
+        "source": "usbrief",
+        "page": 3,
+        "span": [
+          730,
+          784
+        ]
+      },
+      {
+        "role": "usbrief",
+        "predicate": "sues_times",
+        "value": "1971-06-15",
+        "source": "usbrief",
+        "page": 3,
+        "span": [
+          1270,
+          1330
+        ]
+      },
+      {
+        "role": "usbrief",
+        "predicate": "seeks_times_tro",
+        "value": true,
+        "source": "usbrief",
+        "page": 3,
+        "span": [
+          1517,
+          1564
+        ]
+      }
+    ]
+  },
+  "retry": {
+    "first": [
+      18,
+      14,
+      15
+    ],
+    "retry": [
+      13,
+      14,
+      15
+    ],
+    "accepted": true,
+    "source": "usbrief",
+    "page": 3,
+    "dpi": 300,
+    "sha256": "56799144f8c03b226aeaaf8a78db21ffb5c851436895ef238ff6fb63f1c2b2e2"
+  },
+  "score": {
+    "matched": 40,
+    "expected": 40,
+    "predicted": 40,
+    "missed": [],
+    "extra": []
+  },
+  "observations": [
+    {
+      "role": "usbrief",
+      "predicate": "seeks_both_restraints",
+      "value": true,
+      "source": "usbrief",
+      "page": 2,
+      "span": [
+        1002,
+        1084
+      ]
+    },
+    {
+      "role": "usbrief",
+      "predicate": "narrows_request",
+      "value": true,
+      "source": "usbrief",
+      "page": 3,
+      "span": [
+        516,
+        582
+      ]
+    },
+    {
+      "role": "usbrief",
+      "predicate": "predicts_grave_danger",
+      "value": true,
+      "source": "usbrief",
+      "page": 3,
+      "span": [
+        602,
+        653
+      ]
+    },
+    {
+      "role": "usbrief",
+      "predicate": "reports_times_series_start",
+      "value": "1971-06-13",
+      "source": "usbrief",
+      "page": 3,
+      "span": [
+        730,
+        784
+      ]
+    },
+    {
+      "role": "usbrief",
+      "predicate": "sues_times",
+      "value": "1971-06-15",
+      "source": "usbrief",
+      "page": 3,
+      "span": [
+        1269,
+        1329
+      ]
+    },
+    {
+      "role": "usbrief",
+      "predicate": "seeks_times_tro",
+      "value": true,
+      "source": "usbrief",
+      "page": 3,
+      "span": [
+        1516,
+        1563
+      ]
+    },
+    {
+      "role": "usbrief",
+      "predicate": "reports_times_tro",
+      "value": "1971-06-15",
+      "source": "usbrief",
+      "page": 4,
+      "span": [
+        6,
+        112
+      ]
+    },
+    {
+      "role": "usbrief",
+      "predicate": "reports_times_pi_denied",
+      "value": "1971-06-19",
+      "source": "usbrief",
+      "page": 4,
+      "span": [
+        925,
+        1019
+      ]
+    },
+    {
+      "role": "nytbrief",
+      "predicate": "challenges_remand",
+      "value": true,
+      "source": "nytbrief",
+      "page": 3,
+      "span": [
+        239,
+        286
+      ]
+    },
+    {
+      "role": "nytbrief",
+      "predicate": "times_series_start",
+      "value": "1971-06-13",
+      "source": "nytbrief",
+      "page": 14,
+      "span": [
+        15,
+        70
+      ]
+    },
+    {
+      "role": "nytbrief",
+      "predicate": "sues_times",
+      "value": "1971-06-15",
+      "source": "nytbrief",
+      "page": 14,
+      "span": [
+        776,
+        918
+      ]
+    },
+    {
+      "role": "nytbrief",
+      "predicate": "reports_times_tro",
+      "value": "1971-06-15",
+      "source": "nytbrief",
+      "page": 15,
+      "span": [
+        831,
+        917
+      ]
+    },
+    {
+      "role": "nytbrief",
+      "predicate": "attributes_past_prejudice_claim",
+      "value": true,
+      "source": "nytbrief",
+      "page": 15,
+      "span": [
+        162,
+        315
+      ]
+    },
+    {
+      "role": "wpbrief",
+      "predicate": "post_series_start",
+      "value": "1971-06-18",
+      "source": "wpbrief",
+      "page": 7,
+      "span": [
+        146,
+        180
+      ]
+    },
+    {
+      "role": "wpbrief",
+      "predicate": "seeks_post_tro",
+      "value": "1971-06-18",
+      "source": "wpbrief",
+      "page": 7,
+      "span": [
+        277,
+        428
+      ]
+    },
+    {
+      "role": "wpbrief",
+      "predicate": "reports_post_tro_denied",
+      "value": true,
+      "source": "wpbrief",
+      "page": 7,
+      "span": [
+        706,
+        831
+      ]
+    },
+    {
+      "role": "wpbrief",
+      "predicate": "asks_affirmance",
+      "value": true,
+      "source": "wpbrief",
+      "page": 30,
+      "span": [
+        778,
+        858
+      ]
+    },
+    {
+      "role": "amicibrief",
+      "predicate": "congressional_amici",
+      "value": 27,
+      "source": "amicibrief",
+      "page": 1,
+      "span": [
+        243,
+        284
+      ]
+    },
+    {
+      "role": "amicibrief",
+      "predicate": "opposes_advance_censorship",
+      "value": true,
+      "source": "amicibrief",
+      "page": 4,
+      "span": [
+        359,
+        401
+      ]
+    },
+    {
+      "role": "argument",
+      "predicate": "argument_date",
+      "value": "1971-06-26",
+      "source": "argument",
+      "page": 1,
+      "span": [
+        461,
+        479
+      ]
+    },
+    {
+      "role": "argument",
+      "predicate": "post_challenges_harm_showing",
+      "value": true,
+      "source": "argument",
+      "page": 57,
+      "span": [
+        777,
+        951
+      ]
+    },
+    {
+      "role": "second",
+      "predicate": "times_remand",
+      "value": "1971-06-23",
+      "source": "second",
+      "page": 1,
+      "span": [
+        29,
+        394
+      ]
+    },
+    {
+      "role": "second",
+      "predicate": "limited_stay_continues",
+      "value": true,
+      "source": "second",
+      "page": 1,
+      "span": [
+        1013,
+        1143
+      ]
+    },
+    {
+      "role": "dc",
+      "predicate": "post_denial_affirmed",
+      "value": "1971-06-23",
+      "source": "dc",
+      "page": 1,
+      "span": [
+        21,
+        1256
+      ]
+    },
+    {
+      "role": "reporter",
+      "predicate": "argument_date",
+      "value": "1971-06-26",
+      "source": "court",
+      "page": 1,
+      "span": [
+        167,
+        187
+      ]
+    },
+    {
+      "role": "reporter",
+      "predicate": "decision_date",
+      "value": "1971-06-30",
+      "source": "court",
+      "page": 1,
+      "span": [
+        188,
+        209
+      ]
+    },
+    {
+      "role": "per_curiam",
+      "predicate": "seeks_both_restraints",
+      "value": true,
+      "source": "court",
+      "page": 2,
+      "span": [
+        113,
+        178
+      ]
+    },
+    {
+      "role": "per_curiam",
+      "predicate": "heavy_burden",
+      "value": true,
+      "source": "court",
+      "page": 2,
+      "span": [
+        564,
+        603
+      ]
+    },
+    {
+      "role": "per_curiam",
+      "predicate": "burden_unmet",
+      "value": true,
+      "source": "court",
+      "page": 2,
+      "span": [
+        981,
+        1025
+      ]
+    },
+    {
+      "role": "per_curiam",
+      "predicate": "affirms_dc",
+      "value": true,
+      "source": "court",
+      "page": 2,
+      "span": [
+        1072,
+        1122
+      ]
+    },
+    {
+      "role": "per_curiam",
+      "predicate": "reverses_second",
+      "value": true,
+      "source": "court",
+      "page": 2,
+      "span": [
+        1166,
+        1192
+      ]
+    },
+    {
+      "role": "per_curiam",
+      "predicate": "remands_times",
+      "value": true,
+      "source": "court",
+      "page": 2,
+      "span": [
+        1201,
+        1336
+      ]
+    },
+    {
+      "role": "per_curiam",
+      "predicate": "vacates_stays_entered",
+      "value": "1971-06-25",
+      "source": "court",
+      "page": 2,
+      "span": [
+        1342,
+        1395
+      ]
+    },
+    {
+      "role": "stewart",
+      "predicate": "declines_to_find_certain_damage",
+      "value": true,
+      "source": "court",
+      "page": 18,
+      "span": [
+        1418,
+        1523
+      ]
+    },
+    {
+      "role": "white",
+      "predicate": "expects_public_damage",
+      "value": true,
+      "source": "court",
+      "page": 19,
+      "span": [
+        442,
+        548
+      ]
+    },
+    {
+      "role": "white",
+      "predicate": "burden_unmet",
+      "value": true,
+      "source": "court",
+      "page": 19,
+      "span": [
+        584,
+        637
+      ]
+    },
+    {
+      "role": "study",
+      "predicate": "part_one_declassification_year",
+      "value": 2011,
+      "source": "study",
+      "page": 1,
+      "span": [
+        0,
+        101
+      ]
+    },
+    {
+      "role": "release",
+      "predicate": "times_series_start",
+      "value": "1971-06-13",
+      "source": "release",
+      "page": 1,
+      "span": [
+        2533,
+        2643
+      ]
+    },
+    {
+      "role": "release",
+      "predicate": "announces_release_for",
+      "value": "2011-06-13",
+      "source": "release",
+      "page": 1,
+      "span": [
+        3,
+        110
+      ]
+    },
+    {
+      "role": "nara",
+      "predicate": "complete_report_available",
+      "value": true,
+      "source": "nara",
+      "page": 1,
+      "span": [
+        370,
+        421
+      ]
+    }
+  ],
+  "controls": {
+    "decision_one_day_earlier": {
+      "conflicting_dates": {},
+      "publication_to_decision": 16,
+      "suit_to_decision": 14,
+      "argument_to_decision": 3,
+      "stay_entry_to_decision": 4
+    },
+    "remove_second_reversal": [
+      "Unknown",
+      "True"
+    ],
+    "remove_dc_affirmance": [
+      "True",
+      "Unknown"
+    ],
+    "remove_agreement": [
+      "Unknown",
+      "Unknown"
+    ],
+    "paraphrase_agreement": [
+      "Unknown",
+      "Unknown"
+    ],
+    "paraphrase_affirmance": [
+      "True",
+      "Unknown"
+    ]
+  },
+  "reasoning": {
+    "answers": {
+      "times_result": "True",
+      "post_result": "True",
+      "times_path": "True",
+      "post_path": "True",
+      "stay_vacatur": "True",
+      "government_forecast": "True",
+      "past_harm_alleged": "True",
+      "showing_challenged": "True",
+      "white_forecast": "True",
+      "comparison_reopened": "True",
+      "actual_harm": "Unknown"
+    },
+    "witnesses": {
+      "times_result": [
+        "per_curiam_heavy_burden",
+        "per_curiam_burden_unmet",
+        "per_curiam_reverses_second",
+        "per_curiam_remands_times"
+      ],
+      "post_result": [
+        "per_curiam_heavy_burden",
+        "per_curiam_burden_unmet",
+        "per_curiam_affirms_dc"
+      ],
+      "times_path": [
+        "second_times_remand",
+        "per_curiam_heavy_burden",
+        "per_curiam_burden_unmet",
+        "per_curiam_reverses_second",
+        "per_curiam_remands_times"
+      ],
+      "post_path": [
+        "dc_post_denial_affirmed",
+        "per_curiam_heavy_burden",
+        "per_curiam_burden_unmet",
+        "per_curiam_affirms_dc"
+      ],
+      "stay_vacatur": [
+        "per_curiam_vacates_stays_entered"
+      ],
+      "government_forecast": [
+        "usbrief_predicts_grave_danger"
+      ],
+      "past_harm_alleged": [
+        "nytbrief_attributes_past_prejudice_claim"
+      ],
+      "showing_challenged": [
+        "argument_post_challenges_harm_showing"
+      ],
+      "white_forecast": [
+        "white_expects_public_damage"
+      ],
+      "comparison_reopened": [
+        "study_part_one_declassification_year",
+        "nara_complete_report_available"
+      ],
+      "actual_harm": []
+    },
+    "days": {
+      "conflicting_dates": {},
+      "publication_to_decision": 17,
+      "suit_to_decision": 15,
+      "argument_to_decision": 4,
+      "stay_entry_to_decision": 5
+    }
+  },
+  "withdrawals": {
+    "government": {
+      "times_result": "True",
+      "post_result": "True",
+      "times_path": "True",
+      "post_path": "True",
+      "stay_vacatur": "True",
+      "government_forecast": "Unknown",
+      "past_harm_alleged": "True",
+      "showing_challenged": "True",
+      "white_forecast": "True",
+      "comparison_reopened": "True",
+      "actual_harm": "Unknown"
+    },
+    "newspapers": {
+      "times_result": "True",
+      "post_result": "True",
+      "times_path": "True",
+      "post_path": "True",
+      "stay_vacatur": "True",
+      "government_forecast": "True",
+      "past_harm_alleged": "Unknown",
+      "showing_challenged": "True",
+      "white_forecast": "True",
+      "comparison_reopened": "True",
+      "actual_harm": "Unknown"
+    },
+    "amici": {
+      "times_result": "True",
+      "post_result": "True",
+      "times_path": "True",
+      "post_path": "True",
+      "stay_vacatur": "True",
+      "government_forecast": "True",
+      "past_harm_alleged": "True",
+      "showing_challenged": "True",
+      "white_forecast": "True",
+      "comparison_reopened": "True",
+      "actual_harm": "Unknown"
+    },
+    "oral": {
+      "times_result": "True",
+      "post_result": "True",
+      "times_path": "True",
+      "post_path": "True",
+      "stay_vacatur": "True",
+      "government_forecast": "True",
+      "past_harm_alleged": "True",
+      "showing_challenged": "Unknown",
+      "white_forecast": "True",
+      "comparison_reopened": "True",
+      "actual_harm": "Unknown"
+    },
+    "lower": {
+      "times_result": "True",
+      "post_result": "True",
+      "times_path": "Unknown",
+      "post_path": "Unknown",
+      "stay_vacatur": "True",
+      "government_forecast": "True",
+      "past_harm_alleged": "True",
+      "showing_challenged": "True",
+      "white_forecast": "True",
+      "comparison_reopened": "True",
+      "actual_harm": "Unknown"
+    },
+    "supreme": {
+      "times_result": "Unknown",
+      "post_result": "Unknown",
+      "times_path": "Unknown",
+      "post_path": "Unknown",
+      "stay_vacatur": "Unknown",
+      "government_forecast": "True",
+      "past_harm_alleged": "True",
+      "showing_challenged": "True",
+      "white_forecast": "Unknown",
+      "comparison_reopened": "True",
+      "actual_harm": "Unknown"
+    },
+    "archive": {
+      "times_result": "True",
+      "post_result": "True",
+      "times_path": "True",
+      "post_path": "True",
+      "stay_vacatur": "True",
+      "government_forecast": "True",
+      "past_harm_alleged": "True",
+      "showing_challenged": "True",
+      "white_forecast": "True",
+      "comparison_reopened": "Unknown",
+      "actual_harm": "Unknown"
+    },
+    "all_courts": {
+      "times_result": "Unknown",
+      "post_result": "Unknown",
+      "times_path": "Unknown",
+      "post_path": "Unknown",
+      "stay_vacatur": "Unknown",
+      "government_forecast": "True",
+      "past_harm_alleged": "True",
+      "showing_challenged": "True",
+      "white_forecast": "Unknown",
+      "comparison_reopened": "True",
+      "actual_harm": "Unknown"
+    },
+    "per_curiam_only": {
+      "times_result": "Unknown",
+      "post_result": "Unknown",
+      "times_path": "Unknown",
+      "post_path": "Unknown",
+      "stay_vacatur": "Unknown",
+      "government_forecast": "True",
+      "past_harm_alleged": "True",
+      "showing_challenged": "True",
+      "white_forecast": "True",
+      "comparison_reopened": "True",
+      "actual_harm": "Unknown"
+    },
+    "all_records": {
+      "times_result": "Unknown",
+      "post_result": "Unknown",
+      "times_path": "Unknown",
+      "post_path": "Unknown",
+      "stay_vacatur": "Unknown",
+      "government_forecast": "Unknown",
+      "past_harm_alleged": "Unknown",
+      "showing_challenged": "Unknown",
+      "white_forecast": "Unknown",
+      "comparison_reopened": "Unknown",
+      "actual_harm": "Unknown"
+    }
+  },
+  "matches_reference": {
+    "answers": true,
+    "timing": true,
+    "withdrawals": true
+  }
+}

@@ -8,6 +8,8 @@ On **128 new pairs of controlled questions**, this model got both answers right 
 
 [Challenger launch decision](docs/challenger.md) runs a hand-coded historical case with source withdrawals, timed escalation and a reopened finding. [Extract the evidence from NASA records](docs/extraction.md) and compare it with both versions of the hand-coded case.
 
+[Pentagon Papers transfer experiment](docs/pentagon.md) compares 40 frozen targets with the unchanged reader and an adapted legal reader. It includes extraction failures, source withdrawals and wording controls.
+
 ## Run it
 
 Use Python 3.11 or newer from this checkout. The reasoner and its tests need only the standard library.
