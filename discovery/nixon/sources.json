@@ -1,0 +1,52 @@
+[
+  {
+    "id": "d1",
+    "origin": "o1",
+    "url": "https://law.justia.com/cases/federal/district-courts/FSupp/377/1326/2343516/",
+    "file": "0.html",
+    "body": [
+      "<p>SIRICA, District Judge.",
+      "NOTES</strong>"
+    ],
+    "sha256": "db708aeb2b8afc16c8d0c7e51dbd300e32c6628298b20a323434c536726f5615"
+  },
+  {
+    "id": "d2",
+    "origin": "o2",
+    "url": "https://www.supremecourt.gov/pdfs/transcripts/1973/73-1766_73-1834_07-08-1974.pdf",
+    "file": "1.pdf",
+    "sha256": "d1bb82a465c22bde3bc32a89349891f45d913157cdd519f33c6f2f46f9389439"
+  },
+  {
+    "id": "d3",
+    "origin": "o3",
+    "url": "https://www.govinfo.gov/content/pkg/USREPORTS-418/pdf/USREPORTS-418-683.pdf",
+    "file": "2.pdf",
+    "sha256": "b24181d77393293dccd52578f79d029191ee182aad7e774f26077b8ede0e5951"
+  },
+  {
+    "id": "d4",
+    "origin": "o4",
+    "url": "https://www.presidency.ucsb.edu/documents/statement-announcing-availability-additional-transcripts-presidential-tape-recordings",
+    "file": "3.html",
+    "body": [
+      "<div class=\"field-docs-start-date-time\">",
+      "<div class=\"field-prez-document-citation\">"
+    ],
+    "sha256": "dc032c1297e41582ff49be70437cfb2a65bcc09713bb1739f861a9c536d76e87"
+  },
+  {
+    "id": "d5",
+    "origin": "o4",
+    "url": "https://nara-media-001.s3.amazonaws.com/arcmedia/research/nixon-grand-jury/9-16a/9-16a-testimony-nixon-6-23-1975-Part1.pdf",
+    "file": "6.pdf",
+    "sha256": "c15382e1bf5eaadc110b63576cd7b8e3505e47d0173fe8bd1528ca0088c6dd5d"
+  },
+  {
+    "id": "d6",
+    "origin": "o6",
+    "url": "https://www.govinfo.gov/content/pkg/USREPORTS-435/pdf/USREPORTS-435-589.pdf",
+    "file": "5.pdf",
+    "sha256": "572608103ba99fe325ec50ae4d115baa72d45334d6aa13d7b54306f5ba4d8094"
+  }
+]

@@ -1,0 +1,265 @@
+{
+  "request": {
+    "source": "d1",
+    "verb": 259,
+    "actor": 250,
+    "object": 269,
+    "date": "1974-04-16"
+  },
+  "issue_order": {
+    "source": "d1",
+    "verb": 990,
+    "actor": 965,
+    "object": null,
+    "date": "1974-04-18"
+  },
+  "motion": {
+    "source": "d1",
+    "verb": 1158,
+    "actor": 1148,
+    "object": 1189
+  },
+  "contest_authority": {
+    "source": "d1",
+    "verb": 2021,
+    "actor": 2011,
+    "object": null
+  },
+  "power": {
+    "source": "d1",
+    "verb": 2982,
+    "actor": 2971,
+    "object": 2992
+  },
+  "deny_order": {
+    "source": "d1",
+    "verb": 9266,
+    "actor": null,
+    "object": 9222
+  },
+  "delivery_duty": {
+    "source": "d1",
+    "verb": 9530,
+    "actor": 9336,
+    "object": 9555,
+    "modal": "shall",
+    "deadline": "1974-05-31"
+  },
+  "stay_condition": {
+    "source": "d1",
+    "verb": 9969,
+    "actor": 9959,
+    "object": 9988,
+    "modal": "should",
+    "deadline": "1974-05-24"
+  },
+  "stay_effect": {
+    "source": "d1",
+    "verb": 10086,
+    "actor": null,
+    "object": 10071,
+    "modal": "shall",
+    "requires": "stay_condition"
+  },
+  "oral_request": {
+    "source": "d2",
+    "verb": 4639,
+    "actor": 4595,
+    "object": null,
+    "via": "subpoena"
+  },
+  "oral_issue": {
+    "source": "d2",
+    "verb": 4733,
+    "actor": 4727,
+    "object": 4745
+  },
+  "oral_release": {
+    "source": "d2",
+    "verb": 5180,
+    "actor": 5170,
+    "object": null
+  },
+  "oral_denial": {
+    "source": "d2",
+    "verb": 8865,
+    "actor": 8859,
+    "object": 8876
+  },
+  "direct": {
+    "source": "d3",
+    "verb": 8172,
+    "actor": 8163,
+    "object": 8185
+  },
+  "rejection": {
+    "source": "d3",
+    "verb": 8309,
+    "actor": 8303,
+    "object": 8334
+  },
+  "issue": {
+    "source": "d3",
+    "verb": 11795,
+    "actor": 11873,
+    "object": 11770
+  },
+  "filed": {
+    "source": "d3",
+    "verb": 12542,
+    "actor": 12534,
+    "object": 12577,
+    "date": "1974-05-01"
+  },
+  "denial": {
+    "source": "d3",
+    "verb": 12978,
+    "actor": 12972,
+    "object": 12989,
+    "date": "1974-05-20"
+  },
+  "stay": {
+    "source": "d3",
+    "verb": 15374,
+    "actor": 15368,
+    "object": 15385
+  },
+  "appeal": {
+    "source": "d3",
+    "verb": 15622,
+    "actor": 15612,
+    "object": 15637,
+    "date": "1974-05-24"
+  },
+  "yield": {
+    "source": "d3",
+    "verb": 62426,
+    "actor": 62398,
+    "object": null,
+    "via": "need",
+    "modal": "must"
+  },
+  "affirm": {
+    "source": "d3",
+    "verb": 63614,
+    "actor": 63611,
+    "object": 63625
+  },
+  "mandate": {
+    "source": "d3",
+    "verb": 67740,
+    "actor": 67726,
+    "object": null,
+    "modal": "shall"
+  },
+  "turnover": {
+    "source": "d4",
+    "verb": 218,
+    "actor": 206,
+    "object": 234
+  },
+  "review": {
+    "source": "d4",
+    "verb": 683,
+    "actor": 681,
+    "object": 702
+  },
+  "no_notice": {
+    "source": "d4",
+    "verb": 939,
+    "actor": 929,
+    "object": 949,
+    "negative": true
+  },
+  "analysis_order": {
+    "source": "d4",
+    "verb": 1522,
+    "actor": 1515,
+    "object": 1533
+  },
+  "resisted": {
+    "source": "d5",
+    "verb": 11165,
+    "actor": 11158,
+    "object": null,
+    "via": "courts"
+  },
+  "missing_papers": {
+    "source": "d5",
+    "verb": 14332,
+    "actor": 14318,
+    "object": 14349,
+    "negative": true
+  },
+  "later_issue": {
+    "source": "d6",
+    "verb": 7576,
+    "actor": 7546,
+    "object": 7592,
+    "date": "1974-04-18"
+  },
+  "later_denial": {
+    "source": "d6",
+    "verb": 7767,
+    "actor": 7761,
+    "object": 7787
+  },
+  "later_turnover": {
+    "source": "d6",
+    "verb": 8047,
+    "actor": null,
+    "object": 8036
+  },
+  "copying": {
+    "source": "d6",
+    "verb": 10135,
+    "actor": 10129,
+    "object": 10157
+  },
+  "admission": {
+    "source": "d6",
+    "verb": 10932,
+    "actor": null,
+    "object": 10921,
+    "via": "evidence"
+  },
+  "formal_claim": {
+    "source": "d1",
+    "verb": 1223,
+    "actor": 1217,
+    "object": 1241
+  },
+  "presumption": {
+    "source": "d1",
+    "verb": 5566,
+    "actor": 5560,
+    "object": null
+  },
+  "privilege_claim": {
+    "source": "d3",
+    "verb": 12642,
+    "actor": 12666,
+    "object": 12631
+  },
+  "invocation_condition": {
+    "source": "d3",
+    "verb": 62634,
+    "actor": 62624,
+    "object": null
+  },
+  "invocation": {
+    "source": "d3",
+    "verb": 62754,
+    "actor": 62719,
+    "object": 62763,
+    "modal": "may",
+    "requires": "invocation_condition"
+  },
+  "excision": {
+    "source": "d3",
+    "verb": 64601,
+    "actor": null,
+    "object": 64584,
+    "modal": "must"
+  }
+}

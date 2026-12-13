@@ -1,0 +1,33 @@
+{
+  "links": {
+    "request_role": ["request.actor", "oral_request.actor"],
+    "subpoena_to_direction": ["issue.object", "direct.actor"],
+    "motion_to_claim": ["filed.object", "privilege_claim.object"],
+    "motion_to_denial": ["filed.object", "denial.object"],
+    "oral_and_opinion_denial": ["oral_denial.actor", "denial.actor"],
+    "order_and_appeal": ["delivery_duty.actor", "appeal.actor"],
+    "denial_and_stay": ["denial.actor", "stay.actor"],
+    "same_production": ["turnover.object", "later_turnover.object"],
+    "later_account_of_denial": ["oral_denial.actor", "later_denial.actor"]
+  },
+  "questions": {
+    "motion_denied": [["deny_order"], ["oral_denial"], ["denial"], ["later_denial"]],
+    "presumption_acknowledged": [["presumption"]],
+    "delivery_duty_with_return_date": [["delivery_duty"]],
+    "conditional_stay": [["stay_condition", "stay_effect"]],
+    "timely_appeal": [["appeal"]],
+    "affirmance": [["affirm"]],
+    "limited_turnover_report": [["turnover"], ["later_turnover"]],
+    "copying_report": [["copying"]],
+    "permission_subject_to_condition": [["invocation_condition", "invocation"]]
+  },
+  "phases": {
+    "early": ["d1","d2","d3"],
+    "statement_added": ["d1","d2","d3","d4"],
+    "testimony_added": ["d1","d2","d3","d4","d5"],
+    "full": ["d1","d2","d3","d4","d5","d6"],
+    "without_opinion": ["d1","d2","d4","d5","d6"],
+    "without_judicial_accounts": ["d2","d4","d5"],
+    "without_presidential_sources": ["d1","d2","d3","d6"]
+  }
+}
