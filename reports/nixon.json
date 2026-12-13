@@ -1,0 +1,464 @@
+{
+  "phases": {
+    "early": {
+      "anchors": 29,
+      "located": 27,
+      "exact": 22,
+      "links": {
+        "request_role": false,
+        "subpoena_to_direction": false,
+        "motion_to_claim": false,
+        "motion_to_denial": false,
+        "oral_and_opinion_denial": true,
+        "order_and_appeal": true,
+        "denial_and_stay": true
+      },
+      "witness_coverage": {
+        "motion_denied": "covered",
+        "presumption_acknowledged": "covered",
+        "delivery_duty_with_return_date": "covered",
+        "conditional_stay": "missed",
+        "timely_appeal": "covered",
+        "affirmance": "covered",
+        "limited_turnover_report": "absent",
+        "copying_report": "absent",
+        "permission_subject_to_condition": "missed"
+      }
+    },
+    "statement_added": {
+      "anchors": 33,
+      "located": 31,
+      "exact": 26,
+      "links": {
+        "request_role": false,
+        "subpoena_to_direction": false,
+        "motion_to_claim": false,
+        "motion_to_denial": false,
+        "oral_and_opinion_denial": true,
+        "order_and_appeal": true,
+        "denial_and_stay": true
+      },
+      "witness_coverage": {
+        "motion_denied": "covered",
+        "presumption_acknowledged": "covered",
+        "delivery_duty_with_return_date": "covered",
+        "conditional_stay": "missed",
+        "timely_appeal": "covered",
+        "affirmance": "covered",
+        "limited_turnover_report": "covered",
+        "copying_report": "absent",
+        "permission_subject_to_condition": "missed"
+      },
+      "new_conflicts": []
+    },
+    "testimony_added": {
+      "anchors": 35,
+      "located": 32,
+      "exact": 27,
+      "links": {
+        "request_role": false,
+        "subpoena_to_direction": false,
+        "motion_to_claim": false,
+        "motion_to_denial": false,
+        "oral_and_opinion_denial": true,
+        "order_and_appeal": true,
+        "denial_and_stay": true
+      },
+      "witness_coverage": {
+        "motion_denied": "covered",
+        "presumption_acknowledged": "covered",
+        "delivery_duty_with_return_date": "covered",
+        "conditional_stay": "missed",
+        "timely_appeal": "covered",
+        "affirmance": "covered",
+        "limited_turnover_report": "covered",
+        "copying_report": "absent",
+        "permission_subject_to_condition": "missed"
+      },
+      "new_conflicts": []
+    },
+    "full": {
+      "anchors": 40,
+      "located": 37,
+      "exact": 29,
+      "links": {
+        "request_role": false,
+        "subpoena_to_direction": false,
+        "motion_to_claim": false,
+        "motion_to_denial": false,
+        "oral_and_opinion_denial": true,
+        "order_and_appeal": true,
+        "denial_and_stay": true,
+        "same_production": false,
+        "later_account_of_denial": true
+      },
+      "witness_coverage": {
+        "motion_denied": "covered",
+        "presumption_acknowledged": "covered",
+        "delivery_duty_with_return_date": "covered",
+        "conditional_stay": "missed",
+        "timely_appeal": "covered",
+        "affirmance": "covered",
+        "limited_turnover_report": "covered",
+        "copying_report": "missed",
+        "permission_subject_to_condition": "missed"
+      },
+      "new_conflicts": [
+        {
+          "from": "Supported",
+          "to": "Conflict",
+          "proof": {
+            "+": [
+              "d2:84050"
+            ],
+            "-": [
+              "d6:3143"
+            ]
+          },
+          "disjoint_conflict": true
+        }
+      ]
+    },
+    "without_opinion": {
+      "anchors": 26,
+      "located": 24,
+      "exact": 17,
+      "links": {
+        "request_role": false,
+        "same_production": false,
+        "later_account_of_denial": true
+      },
+      "witness_coverage": {
+        "motion_denied": "covered",
+        "presumption_acknowledged": "covered",
+        "delivery_duty_with_return_date": "covered",
+        "conditional_stay": "missed",
+        "timely_appeal": "absent",
+        "affirmance": "absent",
+        "limited_turnover_report": "covered",
+        "copying_report": "missed",
+        "permission_subject_to_condition": "absent"
+      }
+    },
+    "without_judicial_accounts": {
+      "anchors": 10,
+      "located": 8,
+      "exact": 8,
+      "links": {},
+      "witness_coverage": {
+        "motion_denied": "covered",
+        "presumption_acknowledged": "absent",
+        "delivery_duty_with_return_date": "absent",
+        "conditional_stay": "absent",
+        "timely_appeal": "absent",
+        "affirmance": "absent",
+        "limited_turnover_report": "covered",
+        "copying_report": "absent",
+        "permission_subject_to_condition": "absent"
+      }
+    },
+    "without_presidential_sources": {
+      "anchors": 34,
+      "located": 32,
+      "exact": 24,
+      "links": {
+        "request_role": false,
+        "subpoena_to_direction": false,
+        "motion_to_claim": false,
+        "motion_to_denial": false,
+        "oral_and_opinion_denial": true,
+        "order_and_appeal": true,
+        "denial_and_stay": true,
+        "later_account_of_denial": true
+      },
+      "witness_coverage": {
+        "motion_denied": "covered",
+        "presumption_acknowledged": "covered",
+        "delivery_duty_with_return_date": "covered",
+        "conditional_stay": "missed",
+        "timely_appeal": "covered",
+        "affirmance": "covered",
+        "limited_turnover_report": "covered",
+        "copying_report": "missed",
+        "permission_subject_to_condition": "missed"
+      }
+    }
+  },
+  "source_hashes": {
+    "d1": "db708aeb2b8afc16c8d0c7e51dbd300e32c6628298b20a323434c536726f5615",
+    "d2": "d1bb82a465c22bde3bc32a89349891f45d913157cdd519f33c6f2f46f9389439",
+    "d3": "b24181d77393293dccd52578f79d029191ee182aad7e774f26077b8ede0e5951",
+    "d4": "dc032c1297e41582ff49be70437cfb2a65bcc09713bb1739f861a9c536d76e87",
+    "d5": "c15382e1bf5eaadc110b63576cd7b8e3505e47d0173fe8bd1528ca0088c6dd5d",
+    "d6": "572608103ba99fe325ec50ae4d115baa72d45334d6aa13d7b54306f5ba4d8094"
+  },
+  "alignment": {
+    "request": {
+      "missing": [],
+      "event": "d1:259",
+      "predicate": "move",
+      "status": "Supported"
+    },
+    "issue_order": {
+      "missing": [],
+      "event": "d1:990",
+      "predicate": "order",
+      "status": "Supported"
+    },
+    "motion": {
+      "missing": [
+        "object"
+      ],
+      "event": "d1:1158",
+      "predicate": "file",
+      "status": "Unknown"
+    },
+    "contest_authority": {
+      "missing": [],
+      "event": "d1:2021",
+      "predicate": "contend",
+      "status": "Unknown"
+    },
+    "power": {
+      "missing": [],
+      "event": "d1:2982",
+      "predicate": "have",
+      "status": "Unknown"
+    },
+    "deny_order": {
+      "missing": [
+        "object"
+      ],
+      "event": "d1:9266",
+      "predicate": "deny",
+      "status": "Unknown"
+    },
+    "delivery_duty": {
+      "missing": [],
+      "event": "d1:9530",
+      "predicate": "deliver",
+      "status": "Unknown"
+    },
+    "stay_condition": {
+      "missing": [
+        "deadline"
+      ],
+      "event": "d1:9969",
+      "predicate": "initiate",
+      "status": "Unknown"
+    },
+    "stay_effect": {
+      "missing": [
+        "condition"
+      ],
+      "event": "d1:10086",
+      "predicate": "stay",
+      "status": "Unknown"
+    },
+    "oral_request": {
+      "missing": [
+        "predicate"
+      ]
+    },
+    "oral_issue": {
+      "missing": [],
+      "event": "d2:4733",
+      "predicate": "order",
+      "status": "Supported"
+    },
+    "oral_release": {
+      "missing": [],
+      "event": "d2:5180",
+      "predicate": "release",
+      "status": "Supported"
+    },
+    "oral_denial": {
+      "missing": [],
+      "event": "d2:8865",
+      "predicate": "deny",
+      "status": "Supported"
+    },
+    "direct": {
+      "missing": [],
+      "event": "d3:8172",
+      "predicate": "direct",
+      "status": "Supported"
+    },
+    "rejection": {
+      "missing": [],
+      "event": "d3:8309",
+      "predicate": "reject",
+      "status": "Supported"
+    },
+    "issue": {
+      "missing": [],
+      "event": "d3:11795",
+      "predicate": "issue",
+      "status": "Supported"
+    },
+    "filed": {
+      "missing": [
+        "object"
+      ],
+      "event": "d3:12542",
+      "predicate": "file",
+      "status": "Unknown"
+    },
+    "denial": {
+      "missing": [],
+      "event": "d3:12978",
+      "predicate": "deny",
+      "status": "Supported"
+    },
+    "stay": {
+      "missing": [],
+      "event": "d3:15374",
+      "predicate": "stay",
+      "status": "Supported"
+    },
+    "appeal": {
+      "missing": [],
+      "event": "d3:15622",
+      "predicate": "file",
+      "status": "Supported"
+    },
+    "yield": {
+      "missing": [],
+      "event": "d3:62426",
+      "predicate": "yield",
+      "status": "Unknown"
+    },
+    "affirm": {
+      "missing": [],
+      "event": "d3:63614",
+      "predicate": "affirm",
+      "status": "Supported"
+    },
+    "mandate": {
+      "missing": [],
+      "event": "d3:67740",
+      "predicate": "issue",
+      "status": "Unknown"
+    },
+    "turnover": {
+      "missing": [],
+      "event": "d4:218",
+      "predicate": "turn over",
+      "status": "Supported"
+    },
+    "review": {
+      "missing": [],
+      "event": "d4:683",
+      "predicate": "make",
+      "status": "Supported"
+    },
+    "no_notice": {
+      "missing": [],
+      "event": "d4:939",
+      "predicate": "inform",
+      "status": "Supported"
+    },
+    "analysis_order": {
+      "missing": [],
+      "event": "d4:1522",
+      "predicate": "order",
+      "status": "Supported"
+    },
+    "resisted": {
+      "missing": [],
+      "event": "d5:11165",
+      "predicate": "resist",
+      "status": "Supported"
+    },
+    "missing_papers": {
+      "missing": [
+        "predicate"
+      ]
+    },
+    "later_issue": {
+      "missing": [
+        "actor",
+        "date"
+      ],
+      "event": "d6:7576",
+      "predicate": "issue",
+      "status": "Supported"
+    },
+    "later_denial": {
+      "missing": [],
+      "event": "d6:7767",
+      "predicate": "deny",
+      "status": "Supported"
+    },
+    "later_turnover": {
+      "missing": [],
+      "event": "d6:8047",
+      "predicate": "turn over",
+      "status": "Supported"
+    },
+    "copying": {
+      "missing": [
+        "object"
+      ],
+      "event": "d6:10135",
+      "predicate": "reproduce",
+      "status": "Unknown"
+    },
+    "admission": {
+      "missing": [
+        "object"
+      ],
+      "event": "d6:10932",
+      "predicate": "admit",
+      "status": "Unknown"
+    },
+    "formal_claim": {
+      "missing": [],
+      "event": "d1:1223",
+      "predicate": "include",
+      "status": "Unknown"
+    },
+    "presumption": {
+      "missing": [],
+      "event": "d1:5566",
+      "predicate": "agree",
+      "status": "Supported"
+    },
+    "privilege_claim": {
+      "missing": [],
+      "event": "d3:12642",
+      "predicate": "accompany",
+      "status": "Supported"
+    },
+    "invocation_condition": {
+      "missing": [],
+      "event": "d3:62634",
+      "predicate": "conclude",
+      "status": "Unknown"
+    },
+    "invocation": {
+      "missing": [
+        "predicate"
+      ]
+    },
+    "excision": {
+      "missing": [],
+      "event": "d3:64601",
+      "predicate": "excise",
+      "status": "Unknown"
+    }
+  },
+  "summary": {
+    "events": 6557,
+    "patterns": 1915,
+    "recurrent": 610,
+    "alias_candidates": 223,
+    "findings": {
+      "Supported": 1875,
+      "Unknown": 4545,
+      "Conflict": 2
+    },
+    "complete_time_fits": 0,
+    "actual_condition_links": 130
+  }
+}

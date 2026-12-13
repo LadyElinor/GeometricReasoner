@@ -12,6 +12,8 @@ On **128 new pairs of controlled questions**, this model got both answers right 
 
 [Pentagon Papers transfer experiment](docs/pentagon.md) compares 40 frozen targets with the unchanged reader and an adapted legal reader. It includes extraction failures, source withdrawals and wording controls.
 
+[Adapter-free discovery on United States v. Nixon](docs/nixon.md) tests a frozen general English reader against six sources. It recovered four of nine participant links and missed the condition governing the stay. The optional reader requires a separate parser installation.
+
 ## Run it
 
 Use Python 3.11 or newer from this checkout. The reasoner and its tests need only the standard library.
