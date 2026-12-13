@@ -1,0 +1,473 @@
+{
+  "sources": {
+    "v1ch2.htm": {
+      "url": "https://www.nasa.gov/history/rogersrep/v1ch2.htm",
+      "sha256": "fafe19cef7b01179ad80fc5c1eab3c1d363f27be225bb694db0505e17d5c4ec4",
+      "text_sha256": "def252aac13262ba54cd10ca98bc65bde4157a9f8273296c80f1d41ec0041a0d"
+    },
+    "v1ch4.htm": {
+      "url": "https://www.nasa.gov/history/rogersrep/v1ch4.htm",
+      "sha256": "3dc332e3ae7ae206dbfcda5e50ea36137cc261a76bebd0fc727a0070fc91cf83",
+      "text_sha256": "5d574fa544093dc8360d960e2f7e8829ef7720e5655f1171fcf74321a0cb584e"
+    },
+    "v1ch5.htm": {
+      "url": "https://www.nasa.gov/history/rogersrep/v1ch5.htm",
+      "sha256": "a5c5b63aaccad7691fc3ce9a032f490410c73cb58e3c32feeaa2fe1eec3c11a4",
+      "text_sha256": "060f666ec69136d72cca8905a1287f291ae6443825c1d3fb1b35ad08d0959d27"
+    },
+    "v5part2.htm": {
+      "url": "https://www.nasa.gov/history/rogersrep/v5part2.htm",
+      "sha256": "f3c066e1e1717f0f926d3432a6aa248123e333bdc7faa8b7ad2c45cee0309ba8",
+      "text_sha256": "cb380f5e4366acefdee95f602874ab14d6edb4fa9ffbb77c469513f5c0445252"
+    },
+    "v5p940.jpg": {
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v5p940.jpg",
+      "sha256": "7197929de945cad2ab9bd8ab6a1e3a3278cd420956f53a081862c1f06654924f",
+      "text_sha256": "19217cb7995ebfe73a5aab476d51bea1600e0b382d167f5751f9c002f12e25f9"
+    },
+    "v5p941.jpg": {
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v5p941.jpg",
+      "sha256": "47f9f414d42bf9507be3a753801403606d8a99feccd315a40d1ac9cf6ba37e9c",
+      "text_sha256": "d41e439ef0095eb7508f680bdd1eec7433dcb5f12712d433ce40f445ac62a790"
+    },
+    "v5p942.jpg": {
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v5p942.jpg",
+      "sha256": "1e7f3c20f3a1d6ca63369a8690657830b221b76cc9130dc8506f7013984e4516",
+      "text_sha256": "3f6a57e7f6257e6ba2380715f89b6d2a6f4f1cfa1d1e92511a06cbab6919c90f"
+    },
+    "v5p943.jpg": {
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v5p943.jpg",
+      "sha256": "ace9750eea29f0dbbca3860ec693ba47c9b6d490a3e49e8cad7e0d5a526063cf",
+      "text_sha256": "287c2f733643491d61151c2d2fe74ab6a72493c27c9cf83ea0af95e081ad96ab"
+    },
+    "v4p684a.jpg": {
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v4p684a.jpg",
+      "sha256": "a9ce0a8353f28012c923d414919f91cda535e3657ec5b365d3098028957b82de",
+      "text_sha256": "a79d808e3c3a912fc6404d16ad7be13db5ae0ff9b942717504f460e305cb5d8b"
+    },
+    "v4p684b.jpg": {
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/rogersrep/v4p684b.jpg",
+      "sha256": "eea683a6e54709984097e01bc1566c22b7eb71f970823afc983171abc39c0336",
+      "text_sha256": "ac88af14e81282ff4e58a2501ab6d4578867e6f08254480b7c129e69a086ddaa"
+    }
+  },
+  "hits": [
+    {
+      "record": "chart",
+      "key": "boundary_F",
+      "value": 53,
+      "interpretation": false,
+      "spans": [
+        [
+          "v5p940.jpg",
+          42,
+          79
+        ]
+      ]
+    },
+    {
+      "record": "chart",
+      "key": "initial_hold",
+      "value": true,
+      "interpretation": false,
+      "spans": [
+        [
+          "v5p940.jpg",
+          42,
+          79
+        ]
+      ]
+    },
+    {
+      "record": "chart",
+      "key": "-basis_sufficient",
+      "value": true,
+      "interpretation": true,
+      "spans": [
+        [
+          "v5p940.jpg",
+          42,
+          79
+        ]
+      ]
+    },
+    {
+      "record": "notes",
+      "key": "marshall_aware",
+      "value": true,
+      "interpretation": false,
+      "spans": [
+        [
+          "v5p942.jpg",
+          61,
+          308
+        ],
+        [
+          "v5p943.jpg",
+          159,
+          250
+        ]
+      ]
+    },
+    {
+      "record": "notes",
+      "key": "oral_go_heard",
+      "value": true,
+      "interpretation": true,
+      "spans": [
+        [
+          "v5p942.jpg",
+          61,
+          308
+        ],
+        [
+          "v5p943.jpg",
+          159,
+          250
+        ],
+        [
+          "v5p943.jpg",
+          284,
+          339
+        ]
+      ]
+    },
+    {
+      "record": "signed",
+      "key": "written_go_issued",
+      "value": true,
+      "interpretation": false,
+      "spans": [
+        [
+          "v5p941.jpg",
+          792,
+          848
+        ]
+      ]
+    },
+    {
+      "record": "signed",
+      "key": "basis_sufficient",
+      "value": true,
+      "interpretation": true,
+      "spans": [
+        [
+          "v5p941.jpg",
+          792,
+          848
+        ]
+      ]
+    },
+    {
+      "record": "signed",
+      "key": "prediction_inconclusive",
+      "value": true,
+      "interpretation": false,
+      "spans": [
+        [
+          "v5p941.jpg",
+          158,
+          218
+        ]
+      ]
+    },
+    {
+      "record": "narrative",
+      "key": "initial_hold",
+      "value": true,
+      "interpretation": false,
+      "spans": [
+        [
+          "v1ch5.htm",
+          330,
+          450
+        ]
+      ]
+    },
+    {
+      "record": "narrative",
+      "key": "-basis_sufficient",
+      "value": true,
+      "interpretation": true,
+      "spans": [
+        [
+          "v1ch5.htm",
+          330,
+          450
+        ]
+      ]
+    },
+    {
+      "record": "narrative",
+      "key": "continuing_dissent",
+      "value": true,
+      "interpretation": false,
+      "spans": [
+        [
+          "v1ch5.htm",
+          459,
+          538
+        ]
+      ]
+    },
+    {
+      "record": "narrative",
+      "key": "marshall_aware",
+      "value": true,
+      "interpretation": false,
+      "spans": [
+        [
+          "v1ch5.htm",
+          17027,
+          17167
+        ]
+      ]
+    },
+    {
+      "record": "narrative",
+      "key": "written_go_issued",
+      "value": true,
+      "interpretation": false,
+      "spans": [
+        [
+          "v1ch5.htm",
+          91405,
+          91528
+        ]
+      ]
+    },
+    {
+      "record": "narrative",
+      "key": "written_go_received_ksc",
+      "value": true,
+      "interpretation": false,
+      "spans": [
+        [
+          "v1ch5.htm",
+          91405,
+          91528
+        ],
+        [
+          "v1ch5.htm",
+          91530,
+          91559
+        ]
+      ]
+    },
+    {
+      "record": "narrative",
+      "key": "review_meeting",
+      "value": true,
+      "interpretation": false,
+      "spans": [
+        [
+          "v1ch5.htm",
+          94090,
+          94262
+        ]
+      ]
+    },
+    {
+      "record": "narrative",
+      "key": "meeting",
+      "value": "1986-01-28T09:00-05:00",
+      "interpretation": false,
+      "spans": [
+        [
+          "v1ch5.htm",
+          94090,
+          94262
+        ]
+      ]
+    },
+    {
+      "record": "aldrich",
+      "key": "chair_to_final_authority",
+      "value": true,
+      "interpretation": false,
+      "spans": [
+        [
+          "v5part2.htm",
+          91262,
+          91465
+        ],
+        [
+          "v5part2.htm",
+          111758,
+          111817
+        ]
+      ]
+    },
+    {
+      "record": "aldrich",
+      "key": "chair_contact",
+      "value": true,
+      "interpretation": false,
+      "spans": [
+        [
+          "v5part2.htm",
+          91262,
+          91465
+        ],
+        [
+          "v5part2.htm",
+          92138,
+          92231
+        ]
+      ]
+    },
+    {
+      "record": "aldrich",
+      "key": "call",
+      "value": "1986-01-27T23:30-05:00",
+      "interpretation": false,
+      "spans": [
+        [
+          "v5part2.htm",
+          92138,
+          92231
+        ]
+      ]
+    },
+    {
+      "record": "aldrich",
+      "key": "-dispute_relayed_on_call",
+      "value": true,
+      "interpretation": false,
+      "spans": [
+        [
+          "v5part2.htm",
+          92138,
+          92231
+        ],
+        [
+          "v5part2.htm",
+          93025,
+          93412
+        ]
+      ]
+    },
+    {
+      "record": "operations",
+      "key": "launch_poll_go",
+      "value": true,
+      "interpretation": false,
+      "spans": [
+        [
+          "v1ch2.htm",
+          21327,
+          21445
+        ]
+      ]
+    },
+    {
+      "record": "operations",
+      "key": "launched",
+      "value": true,
+      "interpretation": false,
+      "spans": [
+        [
+          "v1ch2.htm",
+          21451,
+          21549
+        ]
+      ]
+    },
+    {
+      "record": "operations",
+      "key": "liftoff",
+      "value": "1986-01-28T11:38:00.010-05:00",
+      "interpretation": false,
+      "spans": [
+        [
+          "v1ch2.htm",
+          21451,
+          21549
+        ]
+      ]
+    },
+    {
+      "record": "thermal",
+      "key": "estimate_F",
+      "value": 28,
+      "interpretation": false,
+      "spans": [
+        [
+          "v1ch4.htm",
+          91501,
+          91591
+        ]
+      ]
+    },
+    {
+      "record": "thermal",
+      "key": "plus_minus_F",
+      "value": 5,
+      "interpretation": false,
+      "spans": [
+        [
+          "v1ch4.htm",
+          91501,
+          91591
+        ]
+      ]
+    },
+    {
+      "record": "boisjoly",
+      "key": "initial_hold",
+      "value": true,
+      "interpretation": false,
+      "spans": [
+        [
+          "v4p684a.jpg",
+          734,
+          811
+        ]
+      ]
+    },
+    {
+      "record": "boisjoly",
+      "key": "personal_written_objection",
+      "value": true,
+      "interpretation": false,
+      "spans": [
+        [
+          "v4p684a.jpg",
+          1834,
+          1978
+        ]
+      ]
+    },
+    {
+      "record": "boisjoly",
+      "key": "continuing_dissent",
+      "value": true,
+      "interpretation": false,
+      "spans": [
+        [
+          "v4p684a.jpg",
+          1834,
+          1978
+        ]
+      ]
+    },
+    {
+      "record": "boisjoly",
+      "key": "-basis_sufficient",
+      "value": true,
+      "interpretation": true,
+      "spans": [
+        [
+          "v4p684a.jpg",
+          1834,
+          1978
+        ],
+        [
+          "v4p684a.jpg",
+          734,
+          811
+        ]
+      ]
+    }
+  ]
+}

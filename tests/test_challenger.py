@@ -32,7 +32,7 @@ class Challenger(unittest.TestCase):
     def test_reopen(self):
         change = self.report["reopening"]
         self.assertFalse(change["acceptability_changed"])
-        self.assertEqual(change["changed"]["four_manager_poll_with_dissent"],
+        self.assertEqual(change["changed"]["written_go_contested"],
                          ["Unknown", "Supported"])
         self.assertEqual(self.full["findings"]["dispute_relayed_on_call"]["answer"], "False")
 

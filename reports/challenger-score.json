@@ -1,0 +1,535 @@
+{
+  "original": {
+    "signed_edges": {
+      "matched": 21,
+      "expected": 22,
+      "predicted": 23,
+      "precision": 0.9130434782608695,
+      "recall": 0.9545454545454546,
+      "missed": [
+        [
+          "boisjoly",
+          "four_manager_poll"
+        ]
+      ],
+      "extra": [
+        [
+          "boisjoly",
+          "initial_hold"
+        ],
+        [
+          "boisjoly",
+          "personal_written_objection"
+        ]
+      ]
+    },
+    "values": {
+      "matched": 6,
+      "expected": 6,
+      "predicted": 6,
+      "precision": 1.0,
+      "recall": 1.0,
+      "missed": [],
+      "extra": []
+    },
+    "full": {
+      "matched": 20,
+      "total": 22,
+      "differences": {
+        "four_manager_poll": [
+          [
+            "True",
+            "Supported"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ],
+        "four_manager_poll_with_dissent": [
+          [
+            "True",
+            "Supported"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ]
+      },
+      "timing": {
+        "review_window_minutes": 570.0,
+        "fits_review_window": null,
+        "halt_before_commit": "Unknown",
+        "assumed_minutes": null
+      },
+      "timing_matches": true,
+      "residual": "Open: account for the risk decision and verify corrective action",
+      "residual_matches": true
+    },
+    "before_notes": {
+      "matched": 22,
+      "total": 22,
+      "differences": {},
+      "timing": {
+        "review_window_minutes": 570.0,
+        "fits_review_window": null,
+        "halt_before_commit": "Unknown",
+        "assumed_minutes": null
+      },
+      "timing_matches": true,
+      "residual": "Open: account for the risk decision and verify corrective action",
+      "residual_matches": true
+    },
+    "without_review": {
+      "matched": 20,
+      "total": 22,
+      "differences": {
+        "four_manager_poll": [
+          [
+            "True",
+            "Supported"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ],
+        "four_manager_poll_with_dissent": [
+          [
+            "True",
+            "Supported"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ]
+      },
+      "timing": {
+        "review_window_minutes": null,
+        "fits_review_window": null,
+        "halt_before_commit": "Unknown",
+        "assumed_minutes": null
+      },
+      "timing_matches": true,
+      "residual": "Unknown",
+      "residual_matches": true
+    },
+    "without_packet_four": {
+      "matched": 20,
+      "total": 22,
+      "differences": {
+        "four_manager_poll": [
+          [
+            "True",
+            "Supported"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ],
+        "four_manager_poll_with_dissent": [
+          [
+            "True",
+            "Supported"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ]
+      },
+      "timing": {
+        "review_window_minutes": null,
+        "fits_review_window": null,
+        "halt_before_commit": "Unknown",
+        "assumed_minutes": null
+      },
+      "timing_matches": true,
+      "residual": "Unknown",
+      "residual_matches": true
+    },
+    "institutional": {
+      "matched": 22,
+      "total": 22,
+      "differences": {},
+      "timing": {
+        "review_window_minutes": null,
+        "fits_review_window": null,
+        "halt_before_commit": "Unknown",
+        "assumed_minutes": null
+      },
+      "timing_matches": true,
+      "residual": "Unknown",
+      "residual_matches": true
+    }
+  },
+  "corrected": {
+    "signed_edges": {
+      "matched": 22,
+      "expected": 22,
+      "predicted": 23,
+      "precision": 0.9565217391304348,
+      "recall": 1.0,
+      "missed": [],
+      "extra": [
+        [
+          "boisjoly",
+          "initial_hold"
+        ]
+      ]
+    },
+    "values": {
+      "matched": 6,
+      "expected": 6,
+      "predicted": 6,
+      "precision": 1.0,
+      "recall": 1.0,
+      "missed": [],
+      "extra": []
+    },
+    "full": {
+      "matched": 22,
+      "total": 22,
+      "differences": {},
+      "timing": {
+        "review_window_minutes": 570.0,
+        "fits_review_window": null,
+        "halt_before_commit": "Unknown",
+        "assumed_minutes": null
+      },
+      "timing_matches": true,
+      "residual": "Open: account for the risk decision and verify corrective action",
+      "residual_matches": true
+    },
+    "before_notes": {
+      "matched": 22,
+      "total": 22,
+      "differences": {},
+      "timing": {
+        "review_window_minutes": 570.0,
+        "fits_review_window": null,
+        "halt_before_commit": "Unknown",
+        "assumed_minutes": null
+      },
+      "timing_matches": true,
+      "residual": "Open: account for the risk decision and verify corrective action",
+      "residual_matches": true
+    },
+    "without_review": {
+      "matched": 22,
+      "total": 22,
+      "differences": {},
+      "timing": {
+        "review_window_minutes": null,
+        "fits_review_window": null,
+        "halt_before_commit": "Unknown",
+        "assumed_minutes": null
+      },
+      "timing_matches": true,
+      "residual": "Unknown",
+      "residual_matches": true
+    },
+    "without_packet_four": {
+      "matched": 22,
+      "total": 22,
+      "differences": {},
+      "timing": {
+        "review_window_minutes": null,
+        "fits_review_window": null,
+        "halt_before_commit": "Unknown",
+        "assumed_minutes": null
+      },
+      "timing_matches": true,
+      "residual": "Unknown",
+      "residual_matches": true
+    },
+    "institutional": {
+      "matched": 22,
+      "total": 22,
+      "differences": {},
+      "timing": {
+        "review_window_minutes": null,
+        "fits_review_window": null,
+        "halt_before_commit": "Unknown",
+        "assumed_minutes": null
+      },
+      "timing_matches": true,
+      "residual": "Unknown",
+      "residual_matches": true
+    }
+  },
+  "without_interpretations": {
+    "signed_edges": {
+      "matched": 17,
+      "expected": 22,
+      "predicted": 18,
+      "precision": 0.9444444444444444,
+      "recall": 0.7727272727272727,
+      "missed": [
+        [
+          "boisjoly",
+          "-basis_sufficient"
+        ],
+        [
+          "chart",
+          "-basis_sufficient"
+        ],
+        [
+          "narrative",
+          "-basis_sufficient"
+        ],
+        [
+          "notes",
+          "oral_go_heard"
+        ],
+        [
+          "signed",
+          "basis_sufficient"
+        ]
+      ],
+      "extra": [
+        [
+          "boisjoly",
+          "initial_hold"
+        ]
+      ]
+    },
+    "values": {
+      "matched": 6,
+      "expected": 6,
+      "predicted": 6,
+      "precision": 1.0,
+      "recall": 1.0,
+      "missed": [],
+      "extra": []
+    },
+    "full": {
+      "matched": 19,
+      "total": 22,
+      "differences": {
+        "basis_sufficient": [
+          [
+            "Conflict",
+            "Conflict"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ],
+        "launch_acceptable": [
+          [
+            "True",
+            "Conditional"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ],
+        "oral_go_heard": [
+          [
+            "True",
+            "Supported"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ]
+      },
+      "timing": {
+        "review_window_minutes": 570.0,
+        "fits_review_window": null,
+        "halt_before_commit": "Unknown",
+        "assumed_minutes": null
+      },
+      "timing_matches": true,
+      "residual": "Open: account for the risk decision and verify corrective action",
+      "residual_matches": true
+    },
+    "before_notes": {
+      "matched": 19,
+      "total": 22,
+      "differences": {
+        "basis_sufficient": [
+          [
+            "Conflict",
+            "Conflict"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ],
+        "launch_acceptable": [
+          [
+            "True",
+            "Conditional"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ],
+        "oral_go_heard": [
+          [
+            "True",
+            "Supported"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ]
+      },
+      "timing": {
+        "review_window_minutes": 570.0,
+        "fits_review_window": null,
+        "halt_before_commit": "Unknown",
+        "assumed_minutes": null
+      },
+      "timing_matches": true,
+      "residual": "Open: account for the risk decision and verify corrective action",
+      "residual_matches": true
+    },
+    "without_review": {
+      "matched": 19,
+      "total": 22,
+      "differences": {
+        "basis_sufficient": [
+          [
+            "Conflict",
+            "Conflict"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ],
+        "launch_acceptable": [
+          [
+            "True",
+            "Conditional"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ],
+        "oral_go_heard": [
+          [
+            "True",
+            "Supported"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ]
+      },
+      "timing": {
+        "review_window_minutes": null,
+        "fits_review_window": null,
+        "halt_before_commit": "Unknown",
+        "assumed_minutes": null
+      },
+      "timing_matches": true,
+      "residual": "Unknown",
+      "residual_matches": true
+    },
+    "without_packet_four": {
+      "matched": 19,
+      "total": 22,
+      "differences": {
+        "basis_sufficient": [
+          [
+            "Conflict",
+            "Conflict"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ],
+        "launch_acceptable": [
+          [
+            "True",
+            "Conditional"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ],
+        "oral_go_heard": [
+          [
+            "True",
+            "Supported"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ]
+      },
+      "timing": {
+        "review_window_minutes": null,
+        "fits_review_window": null,
+        "halt_before_commit": "Unknown",
+        "assumed_minutes": null
+      },
+      "timing_matches": true,
+      "residual": "Unknown",
+      "residual_matches": true
+    },
+    "institutional": {
+      "matched": 19,
+      "total": 22,
+      "differences": {
+        "basis_sufficient": [
+          [
+            "Conflict",
+            "Conflict"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ],
+        "launch_acceptable": [
+          [
+            "True",
+            "Conditional"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ],
+        "oral_go_heard": [
+          [
+            "True",
+            "Supported"
+          ],
+          [
+            "Unknown",
+            "Unknown"
+          ]
+        ]
+      },
+      "timing": {
+        "review_window_minutes": null,
+        "fits_review_window": null,
+        "halt_before_commit": "Unknown",
+        "assumed_minutes": null
+      },
+      "timing_matches": true,
+      "residual": "Unknown",
+      "residual_matches": true
+    }
+  }
+}

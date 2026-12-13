@@ -39,9 +39,9 @@
       "facts": [], "estimate_F": 28, "plus_minus_F": 5
     },
     "boisjoly": {
-      "packet": 5, "origin": "Boisjoly Feb 13 retrospective notes, Vol IV pp682–684, typed second sheet items 12–16",
+      "packet": 5, "origin": "Boisjoly typed notes for Jan 27, Vol IV p684, first sheet, exhibit 2/14-17 7 of 22",
       "page": "v4p684.htm", "family": "participant",
-      "facts": ["continuing_dissent", "four_manager_poll", "-basis_sufficient"]
+      "facts": ["continuing_dissent", "personal_written_objection", "-basis_sufficient"]
     }
   }
 }
