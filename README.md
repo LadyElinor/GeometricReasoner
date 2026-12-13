@@ -1,10 +1,12 @@
 # GeometricReasoner
 
-A small graph model for controlled English deductions and 2D motion. It follows the links from the subject to a claim, checks every deduction and reports which premises matter. The default answers are **True**, **False**, **Unknown** and **Conflict**. Each logical finding shows whether the answer depends on a disputed premise and gives an independent proof when one exists.
+A small graph model for controlled English deductions, typed evidence and 2D motion. It follows the links from the subject to a claim, checks every deduction and reports which premises matter. The default answers are **True**, **False**, **Unknown** and **Conflict**. Each logical finding shows whether the answer depends on a disputed premise and gives an independent proof when one exists.
 
 On **128 new pairs of controlled questions**, this model got both answers right on **128 pairs**. Sophontic Phase 4b got 44 and a text shortcut got 32. Across all 64 pairs that changed the starting class or rewired two rules, Phase 4b kept the same answer on both sides. This model followed the changed path each time.
 
 [See the comparison and its limits](docs/results.md) · [Input formats and evidence](docs/guide.md) · [Formal checks in Lean](formal/Local.lean)
+
+[Shared semantic layer](docs/semantics.md) tracks who said or did what, which authority applied, what time was available and which outcomes remain open. It includes a runnable packet and a comparison across both historical cases.
 
 [Challenger launch decision](docs/challenger.md) runs a hand-coded historical case with source withdrawals, timed escalation and a reopened finding. [Extract the evidence from NASA records](docs/extraction.md) and compare it with both versions of the hand-coded case.
 
@@ -18,6 +20,7 @@ Use Python 3.11 or newer from this checkout. The reasoner and its tests need onl
 python -m geometric_reasoner ask --investigate \
   "Every fern is green. Every rose is not green. Fay is a rose. True or false: Fay is green."
 python -m geometric_reasoner locate examples/motion.json
+python -m geometric_reasoner semantic examples/semantic.json
 python -m geometric_reasoner batch < examples/requests.jsonl
 python -m unittest discover
 ```

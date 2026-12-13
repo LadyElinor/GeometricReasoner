@@ -1,0 +1,874 @@
+{
+  "challenger": {
+    "institutional": {
+      "checked": 22,
+      "differences": {},
+      "minutes_match": true
+    },
+    "before_notes": {
+      "checked": 22,
+      "differences": {},
+      "minutes_match": true
+    },
+    "full": {
+      "checked": 22,
+      "differences": {},
+      "minutes_match": true
+    },
+    "without_review": {
+      "checked": 22,
+      "differences": {},
+      "minutes_match": true
+    },
+    "without_packet_four": {
+      "checked": 22,
+      "differences": {},
+      "minutes_match": true
+    },
+    "without_archive": {
+      "checked": 22,
+      "differences": {},
+      "minutes_match": true
+    }
+  },
+  "papers": {
+    "full": {
+      "checked": 11,
+      "differences": {}
+    },
+    "government": {
+      "checked": 11,
+      "differences": {}
+    },
+    "newspapers": {
+      "checked": 11,
+      "differences": {}
+    },
+    "amici": {
+      "checked": 11,
+      "differences": {}
+    },
+    "oral": {
+      "checked": 11,
+      "differences": {}
+    },
+    "lower": {
+      "checked": 11,
+      "differences": {}
+    },
+    "supreme": {
+      "checked": 11,
+      "differences": {}
+    },
+    "archive": {
+      "checked": 11,
+      "differences": {}
+    },
+    "all_courts": {
+      "checked": 11,
+      "differences": {}
+    },
+    "per_curiam_only": {
+      "checked": 11,
+      "differences": {}
+    },
+    "all_records": {
+      "checked": 11,
+      "differences": {}
+    }
+  },
+  "challenger_proofs": {
+    "launch_acceptable": {
+      "frame": [
+        "evidence",
+        "recommendation",
+        "justified by",
+        "temperature data"
+      ],
+      "answer": "True",
+      "status": "Conditional",
+      "proof": [
+        {
+          "claim": "written_go_issued",
+          "record": 5,
+          "role": "signed",
+          "source": "v5p941.jpg",
+          "spans": [
+            [
+              "v5p941.jpg",
+              792,
+              848
+            ]
+          ],
+          "interpretation": false
+        },
+        {
+          "claim": "basis_sufficient",
+          "record": 6,
+          "role": "signed",
+          "source": "v5p941.jpg",
+          "spans": [
+            [
+              "v5p941.jpg",
+              792,
+              848
+            ]
+          ],
+          "interpretation": true
+        },
+        {
+          "claim": "launch_acceptable",
+          "rule": 0
+        },
+        {
+          "claim": "-basis_sufficient",
+          "record": 2,
+          "role": "chart",
+          "source": "v5p940.jpg",
+          "spans": [
+            [
+              "v5p940.jpg",
+              42,
+              79
+            ]
+          ],
+          "interpretation": true
+        },
+        {
+          "claim": "-basis_sufficient",
+          "record": 9,
+          "role": "narrative",
+          "source": "v1ch5.htm",
+          "spans": [
+            [
+              "v1ch5.htm",
+              330,
+              450
+            ]
+          ],
+          "interpretation": true
+        },
+        {
+          "claim": "-basis_sufficient",
+          "record": 28,
+          "role": "boisjoly",
+          "source": "v4p684a.jpg",
+          "spans": [
+            [
+              "v4p684a.jpg",
+              1834,
+              1978
+            ],
+            [
+              "v4p684a.jpg",
+              734,
+              811
+            ]
+          ],
+          "interpretation": true
+        }
+      ],
+      "disputes": [
+        "basis_sufficient"
+      ]
+    },
+    "cold_launch": {
+      "frame": [
+        "evidence",
+        "51-L",
+        "launched below",
+        "experience boundary"
+      ],
+      "answer": "True",
+      "status": "Supported",
+      "proof": [
+        {
+          "claim": "boundary_F",
+          "record": 0,
+          "role": "chart",
+          "source": "v5p940.jpg",
+          "spans": [
+            [
+              "v5p940.jpg",
+              42,
+              79
+            ]
+          ],
+          "value": 53,
+          "interpretation": false
+        },
+        {
+          "claim": "launched",
+          "record": 19,
+          "role": "operations",
+          "source": "v1ch2.htm",
+          "spans": [
+            [
+              "v1ch2.htm",
+              21451,
+              21549
+            ]
+          ],
+          "interpretation": false
+        },
+        {
+          "claim": "estimate_F",
+          "record": 21,
+          "role": "thermal",
+          "source": "v1ch4.htm",
+          "spans": [
+            [
+              "v1ch4.htm",
+              91501,
+              91591
+            ]
+          ],
+          "value": 28,
+          "interpretation": false
+        },
+        {
+          "claim": "plus_minus_F",
+          "record": 22,
+          "role": "thermal",
+          "source": "v1ch4.htm",
+          "spans": [
+            [
+              "v1ch4.htm",
+              91501,
+              91591
+            ]
+          ],
+          "value": 5,
+          "interpretation": false
+        },
+        {
+          "claim": "@upper0",
+          "bound": 0,
+          "operation": "add uncertainty"
+        },
+        {
+          "claim": "joint_below_boundary",
+          "bound": 0,
+          "operation": "strictly below"
+        },
+        {
+          "claim": "cold_launch",
+          "rule": 4
+        }
+      ],
+      "disputes": []
+    },
+    "authority_path": {
+      "frame": [
+        "evidence",
+        "aware managers",
+        "have route to",
+        "decision authority"
+      ],
+      "answer": "True",
+      "status": "Supported",
+      "proof": [
+        {
+          "claim": "marshall_aware",
+          "record": 3,
+          "role": "notes",
+          "source": "v5p942.jpg",
+          "spans": [
+            [
+              "v5p942.jpg",
+              61,
+              308
+            ],
+            [
+              "v5p943.jpg",
+              159,
+              250
+            ]
+          ],
+          "interpretation": false
+        },
+        {
+          "claim": "chair_to_final_authority",
+          "record": 15,
+          "role": "aldrich",
+          "source": "v5part2.htm",
+          "spans": [
+            [
+              "v5part2.htm",
+              91262,
+              91465
+            ],
+            [
+              "v5part2.htm",
+              111758,
+              111817
+            ]
+          ],
+          "interpretation": false
+        },
+        {
+          "claim": "chair_contact",
+          "record": 16,
+          "role": "aldrich",
+          "source": "v5part2.htm",
+          "spans": [
+            [
+              "v5part2.htm",
+              91262,
+              91465
+            ],
+            [
+              "v5part2.htm",
+              92138,
+              92231
+            ]
+          ],
+          "interpretation": false
+        },
+        {
+          "claim": "escalation_channel",
+          "rule": 1
+        },
+        {
+          "claim": "authority_path",
+          "rule": 2
+        }
+      ],
+      "disputes": []
+    },
+    "written_go_contested": {
+      "frame": [
+        "evidence",
+        "written recommendation",
+        "contested by",
+        "Boisjoly"
+      ],
+      "answer": "True",
+      "status": "Supported",
+      "proof": [
+        {
+          "claim": "written_go_issued",
+          "record": 5,
+          "role": "signed",
+          "source": "v5p941.jpg",
+          "spans": [
+            [
+              "v5p941.jpg",
+              792,
+              848
+            ]
+          ],
+          "interpretation": false
+        },
+        {
+          "claim": "personal_written_objection",
+          "record": 26,
+          "role": "boisjoly",
+          "source": "v4p684a.jpg",
+          "spans": [
+            [
+              "v4p684a.jpg",
+              1834,
+              1978
+            ]
+          ],
+          "interpretation": false
+        },
+        {
+          "claim": "written_go_contested",
+          "template": 0,
+          "inputs": [
+            "written_go_issued",
+            "personal_written_objection"
+          ]
+        }
+      ],
+      "disputes": []
+    }
+  },
+  "challenger_windows": {
+    "review": {
+      "unit": "minutes",
+      "elapsed": 570.0,
+      "fits": null,
+      "status": "Supported"
+    },
+    "halt": {
+      "unit": "minutes",
+      "elapsed": null,
+      "fits": null,
+      "status": "Unknown"
+    }
+  },
+  "challenger_follow_up": {
+    "corrective_action": {
+      "status": "Open",
+      "outcome": "remedy_verified",
+      "answer": "Unknown"
+    }
+  },
+  "papers_proofs": {
+    "times_result": {
+      "frame": [
+        "evidence",
+        "Times",
+        "prevails on",
+        "restraint"
+      ],
+      "answer": "True",
+      "status": "Supported",
+      "proof": [
+        {
+          "claim": "heavy_burden",
+          "record": 38,
+          "role": "per_curiam",
+          "source": "court",
+          "spans": [
+            [
+              "court",
+              2,
+              564,
+              603
+            ]
+          ]
+        },
+        {
+          "claim": "remands_times",
+          "record": 39,
+          "role": "per_curiam",
+          "source": "court",
+          "spans": [
+            [
+              "court",
+              2,
+              1201,
+              1336
+            ]
+          ]
+        },
+        {
+          "claim": "burden_unmet",
+          "record": 50,
+          "role": "per_curiam",
+          "source": "court",
+          "spans": [
+            [
+              "court",
+              2,
+              981,
+              1026
+            ]
+          ]
+        },
+        {
+          "claim": "reverses_second",
+          "record": 52,
+          "role": "per_curiam",
+          "source": "court",
+          "spans": [
+            [
+              "court",
+              2,
+              1166,
+              1205
+            ]
+          ]
+        },
+        {
+          "claim": "failed_showing",
+          "rule": 0
+        },
+        {
+          "claim": "reversal",
+          "rule": 1
+        },
+        {
+          "claim": "times_result",
+          "rule": 2
+        }
+      ],
+      "disputes": []
+    },
+    "post_result": {
+      "frame": [
+        "evidence",
+        "Post",
+        "prevails on",
+        "restraint"
+      ],
+      "answer": "True",
+      "status": "Supported",
+      "proof": [
+        {
+          "claim": "heavy_burden",
+          "record": 38,
+          "role": "per_curiam",
+          "source": "court",
+          "spans": [
+            [
+              "court",
+              2,
+              564,
+              603
+            ]
+          ]
+        },
+        {
+          "claim": "burden_unmet",
+          "record": 50,
+          "role": "per_curiam",
+          "source": "court",
+          "spans": [
+            [
+              "court",
+              2,
+              981,
+              1026
+            ]
+          ]
+        },
+        {
+          "claim": "affirms_dc",
+          "record": 51,
+          "role": "per_curiam",
+          "source": "court",
+          "spans": [
+            [
+              "court",
+              2,
+              1072,
+              1123
+            ]
+          ]
+        },
+        {
+          "claim": "failed_showing",
+          "rule": 0
+        },
+        {
+          "claim": "post_result",
+          "rule": 3
+        }
+      ],
+      "disputes": []
+    },
+    "actual_harm": {
+      "frame": [
+        "outcome",
+        "publication",
+        "cause",
+        "national security injury"
+      ],
+      "answer": "Unknown",
+      "status": "Unknown",
+      "proof": [],
+      "disputes": []
+    },
+    "comparison_reopened": {
+      "frame": [
+        "evidence",
+        "release",
+        "permits",
+        "document comparison"
+      ],
+      "answer": "True",
+      "status": "Supported",
+      "proof": [
+        {
+          "claim": "part_one_declassification_year",
+          "record": 45,
+          "role": "study",
+          "source": "study",
+          "spans": [
+            [
+              "study",
+              1,
+              0,
+              101
+            ]
+          ],
+          "value": 2011
+        },
+        {
+          "claim": "complete_report_available",
+          "record": 49,
+          "role": "nara",
+          "source": "nara",
+          "spans": [
+            [
+              "nara",
+              1,
+              370,
+              421
+            ]
+          ]
+        },
+        {
+          "claim": "comparison_reopened",
+          "rule": 6
+        }
+      ],
+      "disputes": []
+    },
+    "remand_contested": {
+      "frame": [
+        "evidence",
+        "Times remand",
+        "contested by",
+        "Times"
+      ],
+      "answer": "True",
+      "status": "Supported",
+      "proof": [
+        {
+          "claim": "challenges_remand",
+          "record": 12,
+          "role": "nytbrief",
+          "source": "nytbrief",
+          "spans": [
+            [
+              "nytbrief",
+              3,
+              239,
+              286
+            ]
+          ]
+        },
+        {
+          "claim": "times_remand",
+          "record": 31,
+          "role": "second",
+          "source": "second",
+          "spans": [
+            [
+              "second",
+              1,
+              29,
+              394
+            ]
+          ]
+        },
+        {
+          "claim": "remand_contested",
+          "template": 0,
+          "inputs": [
+            "times_remand",
+            "challenges_remand"
+          ]
+        }
+      ],
+      "disputes": []
+    }
+  },
+  "papers_windows": {
+    "publication": {
+      "unit": "days",
+      "elapsed": 17,
+      "fits": null,
+      "status": "Supported"
+    },
+    "suit": {
+      "unit": "days",
+      "elapsed": 15,
+      "fits": null,
+      "status": "Supported"
+    },
+    "argument": {
+      "unit": "days",
+      "elapsed": 4,
+      "fits": null,
+      "status": "Supported"
+    },
+    "stay_entry": {
+      "unit": "days",
+      "elapsed": 5,
+      "fits": null,
+      "status": "Supported"
+    }
+  },
+  "papers_follow_up": {
+    "harm_inquiry": {
+      "status": "Open",
+      "outcome": "actual_harm",
+      "answer": "Unknown"
+    }
+  },
+  "prior_publication_window": {
+    "unit": "days",
+    "elapsed": null,
+    "fits": null,
+    "status": "Conflict"
+  },
+  "retry": {
+    "first": [
+      18,
+      14,
+      15
+    ],
+    "retry": [
+      13,
+      14,
+      15
+    ],
+    "accepted": true,
+    "source": "usbrief",
+    "page": 3,
+    "dpi": 300,
+    "sha256": "56799144f8c03b226aeaaf8a78db21ffb5c851436895ef238ff6fb63f1c2b2e2"
+  },
+  "controls": [
+    {
+      "change": "agreement → concur",
+      "expected": {
+        "times_result": "True",
+        "post_result": "True"
+      },
+      "actual": {
+        "times_result": "True",
+        "post_result": "True"
+      },
+      "pass": true
+    },
+    {
+      "change": "agreement → disagree",
+      "expected": {
+        "times_result": "Unknown",
+        "post_result": "Unknown"
+      },
+      "actual": {
+        "times_result": "Unknown",
+        "post_result": "Unknown"
+      },
+      "pass": true
+    },
+    {
+      "change": "affirmance → accordingly affirmed",
+      "expected": {
+        "times_result": "True",
+        "post_result": "True"
+      },
+      "actual": {
+        "times_result": "True",
+        "post_result": "True"
+      },
+      "pass": true
+    },
+    {
+      "change": "affirmance → upheld",
+      "expected": {
+        "times_result": "True",
+        "post_result": "True"
+      },
+      "actual": {
+        "times_result": "True",
+        "post_result": "True"
+      },
+      "pass": true
+    },
+    {
+      "change": "affirmance → therefore reversed",
+      "expected": {
+        "times_result": "True",
+        "post_result": "Unknown"
+      },
+      "actual": {
+        "times_result": "True",
+        "post_result": "Unknown"
+      },
+      "pass": true
+    },
+    {
+      "change": "reversal removed",
+      "expected": {
+        "times_result": "Unknown",
+        "post_result": "True"
+      },
+      "actual": {
+        "times_result": "Unknown",
+        "post_result": "True"
+      },
+      "pass": true
+    },
+    {
+      "change": "McDonald received",
+      "expected": {
+        "written_go_received_ksc": "True",
+        "written_go_issued": "True"
+      },
+      "actual": {
+        "written_go_received_ksc": "True",
+        "written_go_issued": "True"
+      },
+      "pass": true
+    },
+    {
+      "change": "McDonald did not retrieve",
+      "expected": {
+        "written_go_received_ksc": "False",
+        "written_go_issued": "True"
+      },
+      "actual": {
+        "written_go_received_ksc": "False",
+        "written_go_issued": "True"
+      },
+      "pass": true
+    },
+    {
+      "change": "Smith retrieves",
+      "expected": {
+        "written_go_received_ksc": "Unknown",
+        "written_go_issued": "True"
+      },
+      "actual": {
+        "written_go_received_ksc": "Unknown",
+        "written_go_issued": "True"
+      },
+      "pass": true
+    },
+    {
+      "change": "I personally disagree",
+      "expected": {
+        "written_go_contested": "True"
+      },
+      "actual": {
+        "written_go_contested": "True"
+      },
+      "pass": true
+    },
+    {
+      "change": "I personally agree",
+      "expected": {
+        "written_go_contested": "Unknown"
+      },
+      "actual": {
+        "written_go_contested": "Unknown"
+      },
+      "pass": true
+    },
+    {
+      "change": "That was not raised",
+      "expected": {
+        "dispute_relayed_on_call": "False",
+        "authority_path": "True"
+      },
+      "actual": {
+        "dispute_relayed_on_call": "False",
+        "authority_path": "True"
+      },
+      "pass": true
+    },
+    {
+      "change": "All of that was discussed",
+      "expected": {
+        "dispute_relayed_on_call": "True",
+        "authority_path": "True"
+      },
+      "actual": {
+        "dispute_relayed_on_call": "True",
+        "authority_path": "True"
+      },
+      "pass": true
+    }
+  ],
+  "offline_matches": true
+}

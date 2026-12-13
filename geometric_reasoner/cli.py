@@ -7,6 +7,7 @@ from pathlib import Path
 
 from .logic import solve
 from .model import default_model, load
+from .semantic import semantic
 from .spatial import locate
 
 
@@ -20,6 +21,10 @@ def main():
     ask.add_argument(
         "--investigate", action="store_true", help="try deleting each premise"
     )
+    records = sub.add_parser("semantic", help="reason over a typed evidence packet")
+    records.add_argument("file", type=Path)
+    records.add_argument("--omit-role", action="append", default=[])
+    records.add_argument("--omit-source", action="append", default=[])
     space = sub.add_parser("locate", help="solve a JSON position problem")
     space.add_argument("file", type=Path)
     sub.add_parser(
@@ -33,6 +38,13 @@ def main():
                 args.prompt,
                 policy=args.policy,
                 investigate=args.investigate,
+                model=model,
+            )
+        elif args.mode == "semantic":
+            result = semantic(
+                json.loads(args.file.read_text(encoding="utf-8")),
+                omit_roles=args.omit_role,
+                omit_sources=args.omit_source,
                 model=model,
             )
         elif args.mode == "locate":

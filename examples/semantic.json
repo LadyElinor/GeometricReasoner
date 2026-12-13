@@ -1,0 +1,25 @@
+{
+  "claims": {
+    "promise": ["assertion", "desk", "promise", "replacement"],
+    "mandate": ["authority", "supervisor", "authorize", "desk"],
+    "approval": ["disposition", "desk", "approve", "replacement"],
+    "authorized_approval": ["evidence", "desk", "has authority for", "approval"],
+    "received": ["outcome", "reader", "receive", "replacement"],
+    "notice": ["time", "desk", "receive", "request"],
+    "due": ["time", "desk", "deadline", "replacement"]
+  },
+  "records": [
+    {"claim": "promise", "source": "letter", "role": "desk"},
+    {"claim": "mandate", "source": "delegation", "role": "supervisor"},
+    {"claim": "approval", "source": "decision", "role": "desk"},
+    {"claim": "notice", "source": "log", "role": "desk", "value": "2026-05-01T09:30-04:00"},
+    {"claim": "due", "source": "letter", "role": "desk", "value": "2026-05-01T14:00Z"}
+  ],
+  "issuers": {"mandate": ["supervisor"], "received": ["reader"]},
+  "rules": [["authorized_approval", "mandate", "approval"]],
+  "windows": {
+    "delivery": {"start": "notice", "end": "due", "unit": "minutes", "duration": 30,
+                 "requires": ["authorized_approval"]}
+  },
+  "follow_up": {"receipt": {"requires": ["approval"], "outcome": "received"}}
+}
