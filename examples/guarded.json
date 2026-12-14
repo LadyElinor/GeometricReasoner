@@ -1,0 +1,6 @@
+[
+  {"id":"a","origin":"minutes","text":"Director Alice Morgan signed the budget."},
+  {"id":"b","origin":"memo","text":"Morgan spoke."},
+  {"id":"c","origin":"briefing","text":"Director Morgan reviewed the budget."},
+  {"id":"d","origin":"mail","text":"From: Stone, Anne K <one@example.org>\nTo: Anna K. Stone <two@example.org>\n\nPlease confirm receipt."}
+]

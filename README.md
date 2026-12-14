@@ -26,6 +26,8 @@ On **128 new pairs of controlled questions**, this model got both answers right 
 
 [Identity review with equal weight per person](docs/identity.md) compares date, position, neighboring names and document context across four historical volumes. The two fresh volumes show that detecting repeated names accounts for most of the gain.
 
+[Guarded identity review](docs/guarded.md) checks the proposed name separately from grouping accuracy. It preserves unresolved surnames, email display fields and possible OCR variants. Stricter checks reduced grouping coverage on historical records.
+
 ## Run it
 
 Use Python 3.11 or newer from this checkout. The reasoner and its tests need only the standard library.

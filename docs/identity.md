@@ -1,5 +1,7 @@
 # Which Morgan spoke?
 
+This page describes the frozen benchmark. For current review use [guarded identity suggestions](guarded.md). The ranked `--identity` command now applies those additional checks.
+
 Two accounts describe a director named Morgan taking different positions on a plan. Both use the same role and surname. In the [example](../examples/identity-review.json), one account is close in time to a document naming Alice Morgan. The other is close to one naming Ben Morgan. The reader shows the two alternatives and why it prefers a different candidate in each account. Neither the officeholder nor a contradiction is established by these clues.
 
 **The combined reader improved equal-person F1 from 66.29% to 76.19% across 127 person–volume observations.** Detecting more occurrences alone reached 75.95%. Context helped distinguish some people with shared names, but its marginal benefit varied. All links are for inspection and have no effect on signed proofs, authority or ranking.
