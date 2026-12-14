@@ -70,3 +70,25 @@ class EvidenceChannels(unittest.TestCase):
             self.assertEqual(totals["correct"] + totals["wrong"], totals["predicted"])
             self.assertEqual(item["unmatched_quote_span"] + item["wrong_speaker_at_exact_quote"],
                              totals["missed"])
+
+
+class FollowupReceipts(unittest.TestCase):
+    def test_totals_and_sensitivity(self):
+        r = json.loads(REPORT.with_name("participants.json").read_text())
+        self.assertEqual(r["energy_lock"], json.loads((HERE / "energy.json").read_text()))
+        for case in ("energy", "exposed_panama"):
+            self.assertTrue(r[case]["withdrawal_verified"])
+            self.assertTrue(r[case]["restoration_verified"])
+            for snapshot in ("early", "full"):
+                for group in r[case][snapshot]["pairs"].values():
+                    self.assertEqual(len({v["gold"] for v in group.values()}), 1)
+                    for scores in group.values():
+                        self.assertEqual(scores["gold"], scores["correct"] + scores["missed"])
+                        self.assertEqual(scores["predicted"], scores["correct"] + scores["wrong"])
+        audit = json.loads(REPORT.with_name("concentration.json").read_text())
+        by_person = audit["correct_by_person"]
+        pair = r["energy"]["full"]["pairs"]["all"]
+        for method in ("previous", "candidate"):
+            self.assertEqual(pair[method]["correct"], sum(v[method] for v in by_person.values()))
+            self.assertEqual(pair[method]["wrong"], len(audit["wrong_pairs"][method]))
+        self.assertEqual(pair["candidate"]["gold"], sum(v["gold"] for v in by_person.values()))

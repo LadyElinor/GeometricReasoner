@@ -1,0 +1,398 @@
+{
+  "identities_with_cross_document_pairs": 42,
+  "higher": 5,
+  "lower": 3,
+  "unchanged": 34,
+  "largest_gain": "#p_FPM1",
+  "net_correct_except_largest_gain": 15,
+  "macro_recall": {
+    "previous": 0.509728,
+    "candidate": 0.540947
+  },
+  "correct_by_person": {
+    "#p_AAA1": {
+      "gold": 8,
+      "previous": 7,
+      "candidate": 7
+    },
+    "#p_AAAAR1": {
+      "gold": 69,
+      "previous": 38,
+      "candidate": 41
+    },
+    "#p_AAJ1": {
+      "gold": 32,
+      "previous": 0,
+      "candidate": 0
+    },
+    "#p_AJE1": {
+      "gold": 66,
+      "previous": 53,
+      "candidate": 53
+    },
+    "#p_CR1": {
+      "gold": 88,
+      "previous": 56,
+      "candidate": 56
+    },
+    "#p_DHSA1": {
+      "gold": 4,
+      "previous": 0,
+      "candidate": 0
+    },
+    "#p_DRP1": {
+      "gold": 2,
+      "previous": 0,
+      "candidate": 0
+    },
+    "#p_ER1": {
+      "gold": 3,
+      "previous": 3,
+      "candidate": 3
+    },
+    "#p_FIAAA2": {
+      "gold": 40,
+      "previous": 1,
+      "candidate": 1
+    },
+    "#p_FPM1": {
+      "gold": 775,
+      "previous": 357,
+      "candidate": 636
+    },
+    "#p_HB1": {
+      "gold": 18,
+      "previous": 18,
+      "candidate": 18
+    },
+    "#p_HC2": {
+      "gold": 2,
+      "previous": 0,
+      "candidate": 0
+    },
+    "#p_HWJ1": {
+      "gold": 62,
+      "previous": 24,
+      "candidate": 24
+    },
+    "#p_IJNII1": {
+      "gold": 157,
+      "previous": 113,
+      "candidate": 98
+    },
+    "#p_JJK1": {
+      "gold": 3,
+      "previous": 3,
+      "candidate": 3
+    },
+    "#p_JLB1": {
+      "gold": 1,
+      "previous": 0,
+      "candidate": 0
+    },
+    "#p_JUA1": {
+      "gold": 54,
+      "previous": 54,
+      "candidate": 54
+    },
+    "#p_KDM1": {
+      "gold": 18,
+      "previous": 12,
+      "candidate": 12
+    },
+    "#p_KHA1": {
+      "gold": 109,
+      "previous": 93,
+      "candidate": 93
+    },
+    "#p_KJ1": {
+      "gold": 1,
+      "previous": 0,
+      "candidate": 0
+    },
+    "#p_LGAA1": {
+      "gold": 42,
+      "previous": 20,
+      "candidate": 14
+    },
+    "#p_LMR1": {
+      "gold": 17,
+      "previous": 17,
+      "candidate": 17
+    },
+    "#p_MDII1": {
+      "gold": 12,
+      "previous": 6,
+      "candidate": 6
+    },
+    "#p_MH1": {
+      "gold": 3,
+      "previous": 0,
+      "candidate": 0
+    },
+    "#p_MJC2": {
+      "gold": 2,
+      "previous": 2,
+      "candidate": 2
+    },
+    "#p_MJJ1": {
+      "gold": 65,
+      "previous": 42,
+      "candidate": 65
+    },
+    "#p_MJWII1": {
+      "gold": 1,
+      "previous": 1,
+      "candidate": 1
+    },
+    "#p_MON1": {
+      "gold": 1,
+      "previous": 1,
+      "candidate": 1
+    },
+    "#p_MPW1": {
+      "gold": 1,
+      "previous": 0,
+      "candidate": 1
+    },
+    "#p_NGA1": {
+      "gold": 2,
+      "previous": 0,
+      "candidate": 0
+    },
+    "#p_NRM1": {
+      "gold": 34,
+      "previous": 25,
+      "candidate": 25
+    },
+    "#p_PJ1": {
+      "gold": 3,
+      "previous": 0,
+      "candidate": 0
+    },
+    "#p_RWP1": {
+      "gold": 90,
+      "previous": 20,
+      "candidate": 20
+    },
+    "#p_SBJ1": {
+      "gold": 3,
+      "previous": 0,
+      "candidate": 0
+    },
+    "#p_SGP1": {
+      "gold": 501,
+      "previous": 393,
+      "candidate": 393
+    },
+    "#p_SHH1": {
+      "gold": 1,
+      "previous": 0,
+      "candidate": 0
+    },
+    "#p_SJ3": {
+      "gold": 1,
+      "previous": 1,
+      "candidate": 1
+    },
+    "#p_SMH1": {
+      "gold": 130,
+      "previous": 69,
+      "candidate": 82
+    },
+    "#p_SN1": {
+      "gold": 11,
+      "previous": 5,
+      "candidate": 5
+    },
+    "#p_TPH1": {
+      "gold": 420,
+      "previous": 231,
+      "candidate": 231
+    },
+    "#p_VVPP1": {
+      "gold": 13,
+      "previous": 8,
+      "candidate": 4
+    },
+    "#p_YAZ1": {
+      "gold": 143,
+      "previous": 131,
+      "candidate": 131
+    }
+  },
+  "wrong_pairs": {
+    "candidate": [
+      [
+        "d008:26168:26179",
+        "d066:6272:6277"
+      ],
+      [
+        "d008:26168:26179",
+        "d066:6381:6386"
+      ],
+      [
+        "d008:26168:26179",
+        "d066:7084:7089"
+      ],
+      [
+        "d016:2963:2970",
+        "d035:2560:2567"
+      ],
+      [
+        "d018:2657:2664",
+        "d035:2560:2567"
+      ],
+      [
+        "d018:2830:2837",
+        "d035:2560:2567"
+      ],
+      [
+        "d018:2970:2977",
+        "d035:2560:2567"
+      ],
+      [
+        "d021:353:360",
+        "d035:2560:2567"
+      ],
+      [
+        "d033:15600:15607",
+        "d035:2560:2567"
+      ],
+      [
+        "d056:126:133",
+        "d078:2252:2259"
+      ],
+      [
+        "d056:437:444",
+        "d078:2252:2259"
+      ],
+      [
+        "d056:1403:1410",
+        "d078:2252:2259"
+      ],
+      [
+        "d057:393:400",
+        "d078:2252:2259"
+      ],
+      [
+        "d057:886:893",
+        "d078:2252:2259"
+      ],
+      [
+        "d057:990:997",
+        "d078:2252:2259"
+      ],
+      [
+        "d057:2372:2379",
+        "d078:2252:2259"
+      ],
+      [
+        "d066:117:124",
+        "d078:2252:2259"
+      ],
+      [
+        "d066:1456:1463",
+        "d078:2252:2259"
+      ],
+      [
+        "d066:1674:1681",
+        "d078:2252:2259"
+      ],
+      [
+        "d066:2454:2461",
+        "d078:2252:2259"
+      ],
+      [
+        "d066:3410:3417",
+        "d078:2252:2259"
+      ],
+      [
+        "d066:5602:5609",
+        "d078:2252:2259"
+      ]
+    ],
+    "previous": [
+      [
+        "d012:11769:11785",
+        "d058:493:500"
+      ],
+      [
+        "d016:2963:2970",
+        "d035:2560:2567"
+      ],
+      [
+        "d018:2657:2664",
+        "d035:2560:2567"
+      ],
+      [
+        "d018:2830:2837",
+        "d035:2560:2567"
+      ],
+      [
+        "d018:2970:2977",
+        "d035:2560:2567"
+      ],
+      [
+        "d021:353:360",
+        "d035:2560:2567"
+      ],
+      [
+        "d033:15600:15607",
+        "d035:2560:2567"
+      ],
+      [
+        "d056:126:133",
+        "d078:2252:2259"
+      ],
+      [
+        "d056:437:444",
+        "d078:2252:2259"
+      ],
+      [
+        "d056:1403:1410",
+        "d078:2252:2259"
+      ],
+      [
+        "d057:393:400",
+        "d078:2252:2259"
+      ],
+      [
+        "d057:886:893",
+        "d078:2252:2259"
+      ],
+      [
+        "d057:990:997",
+        "d078:2252:2259"
+      ],
+      [
+        "d057:2372:2379",
+        "d078:2252:2259"
+      ],
+      [
+        "d066:117:124",
+        "d078:2252:2259"
+      ],
+      [
+        "d066:1456:1463",
+        "d078:2252:2259"
+      ],
+      [
+        "d066:1674:1681",
+        "d078:2252:2259"
+      ],
+      [
+        "d066:2454:2461",
+        "d078:2252:2259"
+      ],
+      [
+        "d066:3410:3417",
+        "d078:2252:2259"
+      ],
+      [
+        "d066:5602:5609",
+        "d078:2252:2259"
+      ]
+    ]
+  }
+}

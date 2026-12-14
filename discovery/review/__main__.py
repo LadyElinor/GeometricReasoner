@@ -33,12 +33,8 @@ def main():
         receipt["backend"] = "en_core_web_lg 3.8.0"
     pairs = review(graph, texts, scores, args.method, args.limit)
     if args.attribution:
-        from ..attribution import annotate, explain
-        people = annotate([{"id": k, "origin": graph["origins"][k], "text": v}
-                           for k, v in texts.items()])
-        for pair in pairs:
-            for side in ("left", "right"):
-                pair[side]["attribution"] = explain(people, pair[side])
+        from .attribution import with_attribution
+        pairs = with_attribution(pairs, texts, graph["origins"])
     print(json.dumps({**receipt, "method": args.method, "review_only": True,
                       "pairs": pairs}, indent=2))
 

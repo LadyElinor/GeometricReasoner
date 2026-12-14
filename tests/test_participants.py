@@ -33,3 +33,17 @@ class ParticipantIndex(unittest.TestCase):
         graph = resolve(docs("She replied.", "She agreed."))
         for m in graph["review_links"].values():
             self.assertIsNone(m["key"])
+
+    def test_review_is_an_overlay_and_follows_external_binding(self):
+        from discovery.review.attribution import with_attribution
+        records = docs("Alice Morgan arrived.", "Morgan spoke.")
+        texts = {d["id"]: d["text"] for d in records}
+        origins = {d["id"]: d["origin"] for d in records}
+        event = {"id": "1:7", "source": "1", "verb": [7, 12]}
+        pair = {"left": event, "right": event, "veto": "embedded"}
+        overlay, = with_attribution([pair], texts, origins)
+        self.assertNotIn("attribution", event)
+        self.assertEqual(overlay["veto"], "embedded")
+        mentions = overlay["left"]["attribution"]["mentions"]
+        self.assertEqual(mentions["1:0:6"]["review_link"]["via"], "0:0:12")
+        self.assertIn("0:0:12", mentions)
