@@ -1,0 +1,25 @@
+{
+  "archive": {
+    "raw": "9461db9494ae348c72c2d30e34f42837ff38dd55616556681f462d431b4b07e9",
+    "records": "f2fa59f2732b47f144a082d9a93c11db2fe4ce10255d33ac9bbc25b9e973a50c",
+    "labels": "8e6a30658d3bfb376b61b3593e6c1283368b6151ee76f5b6bbd5c4caa3585bb6",
+    "documents": 94,
+    "names": 1521,
+    "linked": 1520,
+    "identities": 119,
+    "signatures": 28
+  },
+  "news": {
+    "raw": "9648a6e273cbf5e09cec57f567a3f0aa6cdeb15ec9877274f4b11eebf87baa92",
+    "records": "fa9dc2a1416743d393551b4db6bb4aae089bad9f0be3b17280e717b5340baf8d",
+    "labels": "5e101e22366bf8181dee778c8a3106fdfe5218bb68d59c363ca832c43f0f68e5",
+    "paragraphs": 500,
+    "tags": {
+      "RightSpeaker": 114,
+      "LeftSpeaker": 119,
+      "Unknown": 34
+    },
+    "linked": 233,
+    "empty": 286
+  }
+}
