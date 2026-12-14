@@ -18,6 +18,8 @@ On **128 new pairs of controlled questions**, this model got both answers right 
 
 [Contextual identity and proposition preservation](docs/context.md) follows separately named items across sentences and keeps the content of reported statements in the graph. The Nixon report shows the original scores alongside an expanded measure for multiple participants.
 
+[Paraphrase review experiment](docs/similarity.md) tests whether a protected linear adjustment can improve retrieval. Both edits failed validation. The optional reader returns source-linked suggestions, and the proof graph stays unchanged.
+
 ## Run it
 
 Use Python 3.11 or newer from this checkout. The reasoner and its tests need only the standard library.

@@ -1,0 +1,1002 @@
+{
+  "controls_sha256": "2faf57372b1500900c7b1571ab4afe8083a785d57d5d0c21b208b382fb510849",
+  "models": {
+    "md": {
+      "fit": {
+        "free": {
+          "protected_rank": 0,
+          "fit_rank": 22,
+          "floor_sse": 1.0,
+          "fit_sse": 1.2894844204,
+          "max_drift": 0.7536175804
+        },
+        "protected": {
+          "protected_rank": 8,
+          "fit_rank": 21,
+          "floor_sse": 2.0,
+          "fit_sse": 2.1926190682,
+          "max_drift": 0.0
+        },
+        "collisions": [
+          [
+            "accept",
+            "approve",
+            "reject"
+          ],
+          [
+            "fix",
+            "repair",
+            "damage"
+          ]
+        ]
+      },
+      "validation": {
+        "cosine": {
+          "true_positives": 3,
+          "false_positives": 0,
+          "rank_wins": 5,
+          "ties": 0,
+          "triples": 6
+        },
+        "free": {
+          "true_positives": 2,
+          "false_positives": 3,
+          "rank_wins": 2,
+          "ties": 0,
+          "triples": 6
+        },
+        "protected": {
+          "true_positives": 4,
+          "false_positives": 1,
+          "rank_wins": 5,
+          "ties": 0,
+          "triples": 6
+        }
+      },
+      "selected": "cosine",
+      "test": {
+        "cosine": {
+          "true_positives": 2,
+          "false_positives": 0,
+          "rank_wins": 6,
+          "ties": 0,
+          "triples": 12
+        },
+        "free": {
+          "true_positives": 4,
+          "false_positives": 4,
+          "rank_wins": 6,
+          "ties": 0,
+          "triples": 12
+        },
+        "protected": {
+          "true_positives": 3,
+          "false_positives": 4,
+          "rank_wins": 6,
+          "ties": 0,
+          "triples": 12
+        }
+      },
+      "parsed": {
+        "related": {
+          "review": 1,
+          "below_threshold": 9,
+          "tense": 1,
+          "identical_vectors": 1
+        },
+        "distractor": {
+          "below_threshold": 12
+        },
+        "trace": [
+          {
+            "verbs": [
+              "fund",
+              "finance",
+              "audit"
+            ],
+            "related": [
+              "review",
+              0.57394562
+            ],
+            "distractor": [
+              "below_threshold",
+              0.18705492
+            ]
+          },
+          {
+            "verbs": [
+              "shorten",
+              "trim",
+              "lengthen"
+            ],
+            "related": [
+              "below_threshold",
+              0.07745254
+            ],
+            "distractor": [
+              "below_threshold",
+              0.41579645
+            ]
+          },
+          {
+            "verbs": [
+              "cross",
+              "traverse",
+              "approach"
+            ],
+            "related": [
+              "below_threshold",
+              0.22798393
+            ],
+            "distractor": [
+              "below_threshold",
+              0.16189172
+            ]
+          },
+          {
+            "verbs": [
+              "slice",
+              "cut",
+              "wash"
+            ],
+            "related": [
+              "tense",
+              null
+            ],
+            "distractor": [
+              "below_threshold",
+              0.20651741
+            ]
+          },
+          {
+            "verbs": [
+              "identify",
+              "detect",
+              "treat"
+            ],
+            "related": [
+              "below_threshold",
+              0.27900566
+            ],
+            "distractor": [
+              "below_threshold",
+              0.40861983
+            ]
+          },
+          {
+            "verbs": [
+              "depart",
+              "leave",
+              "enter"
+            ],
+            "related": [
+              "below_threshold",
+              0.25889671
+            ],
+            "distractor": [
+              "below_threshold",
+              0.3324313
+            ]
+          },
+          {
+            "verbs": [
+              "finish",
+              "complete",
+              "abandon"
+            ],
+            "related": [
+              "below_threshold",
+              0.25294217
+            ],
+            "distractor": [
+              "below_threshold",
+              0.11950131
+            ]
+          },
+          {
+            "verbs": [
+              "draw",
+              "sketch",
+              "erase"
+            ],
+            "related": [
+              "below_threshold",
+              0.06499941
+            ],
+            "distractor": [
+              "below_threshold",
+              0.35666097
+            ]
+          },
+          {
+            "verbs": [
+              "gather",
+              "harvest",
+              "plant"
+            ],
+            "related": [
+              "identical_vectors",
+              null
+            ],
+            "distractor": [
+              "below_threshold",
+              0.4239059
+            ]
+          },
+          {
+            "verbs": [
+              "verify",
+              "check",
+              "alter"
+            ],
+            "related": [
+              "below_threshold",
+              0.2331722
+            ],
+            "distractor": [
+              "below_threshold",
+              0.31768519
+            ]
+          },
+          {
+            "verbs": [
+              "win",
+              "claim",
+              "lose"
+            ],
+            "related": [
+              "below_threshold",
+              0.31797834
+            ],
+            "distractor": [
+              "below_threshold",
+              0.38129652
+            ]
+          },
+          {
+            "verbs": [
+              "distribute",
+              "dispense",
+              "store"
+            ],
+            "related": [
+              "below_threshold",
+              0.32470166
+            ],
+            "distractor": [
+              "below_threshold",
+              0.17901526
+            ]
+          }
+        ]
+      }
+    },
+    "lg": {
+      "fit": {
+        "free": {
+          "protected_rank": 0,
+          "fit_rank": 24,
+          "floor_sse": 0.0,
+          "fit_sse": 0.4105641598,
+          "max_drift": 0.2134769494
+        },
+        "protected": {
+          "protected_rank": 8,
+          "fit_rank": 24,
+          "floor_sse": 0.0,
+          "fit_sse": 0.4379934748,
+          "max_drift": 0.0
+        },
+        "collisions": []
+      },
+      "validation": {
+        "cosine": {
+          "true_positives": 3,
+          "false_positives": 2,
+          "rank_wins": 3,
+          "ties": 0,
+          "triples": 6
+        },
+        "free": {
+          "true_positives": 5,
+          "false_positives": 3,
+          "rank_wins": 3,
+          "ties": 0,
+          "triples": 6
+        },
+        "protected": {
+          "true_positives": 4,
+          "false_positives": 3,
+          "rank_wins": 4,
+          "ties": 0,
+          "triples": 6
+        }
+      },
+      "selected": "cosine",
+      "test": {
+        "cosine": {
+          "true_positives": 6,
+          "false_positives": 2,
+          "rank_wins": 10,
+          "ties": 0,
+          "triples": 12
+        },
+        "free": {
+          "true_positives": 8,
+          "false_positives": 3,
+          "rank_wins": 9,
+          "ties": 0,
+          "triples": 12
+        },
+        "protected": {
+          "true_positives": 6,
+          "false_positives": 3,
+          "rank_wins": 9,
+          "ties": 0,
+          "triples": 12
+        }
+      },
+      "parsed": {
+        "related": {
+          "review": 5,
+          "below_threshold": 6,
+          "tense": 1
+        },
+        "distractor": {
+          "below_threshold": 10,
+          "review": 2
+        },
+        "trace": [
+          {
+            "verbs": [
+              "fund",
+              "finance",
+              "audit"
+            ],
+            "related": [
+              "review",
+              0.60522019
+            ],
+            "distractor": [
+              "below_threshold",
+              0.41390734
+            ]
+          },
+          {
+            "verbs": [
+              "shorten",
+              "trim",
+              "lengthen"
+            ],
+            "related": [
+              "below_threshold",
+              0.25269912
+            ],
+            "distractor": [
+              "review",
+              0.80436279
+            ]
+          },
+          {
+            "verbs": [
+              "cross",
+              "traverse",
+              "approach"
+            ],
+            "related": [
+              "below_threshold",
+              0.36773905
+            ],
+            "distractor": [
+              "below_threshold",
+              0.29025194
+            ]
+          },
+          {
+            "verbs": [
+              "slice",
+              "cut",
+              "wash"
+            ],
+            "related": [
+              "tense",
+              null
+            ],
+            "distractor": [
+              "below_threshold",
+              0.23590547
+            ]
+          },
+          {
+            "verbs": [
+              "identify",
+              "detect",
+              "treat"
+            ],
+            "related": [
+              "review",
+              0.63986362
+            ],
+            "distractor": [
+              "below_threshold",
+              0.42387887
+            ]
+          },
+          {
+            "verbs": [
+              "depart",
+              "leave",
+              "enter"
+            ],
+            "related": [
+              "review",
+              0.53895797
+            ],
+            "distractor": [
+              "below_threshold",
+              0.33946945
+            ]
+          },
+          {
+            "verbs": [
+              "finish",
+              "complete",
+              "abandon"
+            ],
+            "related": [
+              "below_threshold",
+              0.38060236
+            ],
+            "distractor": [
+              "below_threshold",
+              0.1657455
+            ]
+          },
+          {
+            "verbs": [
+              "draw",
+              "sketch",
+              "erase"
+            ],
+            "related": [
+              "below_threshold",
+              0.45154635
+            ],
+            "distractor": [
+              "below_threshold",
+              0.30511737
+            ]
+          },
+          {
+            "verbs": [
+              "gather",
+              "harvest",
+              "plant"
+            ],
+            "related": [
+              "below_threshold",
+              0.46091177
+            ],
+            "distractor": [
+              "below_threshold",
+              0.29899402
+            ]
+          },
+          {
+            "verbs": [
+              "verify",
+              "check",
+              "alter"
+            ],
+            "related": [
+              "review",
+              0.60737105
+            ],
+            "distractor": [
+              "below_threshold",
+              0.35356834
+            ]
+          },
+          {
+            "verbs": [
+              "win",
+              "claim",
+              "lose"
+            ],
+            "related": [
+              "below_threshold",
+              0.38248557
+            ],
+            "distractor": [
+              "review",
+              0.59007253
+            ]
+          },
+          {
+            "verbs": [
+              "distribute",
+              "dispense",
+              "store"
+            ],
+            "related": [
+              "review",
+              0.50279178
+            ],
+            "distractor": [
+              "below_threshold",
+              0.28577587
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "cases": {
+    "challenger": {
+      "source_files": {
+        "d1": "v1ch2.htm",
+        "d2": "v1ch4.htm",
+        "d3": "v1ch5.htm",
+        "d4": "v5part2.htm",
+        "d5": "v5p940.jpg",
+        "d6": "v5p941.jpg",
+        "d7": "v5p942.jpg",
+        "d8": "v5p943.jpg",
+        "d9": "v4p684a.jpg",
+        "d10": "v4p684b.jpg"
+      },
+      "sources": {
+        "d1": "def252aac13262ba54cd10ca98bc65bde4157a9f8273296c80f1d41ec0041a0d",
+        "d2": "5d574fa544093dc8360d960e2f7e8829ef7720e5655f1171fcf74321a0cb584e",
+        "d3": "060f666ec69136d72cca8905a1287f291ae6443825c1d3fb1b35ad08d0959d27",
+        "d4": "cb380f5e4366acefdee95f602874ab14d6edb4fa9ffbb77c469513f5c0445252",
+        "d5": "19217cb7995ebfe73a5aab476d51bea1600e0b382d167f5751f9c002f12e25f9",
+        "d6": "d41e439ef0095eb7508f680bdd1eec7433dcb5f12712d433ce40f445ac62a790",
+        "d7": "3f6a57e7f6257e6ba2380715f89b6d2a6f4f1cfa1d1e92511a06cbab6919c90f",
+        "d8": "287c2f733643491d61151c2d2fe74ab6a72493c27c9cf83ea0af95e081ad96ab",
+        "d9": "a79d808e3c3a912fc6404d16ad7be13db5ae0ff9b942717504f460e305cb5d8b",
+        "d10": "ac88af14e81282ff4e58a2501ab6d4578867e6f08254480b7c129e69a086ddaa"
+      },
+      "events": 8488,
+      "md": {
+        "pairs": 2223,
+        "decisions": {
+          "embedded": 1093,
+          "modal": 481,
+          "polarity": 557,
+          "unresolved": 50,
+          "conditional": 42
+        },
+        "review": [],
+        "blocked_examples": [
+          {
+            "ids": [
+              "d3:80930",
+              "d4:158603"
+            ],
+            "spans": [
+              [
+                80901,
+                81232
+              ],
+              [
+                158566,
+                158620
+              ]
+            ],
+            "verbs": [
+              "have",
+              "raise"
+            ],
+            "cosine": 0.34054514,
+            "blocked_by": "conditional"
+          }
+        ]
+      },
+      "lg": {
+        "pairs": 2223,
+        "decisions": {
+          "embedded": 1093,
+          "modal": 481,
+          "polarity": 557,
+          "unresolved": 50,
+          "conditional": 42
+        },
+        "review": [],
+        "blocked_examples": [
+          {
+            "ids": [
+              "d3:80930",
+              "d4:158603"
+            ],
+            "spans": [
+              [
+                80901,
+                81232
+              ],
+              [
+                158566,
+                158620
+              ]
+            ],
+            "verbs": [
+              "have",
+              "raise"
+            ],
+            "cosine": 0.44028369,
+            "blocked_by": "conditional"
+          }
+        ]
+      },
+      "unchanged": true
+    },
+    "pentagon": {
+      "source_files": {
+        "d1": "usbrief",
+        "d2": "nytbrief",
+        "d3": "wpbrief",
+        "d4": "amicibrief",
+        "d5": "argument",
+        "d6": "court",
+        "d7": "study",
+        "d8": "second",
+        "d9": "dc",
+        "d10": "release",
+        "d11": "nara"
+      },
+      "sources": {
+        "d1": "bf88109bb4042bdeffac2aa97d9d42c4fad630ea851ebc86a39bb6adb7bb9f9c",
+        "d2": "2288545d0f99ff18df8490d660b6a2574fdd55da2cb28f48127dc2223aedea1d",
+        "d3": "dbe8a0dcb4c83f333568c0976882f2e82abfe8a2a4c39ffd34f66f6704ba9c57",
+        "d4": "71aaddb36e9f164b3d76e34fb60f509e23748d24f3747d8cd3b856c9107338a4",
+        "d5": "d1dd24e6aa81b0ab8478e6629c6b01103ca9e0ab51eef81a7885de3aa42ffad3",
+        "d6": "e637135ed1d7b41d5725535589f1050ad87c288f8ac1950f9ebdf0349c8a0d26",
+        "d7": "27c4e975768f4d83d5d2729268e404e4b0efd2d50b8a425d42368aba510ddf23",
+        "d8": "07bc8e77da2db01948e00de142d28ffe9f998f2471479be2eafc381ddb599c91",
+        "d9": "f47041edae9843b8430d8e60c42458d78783c011e65d21e7198278ffc5235096",
+        "d10": "11cda3265e0047a6bcc7f8b0defc3197762e349706285fac212b15489aeddaec",
+        "d11": "951201621a9c97ed41ce3cc46796f0462ba9291ff283cf3f9ca8545ce6a7a128"
+      },
+      "events": 11145,
+      "md": {
+        "pairs": 604,
+        "decisions": {
+          "modal": 124,
+          "polarity": 105,
+          "embedded": 300,
+          "time": 2,
+          "conditional": 11,
+          "unresolved": 62
+        },
+        "review": [],
+        "blocked_examples": [
+          {
+            "ids": [
+              "d1:33282",
+              "d6:9963"
+            ],
+            "spans": [
+              [
+                33032,
+                33428
+              ],
+              [
+                9761,
+                10150
+              ]
+            ],
+            "verbs": [
+              "threaten",
+              "endanger"
+            ],
+            "cosine": 0.74632178,
+            "blocked_by": "modal"
+          },
+          {
+            "ids": [
+              "d1:31642",
+              "d3:7946"
+            ],
+            "spans": [
+              [
+                31518,
+                31860
+              ],
+              [
+                7475,
+                7971
+              ]
+            ],
+            "verbs": [
+              "breach",
+              "damage"
+            ],
+            "cosine": 0.69137181,
+            "blocked_by": "modal"
+          },
+          {
+            "ids": [
+              "d2:22872",
+              "d3:7946"
+            ],
+            "spans": [
+              [
+                22563,
+                22901
+              ],
+              [
+                7475,
+                7971
+              ]
+            ],
+            "verbs": [
+              "breach",
+              "damage"
+            ],
+            "cosine": 0.69137181,
+            "blocked_by": "modal"
+          }
+        ]
+      },
+      "lg": {
+        "pairs": 604,
+        "decisions": {
+          "modal": 124,
+          "polarity": 105,
+          "embedded": 300,
+          "time": 2,
+          "conditional": 11,
+          "unresolved": 62
+        },
+        "review": [],
+        "blocked_examples": [
+          {
+            "ids": [
+              "d1:33282",
+              "d6:9963"
+            ],
+            "spans": [
+              [
+                33032,
+                33428
+              ],
+              [
+                9761,
+                10150
+              ]
+            ],
+            "verbs": [
+              "threaten",
+              "endanger"
+            ],
+            "cosine": 0.74632178,
+            "blocked_by": "modal"
+          },
+          {
+            "ids": [
+              "d1:3152",
+              "d3:6620"
+            ],
+            "spans": [
+              [
+                3137,
+                3263
+              ],
+              [
+                6441,
+                6691
+              ]
+            ],
+            "verbs": [
+              "seek",
+              "obtain"
+            ],
+            "cosine": 0.61002442,
+            "blocked_by": "embedded"
+          },
+          {
+            "ids": [
+              "d3:39144",
+              "d5:107761"
+            ],
+            "spans": [
+              [
+                39112,
+                39210
+              ],
+              [
+                107602,
+                107790
+              ]
+            ],
+            "verbs": [
+              "have",
+              "lack"
+            ],
+            "cosine": 0.57275318,
+            "blocked_by": "modal"
+          }
+        ]
+      },
+      "unchanged": true
+    },
+    "nixon": {
+      "source_files": {
+        "d1": "0.html",
+        "d2": "1.pdf",
+        "d3": "2.pdf",
+        "d4": "3.html",
+        "d5": "6.pdf",
+        "d6": "5.pdf"
+      },
+      "sources": {
+        "d1": "db708aeb2b8afc16c8d0c7e51dbd300e32c6628298b20a323434c536726f5615",
+        "d2": "d1bb82a465c22bde3bc32a89349891f45d913157cdd519f33c6f2f46f9389439",
+        "d3": "b24181d77393293dccd52578f79d029191ee182aad7e774f26077b8ede0e5951",
+        "d4": "dc032c1297e41582ff49be70437cfb2a65bcc09713bb1739f861a9c536d76e87",
+        "d5": "c15382e1bf5eaadc110b63576cd7b8e3505e47d0173fe8bd1528ca0088c6dd5d",
+        "d6": "572608103ba99fe325ec50ae4d115baa72d45334d6aa13d7b54306f5ba4d8094"
+      },
+      "events": 6557,
+      "md": {
+        "pairs": 1032,
+        "decisions": {
+          "embedded": 512,
+          "modal": 308,
+          "polarity": 168,
+          "unresolved": 27,
+          "conditional": 17
+        },
+        "review": [],
+        "blocked_examples": [
+          {
+            "ids": [
+              "d1:2045",
+              "d2:19956"
+            ],
+            "spans": [
+              [
+                1973,
+                2442
+              ],
+              [
+                19929,
+                20143
+              ]
+            ],
+            "verbs": [
+              "lack",
+              "have"
+            ],
+            "cosine": 0.6788313,
+            "blocked_by": "embedded"
+          },
+          {
+            "ids": [
+              "d1:2045",
+              "d3:21033"
+            ],
+            "spans": [
+              [
+                1973,
+                2442
+              ],
+              [
+                20990,
+                21067
+              ]
+            ],
+            "verbs": [
+              "lack",
+              "have"
+            ],
+            "cosine": 0.6788313,
+            "blocked_by": "embedded"
+          },
+          {
+            "ids": [
+              "d2:19956",
+              "d3:20468"
+            ],
+            "spans": [
+              [
+                19929,
+                20143
+              ],
+              [
+                20344,
+                20669
+              ]
+            ],
+            "verbs": [
+              "have",
+              "lack"
+            ],
+            "cosine": 0.6788313,
+            "blocked_by": "embedded"
+          }
+        ]
+      },
+      "lg": {
+        "pairs": 1032,
+        "decisions": {
+          "embedded": 512,
+          "modal": 308,
+          "polarity": 168,
+          "unresolved": 27,
+          "conditional": 17
+        },
+        "review": [],
+        "blocked_examples": [
+          {
+            "ids": [
+              "d1:2045",
+              "d2:19956"
+            ],
+            "spans": [
+              [
+                1973,
+                2442
+              ],
+              [
+                19929,
+                20143
+              ]
+            ],
+            "verbs": [
+              "lack",
+              "have"
+            ],
+            "cosine": 0.57275318,
+            "blocked_by": "embedded"
+          },
+          {
+            "ids": [
+              "d1:2045",
+              "d3:21033"
+            ],
+            "spans": [
+              [
+                1973,
+                2442
+              ],
+              [
+                20990,
+                21067
+              ]
+            ],
+            "verbs": [
+              "lack",
+              "have"
+            ],
+            "cosine": 0.57275318,
+            "blocked_by": "embedded"
+          },
+          {
+            "ids": [
+              "d2:19956",
+              "d3:20468"
+            ],
+            "spans": [
+              [
+                19929,
+                20143
+              ],
+              [
+                20344,
+                20669
+              ]
+            ],
+            "verbs": [
+              "have",
+              "lack"
+            ],
+            "cosine": 0.57275318,
+            "blocked_by": "embedded"
+          }
+        ]
+      },
+      "unchanged": true
+    }
+  }
+}
