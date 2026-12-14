@@ -18,6 +18,7 @@ def main():
     p.add_argument("--seed", type=int, default=42)
     p.add_argument("--case-dir", type=Path, help="optional local SAP CASE checkpoint")
     p.add_argument("--header-only", action="store_true", help="disable context rows for SAP CASE")
+    p.add_argument("--attribution", action="store_true", help="include source-bound people and speech")
     args = p.parse_args()
     if args.header_only and not args.case_dir:
         p.error("--header-only requires --case-dir")
@@ -30,8 +31,16 @@ def main():
     else:
         receipt, scores = rank(graph, texts, vectors("lg"), args.seed)
         receipt["backend"] = "en_core_web_lg 3.8.0"
+    pairs = review(graph, texts, scores, args.method, args.limit)
+    if args.attribution:
+        from ..attribution import annotate, explain
+        people = annotate([{"id": k, "origin": graph["origins"][k], "text": v}
+                           for k, v in texts.items()])
+        for pair in pairs:
+            for side in ("left", "right"):
+                pair[side]["attribution"] = explain(people, pair[side])
     print(json.dumps({**receipt, "method": args.method, "review_only": True,
-                      "pairs": review(graph, texts, scores, args.method, args.limit)}, indent=2))
+                      "pairs": pairs}, indent=2))
 
 
 if __name__ == "__main__":
