@@ -1,0 +1,538 @@
+{
+  "frozen": {
+    "attribution.py": "776b352694014fbb9b7a3a2b6f7d2366867f894623d553407ed55c23b21de38a",
+    "transfer/sources.py": "dc0ed19803da83dff90a38ad0eff422cb39f54273c929940ad15b1db171b4b6b",
+    "transfer/scoring.py": "b751639381d4700441e83215b14f355df385935ec07e942e60f281fb1d3d9801"
+  },
+  "reference": {
+    "archive": {
+      "raw": "9461db9494ae348c72c2d30e34f42837ff38dd55616556681f462d431b4b07e9",
+      "records": "f2fa59f2732b47f144a082d9a93c11db2fe4ce10255d33ac9bbc25b9e973a50c",
+      "labels": "8e6a30658d3bfb376b61b3593e6c1283368b6151ee76f5b6bbd5c4caa3585bb6",
+      "documents": 94,
+      "names": 1521,
+      "linked": 1520,
+      "identities": 119,
+      "signatures": 28
+    },
+    "news": {
+      "raw": "9648a6e273cbf5e09cec57f567a3f0aa6cdeb15ec9877274f4b11eebf87baa92",
+      "records": "fa9dc2a1416743d393551b4db6bb4aae089bad9f0be3b17280e717b5340baf8d",
+      "labels": "5e101e22366bf8181dee778c8a3106fdfe5218bb68d59c363ca832c43f0f68e5",
+      "paragraphs": 500,
+      "tags": {
+        "RightSpeaker": 114,
+        "LeftSpeaker": 119,
+        "Unknown": 34
+      },
+      "linked": 233,
+      "empty": 286
+    }
+  },
+  "archive": {
+    "early": {
+      "documents": 47,
+      "linked_mentions": 822,
+      "detected": 716,
+      "resolved": 286,
+      "signatures": {
+        "gold": 14,
+        "predicted": 7,
+        "correct": 6,
+        "wrong": 1,
+        "missed": 8,
+        "precision": 0.857143,
+        "recall": 0.428571,
+        "f1": 0.571429
+      },
+      "signers_with_only_correct_cross_document_links": [
+        "d002:1783:1802",
+        "d012:663:675",
+        "d025:2769:2781",
+        "d029:539:558",
+        "d030:1310:1322"
+      ],
+      "pairs": {
+        "all": {
+          "exact": {
+            "gold": 22730,
+            "predicted": 16811,
+            "correct": 16298,
+            "wrong": 513,
+            "missed": 6432,
+            "precision": 0.969484,
+            "recall": 0.717026,
+            "f1": 0.82436
+          },
+          "previous": {
+            "gold": 22730,
+            "predicted": 17108,
+            "correct": 16593,
+            "wrong": 515,
+            "missed": 6137,
+            "precision": 0.969897,
+            "recall": 0.730004,
+            "f1": 0.833024
+          },
+          "resolved": {
+            "gold": 22730,
+            "predicted": 5704,
+            "correct": 5701,
+            "wrong": 3,
+            "missed": 17029,
+            "precision": 0.999474,
+            "recall": 0.250814,
+            "f1": 0.400999
+          }
+        },
+        "changed_wording": {
+          "exact": {
+            "gold": 4239,
+            "predicted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "missed": 4239,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "previous": {
+            "gold": 4239,
+            "predicted": 297,
+            "correct": 295,
+            "wrong": 2,
+            "missed": 3944,
+            "precision": 0.993266,
+            "recall": 0.069592,
+            "f1": 0.130071
+          },
+          "resolved": {
+            "gold": 4239,
+            "predicted": 371,
+            "correct": 368,
+            "wrong": 3,
+            "missed": 3871,
+            "precision": 0.991914,
+            "recall": 0.086813,
+            "f1": 0.159653
+          }
+        },
+        "from_located_signature": {
+          "exact": {
+            "gold": 212,
+            "predicted": 7,
+            "correct": 7,
+            "wrong": 0,
+            "missed": 205,
+            "precision": 1.0,
+            "recall": 0.033019,
+            "f1": 0.063927
+          },
+          "previous": {
+            "gold": 212,
+            "predicted": 165,
+            "correct": 165,
+            "wrong": 0,
+            "missed": 47,
+            "precision": 1.0,
+            "recall": 0.778302,
+            "f1": 0.875332
+          },
+          "resolved": {
+            "gold": 212,
+            "predicted": 105,
+            "correct": 105,
+            "wrong": 0,
+            "missed": 107,
+            "precision": 1.0,
+            "recall": 0.495283,
+            "f1": 0.662461
+          }
+        }
+      },
+      "examples": {
+        "same_hit": [
+          "d002:935:943",
+          "d003:1338:1346"
+        ],
+        "missed": [
+          "d002:935:943",
+          "d003:2662:2670"
+        ],
+        "different_hit": [
+          "d002:935:943",
+          "d021:1156:1169"
+        ],
+        "wrong": [
+          "d006:2634:2642",
+          "d028:814:827"
+        ]
+      },
+      "sha256": "f337e819c24592d405ee0a7bbb5beb3fe25a7540f83adaf933b1080a3b26a7c7",
+      "role_endpoints": 899,
+      "report_candidates": 233,
+      "kinds": {
+        "surname": 840,
+        "name": 209,
+        "ambiguous": 611,
+        "role": 158,
+        "short": 150,
+        "unresolved": 311,
+        "pronoun": 1
+      }
+    },
+    "full": {
+      "documents": 94,
+      "linked_mentions": 1520,
+      "detected": 1330,
+      "resolved": 392,
+      "signatures": {
+        "gold": 28,
+        "predicted": 14,
+        "correct": 12,
+        "wrong": 2,
+        "missed": 16,
+        "precision": 0.857143,
+        "recall": 0.428571,
+        "f1": 0.571429
+      },
+      "signers_with_only_correct_cross_document_links": [
+        "d002:1783:1802",
+        "d012:663:675",
+        "d025:2769:2781",
+        "d029:539:558",
+        "d030:1310:1322",
+        "d034:2232:2237",
+        "d062:1218:1230",
+        "d072:2730:2742",
+        "d091:3883:3895",
+        "d095:1359:1371"
+      ],
+      "pairs": {
+        "all": {
+          "exact": {
+            "gold": 81638,
+            "predicted": 61434,
+            "correct": 60723,
+            "wrong": 711,
+            "missed": 20915,
+            "precision": 0.988427,
+            "recall": 0.743808,
+            "f1": 0.848845
+          },
+          "previous": {
+            "gold": 81638,
+            "predicted": 61866,
+            "correct": 61151,
+            "wrong": 715,
+            "missed": 20487,
+            "precision": 0.988443,
+            "recall": 0.749051,
+            "f1": 0.852255
+          },
+          "resolved": {
+            "gold": 81638,
+            "predicted": 2988,
+            "correct": 2975,
+            "wrong": 13,
+            "missed": 78663,
+            "precision": 0.995649,
+            "recall": 0.036441,
+            "f1": 0.070309
+          }
+        },
+        "changed_wording": {
+          "exact": {
+            "gold": 12881,
+            "predicted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "missed": 12881,
+            "precision": null,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "previous": {
+            "gold": 12881,
+            "predicted": 432,
+            "correct": 428,
+            "wrong": 4,
+            "missed": 12453,
+            "precision": 0.990741,
+            "recall": 0.033227,
+            "f1": 0.064298
+          },
+          "resolved": {
+            "gold": 12881,
+            "predicted": 298,
+            "correct": 289,
+            "wrong": 9,
+            "missed": 12592,
+            "precision": 0.969799,
+            "recall": 0.022436,
+            "f1": 0.043858
+          }
+        },
+        "from_located_signature": {
+          "exact": {
+            "gold": 661,
+            "predicted": 118,
+            "correct": 118,
+            "wrong": 0,
+            "missed": 543,
+            "precision": 1.0,
+            "recall": 0.178517,
+            "f1": 0.302953
+          },
+          "previous": {
+            "gold": 661,
+            "predicted": 191,
+            "correct": 191,
+            "wrong": 0,
+            "missed": 470,
+            "precision": 1.0,
+            "recall": 0.288956,
+            "f1": 0.448357
+          },
+          "resolved": {
+            "gold": 661,
+            "predicted": 119,
+            "correct": 119,
+            "wrong": 0,
+            "missed": 542,
+            "precision": 1.0,
+            "recall": 0.18003,
+            "f1": 0.305128
+          }
+        }
+      },
+      "examples": {
+        "missed": [
+          "d002:935:943",
+          "d003:1338:1346"
+        ],
+        "same_hit": [
+          "d002:1783:1802",
+          "d029:539:558"
+        ],
+        "different_hit": [
+          "d003:21695:21703",
+          "d062:37:51"
+        ],
+        "wrong": [
+          "d009:3972:3976",
+          "d022:380:395"
+        ]
+      },
+      "sha256": "69f516c442a817378890241f5e0689c3b187387fdaeb25ab6e0dde56dc97750e",
+      "role_endpoints": 1957,
+      "report_candidates": 511,
+      "kinds": {
+        "surname": 1776,
+        "ambiguous": 1357,
+        "name": 417,
+        "role": 204,
+        "short": 193,
+        "unresolved": 675,
+        "pronoun": 2
+      }
+    },
+    "withdrawal_verified": true,
+    "reversed_restoration_verified": true,
+    "earlier_person_keys_changed": 255,
+    "examples_changed": [
+      "d002:935:943",
+      "d003:1338:1346",
+      "d003:5587:5594",
+      "d003:21695:21703",
+      "d005:1289:1295"
+    ]
+  },
+  "quotes": {
+    "proximity": {
+      "joint": {
+        "gold": 233,
+        "predicted": 402,
+        "correct": 120,
+        "wrong": 282,
+        "missed": 113,
+        "precision": 0.298507,
+        "recall": 0.515021,
+        "f1": 0.377953
+      },
+      "wrong_speaker_at_exact_quote": 39,
+      "unmatched_quote_span": 74,
+      "attributed_despite_unknown": 15,
+      "predictions_in_empty_paragraphs": 200,
+      "examples": {
+        "correct": [
+          [
+            "q005",
+            2,
+            52,
+            60,
+            65
+          ],
+          [
+            "q005",
+            70,
+            225,
+            60,
+            65
+          ],
+          [
+            "q020",
+            165,
+            226,
+            234,
+            239
+          ]
+        ],
+        "wrong_speaker": [
+          [
+            "q021",
+            67,
+            110,
+            115,
+            126
+          ],
+          [
+            "q036",
+            2,
+            67,
+            79,
+            86
+          ],
+          [
+            "q036",
+            111,
+            162,
+            79,
+            86
+          ]
+        ],
+        "unrecovered": [
+          [
+            "q011",
+            2,
+            131,
+            134,
+            137
+          ],
+          [
+            "q011",
+            167,
+            298,
+            134,
+            137
+          ],
+          [
+            "q012",
+            2,
+            81,
+            84,
+            89
+          ]
+        ]
+      },
+      "sha256": "d3fa79517b46c3c6fa4977604d132cd38f108b65bdd15a3354ae38d40df708d0"
+    },
+    "reader": {
+      "joint": {
+        "gold": 233,
+        "predicted": 224,
+        "correct": 99,
+        "wrong": 125,
+        "missed": 134,
+        "precision": 0.441964,
+        "recall": 0.424893,
+        "f1": 0.43326
+      },
+      "wrong_speaker_at_exact_quote": 8,
+      "unmatched_quote_span": 126,
+      "attributed_despite_unknown": 0,
+      "predictions_in_empty_paragraphs": 93,
+      "examples": {
+        "correct": [
+          [
+            "q005",
+            2,
+            52,
+            60,
+            65
+          ],
+          [
+            "q011",
+            2,
+            131,
+            134,
+            137
+          ],
+          [
+            "q011",
+            167,
+            298,
+            134,
+            137
+          ]
+        ],
+        "wrong_speaker": [
+          [
+            "q021",
+            67,
+            110,
+            115,
+            126
+          ],
+          [
+            "q037",
+            2,
+            65,
+            81,
+            90
+          ],
+          [
+            "q093",
+            76,
+            256,
+            259,
+            261
+          ]
+        ],
+        "unrecovered": [
+          [
+            "q005",
+            70,
+            225,
+            60,
+            65
+          ],
+          [
+            "q012",
+            2,
+            81,
+            84,
+            89
+          ],
+          [
+            "q012",
+            125,
+            228,
+            84,
+            89
+          ]
+        ]
+      },
+      "sha256": "1f88323ded59987d29eefce5abffd9f3aeb86e61889fd2040edb24a46d2842dc"
+    },
+    "shared_quotes": {
+      "both_assigned": 163,
+      "linked_in_reference": 78,
+      "correct": {
+        "proximity": 65,
+        "reader": 71
+      }
+    }
+  },
+  "passed": false
+}
