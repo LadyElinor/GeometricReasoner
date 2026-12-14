@@ -1,0 +1,18 @@
+{
+  "china": {
+    "raw": "e7864f0cbed252263c8b3d3d69f506219dfd6df1cfff518cef593fa9dc726d9c",
+    "records": "25d3e315090772a627a3a92b69d97ef91c09fc1b1dab3593a9f7a8d5f622a78e",
+    "labels": "474f81431919ede3d212d8d3d265f7b3cc16ed4c1a3c59fbf81a8dd469923e33",
+    "documents": 93,
+    "linked": 1723,
+    "individuals": 128
+  },
+  "economy": {
+    "raw": "62402cdcccdeeca1d6eeb47e2984d2287ea648c5591443347ecfb5eee5e87d93",
+    "records": "1b5a771dec00ce30d93383d5a7230e0ebb17aaec8b940143ad1985ec79456b9b",
+    "labels": "ab3a01ba6129a3139a5d2a142c3a7b76d61e37917edc9288455c6ec163af6f08",
+    "documents": 91,
+    "linked": 824,
+    "individuals": 87
+  }
+}
