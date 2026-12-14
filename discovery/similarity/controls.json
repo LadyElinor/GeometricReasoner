@@ -1,0 +1,44 @@
+{
+  "fit": [
+    ["Teams", "start", "begin", "end", "the project"],
+    ["Reviewers", "accept", "approve", "reject", "the proposal"],
+    ["Workers", "build", "construct", "demolish", "the bridge"],
+    ["Managers", "delay", "postpone", "cancel", "the meeting"],
+    ["Editors", "remove", "delete", "insert", "the paragraph"],
+    ["Crews", "fix", "repair", "damage", "the motor"],
+    ["Companies", "purchase", "buy", "sell", "the building"],
+    ["Authors", "write", "compose", "read", "the letter"],
+    ["Couriers", "deliver", "transport", "collect", "the parcel"],
+    ["Firms", "hire", "employ", "dismiss", "the designer"],
+    ["Analysts", "predict", "forecast", "record", "the decline"],
+    ["Organizers", "select", "choose", "invite", "the speaker"]
+  ],
+  "protect": [
+    ["Parents", "permit", "allow", "forbid", "the visit"],
+    ["Technicians", "connect", "link", "disconnect", "the devices"],
+    ["Teachers", "assist", "help", "hinder", "the students"],
+    ["Staff", "lock", "secure", "unlock", "the door"]
+  ],
+  "validation": [
+    ["Librarians", "lend", "loan", "borrow", "the book"],
+    ["Drivers", "stop", "halt", "resume", "the journey"],
+    ["Children", "drop", "release", "catch", "the ball"],
+    ["Residents", "oppose", "resist", "support", "the change"],
+    ["Factories", "produce", "manufacture", "consume", "the goods"],
+    ["Researchers", "examine", "inspect", "ignore", "the samples"]
+  ],
+  "test": [
+    ["Sponsors", "fund", "finance", "audit", "the program"],
+    ["Tailors", "shorten", "trim", "lengthen", "the sleeves"],
+    ["Hikers", "cross", "traverse", "approach", "the valley"],
+    ["Cooks", "slice", "cut", "wash", "the fruit"],
+    ["Doctors", "identify", "detect", "treat", "the infection"],
+    ["Guests", "depart", "leave", "enter", "the building"],
+    ["Students", "finish", "complete", "abandon", "the course"],
+    ["Artists", "draw", "sketch", "erase", "the portrait"],
+    ["Farmers", "gather", "harvest", "plant", "the crop"],
+    ["Auditors", "verify", "check", "alter", "the totals"],
+    ["Players", "win", "claim", "lose", "the prize"],
+    ["Volunteers", "distribute", "dispense", "store", "the supplies"]
+  ]
+}
