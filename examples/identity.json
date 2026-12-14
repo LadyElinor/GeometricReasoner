@@ -1,0 +1,5 @@
+[
+  {"id":"a","origin":"record-1","text":"2020-01-01\nDirector Alice Morgan signed the plan."},
+  {"id":"b","origin":"record-2","text":"2024-05-02\nDirector Ben Morgan accepted the plan."},
+  {"id":"c","origin":"record-3","text":"2024-05-06\nDirector Morgan spoke."}
+]
