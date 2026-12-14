@@ -66,28 +66,34 @@ def compare(a, b, lookup, delta):
     return ("review" if value >= THRESHOLD else "below_threshold"), value
 
 
-def retrieve(graph, lookup, delta):
+def candidates(graph):
+    """The shared pool before exclusions, without a decision about equivalence."""
     buckets = defaultdict(list)
     for e in graph["events"]:
         roles = role_key(e)
         if all(roles):
             buckets[roles].append(e)
-    counts, proposals = Counter(), []
-
-    def witness(e):
-        return {"id": e["id"], "source": e["source"], "origin": graph["origins"][e["source"]],
-                "span": e["span"], "verb": e["verb"], "predicate": e["predicate"],
-                "passage": e["passage"], "proposition": e["proposition"]["id"],
-                "bindings": {k: graph["aliases"][k]["spans"] for k in e["proposition"]["bindings"]}}
-
     for group in buckets.values():
         for a, b in combinations(group, 2):
-            if a["source"] == b["source"] or a["predicate"] == b["predicate"]:
-                continue
-            action, value = compare(a, b, lookup, delta)
-            counts[action] += 1
-            if action == "review":
-                proposals.append({"score": round(value, 8), "left": witness(a), "right": witness(b)})
+            if a["source"] != b["source"] and a["predicate"] != b["predicate"]:
+                yield a, b
+
+
+def witness(graph, e):
+    return {"id": e["id"], "source": e["source"], "origin": graph["origins"][e["source"]],
+            "span": e["span"], "verb": e["verb"], "predicate": e["predicate"],
+            "passage": e["passage"], "proposition": e["proposition"]["id"],
+            "bindings": {k: graph["aliases"][k]["spans"] for k in e["proposition"]["bindings"]}}
+
+
+def retrieve(graph, lookup, delta):
+    counts, proposals = Counter(), []
+    for a, b in candidates(graph):
+        action, value = compare(a, b, lookup, delta)
+        counts[action] += 1
+        if action == "review":
+            proposals.append({"score": round(value, 8), "left": witness(graph, a),
+                              "right": witness(graph, b)})
     proposals.sort(key=lambda x: (-x["score"], x["left"]["id"], x["right"]["id"]))
     return {"sources": graph["sources"], "events": len(graph["events"]),
             "pairs": sum(counts.values()), "decisions": dict(counts), "review": proposals}
