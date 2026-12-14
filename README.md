@@ -20,6 +20,8 @@ On **128 new pairs of controlled questions**, this model got both answers right 
 
 [Paraphrase review experiment](docs/similarity.md) tests whether a protected linear adjustment can improve retrieval. Both edits failed validation. The optional reader returns source-linked suggestions, and the proof graph stays unchanged.
 
+[Contextual passage review](docs/review.md) compares four ways to rank related passages from the three historical packets. Prioritizing explicit actors and objects helped more than adding context alone. Source withdrawal rebuilds the rankings.
+
 ## Run it
 
 Use Python 3.11 or newer from this checkout. The reasoner and its tests need only the standard library.

@@ -1,0 +1,5009 @@
+{
+  "frozen": {
+    "judge1.json": "7d512611154bac5c18d863da28474f132bb19a5e13b1b8562045d217d8186622",
+    "judge2.json": "ee18a59b2fab6d8a556c56dd28f80e714b2a27d2a7cf3309b71fe693c3c7bf6c",
+    "pairs.json": "25866bbe2323e5e763613be4e45d22e250517df4e991a0395432e18805af3636",
+    "PROTOCOL.md": "c35928d53cacb0773e24806126c580de5ac261f52ff801075df608aab3dd4261",
+    "rank.py": "62b7fc7373767c0897f0d7e50ecd7b9eede47880717e265915c2820d92990bfc"
+  },
+  "worksheet": "2cb5344df2fe441be10df382607f8fe6a551f5ae4b8d63ed0d28ef83074eb106",
+  "cases": {
+    "challenger": {
+      "source_files": {
+        "d1": "v1ch2.htm",
+        "d2": "v1ch4.htm",
+        "d3": "v1ch5.htm",
+        "d4": "v5part2.htm",
+        "d5": "v5p940.jpg",
+        "d6": "v5p941.jpg",
+        "d7": "v5p942.jpg",
+        "d8": "v5p943.jpg",
+        "d9": "v4p684a.jpg",
+        "d10": "v4p684b.jpg"
+      },
+      "full": {
+        "seed": 42,
+        "anchors": [
+          "d3:18583",
+          "d4:41730",
+          "d2:59140",
+          "d4:207737",
+          "d1:13298",
+          "d2:95662",
+          "d4:242285",
+          "d4:23911",
+          "d4:134658",
+          "d4:72440",
+          "d2:21627",
+          "d1:19754",
+          "d2:86812",
+          "d3:57889",
+          "d2:41134",
+          "d4:81807",
+          "d4:85782",
+          "d4:168778",
+          "d1:19882",
+          "d4:82619",
+          "d4:156315",
+          "d4:108120",
+          "d4:24780",
+          "d3:100096",
+          "d4:83305",
+          "d3:13872",
+          "d3:111486",
+          "d4:64329",
+          "d4:95769",
+          "d4:173595",
+          "d1:12656",
+          "d4:87422",
+          "d4:141486",
+          "d4:149155",
+          "d2:9704",
+          "d4:68857",
+          "d3:114747",
+          "d2:34559",
+          "d4:147714",
+          "d4:170425",
+          "d4:106550",
+          "d3:106730",
+          "d2:93128",
+          "d4:75490",
+          "d4:9397",
+          "d1:6504",
+          "d4:225336",
+          "d4:240604",
+          "d3:13932",
+          "d3:65460",
+          "d4:78297",
+          "d4:238380",
+          "d4:101140",
+          "d4:18078",
+          "d4:24732",
+          "d4:226509",
+          "d3:15792",
+          "d3:103267",
+          "d2:19347",
+          "d4:182817",
+          "d3:15407",
+          "d3:92565",
+          "d4:186711",
+          "d4:83584",
+          "d4:35784",
+          "d3:27316",
+          "d4:74651",
+          "d3:45920",
+          "d3:10400",
+          "d4:13498",
+          "d1:17660",
+          "d4:108338",
+          "d4:98394",
+          "d4:50824",
+          "d4:173353",
+          "d4:203409",
+          "d4:94322",
+          "d3:6381",
+          "d4:240615",
+          "d4:128564",
+          "d3:40961",
+          "d3:28219",
+          "d3:54457",
+          "d4:221894",
+          "d4:84403",
+          "d1:13390",
+          "d4:98774",
+          "d2:81927",
+          "d4:59609",
+          "d4:23336",
+          "d4:176564",
+          "d4:197961",
+          "d4:181207",
+          "d4:139808",
+          "d3:27528",
+          "d3:49326",
+          "d4:226332",
+          "d4:44229",
+          "d4:57968",
+          "d4:119859",
+          "d2:63591",
+          "d3:27250",
+          "d1:1951",
+          "d3:14141",
+          "d4:225108",
+          "d4:155653",
+          "d4:166641",
+          "d4:146837",
+          "d3:30114",
+          "d4:104780",
+          "d4:93793",
+          "d3:38903",
+          "d2:79892",
+          "d1:14129",
+          "d1:18094",
+          "d4:132788",
+          "d4:205001",
+          "d4:15315",
+          "d4:189284",
+          "d4:191716",
+          "d4:27499",
+          "d2:82349",
+          "d4:119983"
+        ],
+        "graph_sha256": "86c669d099b7c7c50b5ec8905d3109b76c018bc34957e76f35ccaf93aaf37400",
+        "sources": {
+          "d1": "def252aac13262ba54cd10ca98bc65bde4157a9f8273296c80f1d41ec0041a0d",
+          "d10": "ac88af14e81282ff4e58a2501ab6d4578867e6f08254480b7c129e69a086ddaa",
+          "d2": "5d574fa544093dc8360d960e2f7e8829ef7720e5655f1171fcf74321a0cb584e",
+          "d3": "060f666ec69136d72cca8905a1287f291ae6443825c1d3fb1b35ad08d0959d27",
+          "d4": "cb380f5e4366acefdee95f602874ab14d6edb4fa9ffbb77c469513f5c0445252",
+          "d5": "19217cb7995ebfe73a5aab476d51bea1600e0b382d167f5751f9c002f12e25f9",
+          "d6": "d41e439ef0095eb7508f680bdd1eec7433dcb5f12712d433ce40f445ac62a790",
+          "d7": "3f6a57e7f6257e6ba2380715f89b6d2a6f4f1cfa1d1e92511a06cbab6919c90f",
+          "d8": "287c2f733643491d61151c2d2fe74ab6a72493c27c9cf83ea0af95e081ad96ab",
+          "d9": "a79d808e3c3a912fc6404d16ad7be13db5ae0ff9b942717504f460e305cb5d8b"
+        },
+        "origins": {
+          "d1": "archive",
+          "d10": "archive",
+          "d2": "archive",
+          "d3": "archive",
+          "d4": "archive",
+          "d5": "archive",
+          "d6": "archive",
+          "d7": "archive",
+          "d8": "archive",
+          "d9": "archive"
+        },
+        "pool": 2223,
+        "scored": 2135,
+        "exclusions": {
+          "embedded": 1093,
+          "modal": 481,
+          "polarity": 557,
+          "unresolved": 50,
+          "conditional": 42
+        }
+      },
+      "evidence": {
+        "signed": {
+          "Supported": 3043,
+          "Unknown": 5416
+        },
+        "modal": {
+          "Unknown": 2
+        },
+        "conflicts": []
+      },
+      "seed_overlap": {
+        "7": {
+          "predicate": 5,
+          "row": 5,
+          "context": 4,
+          "structured": 5
+        },
+        "99": {
+          "predicate": 5,
+          "row": 5,
+          "context": 4,
+          "structured": 5
+        }
+      },
+      "withdraw": [
+        "d1",
+        "d2",
+        "d3"
+      ],
+      "reduced": {
+        "seed": 42,
+        "anchors": [
+          "d4:41730",
+          "d4:207737",
+          "d4:242285",
+          "d4:23911",
+          "d4:134658",
+          "d4:72440",
+          "d4:81807",
+          "d4:85782",
+          "d4:168778",
+          "d4:82619",
+          "d4:156315",
+          "d4:108120",
+          "d4:24780",
+          "d4:83305",
+          "d4:64329",
+          "d4:95769",
+          "d4:173595",
+          "d4:87422",
+          "d4:141486",
+          "d4:149155",
+          "d4:68857",
+          "d4:147714",
+          "d4:170425",
+          "d4:106550",
+          "d4:75490",
+          "d4:9397",
+          "d4:225336",
+          "d4:240604",
+          "d4:78297",
+          "d4:238380",
+          "d4:101140",
+          "d4:18078",
+          "d4:24732",
+          "d4:226509",
+          "d4:182817",
+          "d4:186711",
+          "d4:83584",
+          "d4:35784",
+          "d4:74651",
+          "d4:13498",
+          "d4:108338",
+          "d4:98394",
+          "d4:50824",
+          "d4:173353",
+          "d4:203409",
+          "d4:94322",
+          "d4:240615",
+          "d4:128564",
+          "d4:221894",
+          "d4:84403",
+          "d4:98774",
+          "d4:59609",
+          "d4:23336",
+          "d4:176564",
+          "d4:197961",
+          "d4:181207",
+          "d4:139808",
+          "d4:226332",
+          "d4:44229",
+          "d4:57968",
+          "d4:119859",
+          "d4:225108",
+          "d4:155653",
+          "d4:166641",
+          "d4:146837",
+          "d4:104780",
+          "d4:93793",
+          "d4:132788",
+          "d4:205001",
+          "d4:15315",
+          "d4:189284",
+          "d4:191716",
+          "d4:27499",
+          "d4:119983",
+          "d4:131424",
+          "d4:199042",
+          "d4:132423",
+          "d4:8940",
+          "d4:245511",
+          "d4:217261",
+          "d4:219473",
+          "d4:230667",
+          "d4:167100",
+          "d4:26000",
+          "d4:68043",
+          "d4:32675",
+          "d4:84828",
+          "d4:35411",
+          "d4:156842",
+          "d4:166826",
+          "d4:165177",
+          "d4:32341",
+          "d4:159581",
+          "d4:163642",
+          "d4:32985",
+          "d4:99937",
+          "d4:32070",
+          "d4:152236",
+          "d4:87214",
+          "d4:84436",
+          "d4:135570",
+          "d4:107219",
+          "d4:118328",
+          "d4:50607",
+          "d4:233830",
+          "d4:235424",
+          "d4:13272",
+          "d4:18120",
+          "d4:64067",
+          "d4:127835",
+          "d4:188756",
+          "d4:94488",
+          "d4:201389",
+          "d4:35310",
+          "d4:125720",
+          "d4:213360",
+          "d4:207988",
+          "d4:174359",
+          "d4:79415",
+          "d4:32608",
+          "d4:212502"
+        ],
+        "graph_sha256": "8b6be4e3ff60f3a911eabfca11cd313c754437f0dec32af75d73ad8f4692e049",
+        "sources": {
+          "d10": "ac88af14e81282ff4e58a2501ab6d4578867e6f08254480b7c129e69a086ddaa",
+          "d4": "cb380f5e4366acefdee95f602874ab14d6edb4fa9ffbb77c469513f5c0445252",
+          "d5": "19217cb7995ebfe73a5aab476d51bea1600e0b382d167f5751f9c002f12e25f9",
+          "d6": "d41e439ef0095eb7508f680bdd1eec7433dcb5f12712d433ce40f445ac62a790",
+          "d7": "3f6a57e7f6257e6ba2380715f89b6d2a6f4f1cfa1d1e92511a06cbab6919c90f",
+          "d8": "287c2f733643491d61151c2d2fe74ab6a72493c27c9cf83ea0af95e081ad96ab",
+          "d9": "a79d808e3c3a912fc6404d16ad7be13db5ae0ff9b942717504f460e305cb5d8b"
+        },
+        "origins": {
+          "d10": "archive",
+          "d4": "archive",
+          "d5": "archive",
+          "d6": "archive",
+          "d7": "archive",
+          "d8": "archive",
+          "d9": "archive"
+        },
+        "pool": 2,
+        "scored": 2,
+        "exclusions": {
+          "modal": 1,
+          "polarity": 1
+        }
+      },
+      "reduced_evidence": {
+        "signed": {
+          "Supported": 1560,
+          "Unknown": 3514
+        },
+        "modal": {},
+        "conflicts": []
+      },
+      "common": 2,
+      "changed_context": 2,
+      "retained_overlap": {
+        "predicate": 2,
+        "row": 2,
+        "context": 2,
+        "structured": 2
+      },
+      "withdrawal_verified": true,
+      "reversed_restoration_verified": true,
+      "top": {
+        "predicate": [
+          [
+            "d3:28506",
+            "d4:164215"
+          ],
+          [
+            "d3:39920",
+            "d4:112581"
+          ],
+          [
+            "d3:39920",
+            "d4:124084"
+          ],
+          [
+            "d3:39920",
+            "d4:131742"
+          ],
+          [
+            "d3:40025",
+            "d4:112581"
+          ]
+        ],
+        "row": [
+          [
+            "d3:39920",
+            "d4:112581"
+          ],
+          [
+            "d3:63303",
+            "d4:145440"
+          ],
+          [
+            "d3:40025",
+            "d4:112581"
+          ],
+          [
+            "d3:75387",
+            "d4:151642"
+          ],
+          [
+            "d3:75387",
+            "d4:202273"
+          ]
+        ],
+        "context": [
+          [
+            "d3:39920",
+            "d4:112581"
+          ],
+          [
+            "d3:40025",
+            "d4:112581"
+          ],
+          [
+            "d3:75351",
+            "d4:151642"
+          ],
+          [
+            "d3:75387",
+            "d4:202273"
+          ],
+          [
+            "d3:75351",
+            "d4:26876"
+          ]
+        ],
+        "structured": [
+          [
+            "d3:80930",
+            "d4:158603"
+          ],
+          [
+            "d3:39920",
+            "d4:112581"
+          ],
+          [
+            "d3:40025",
+            "d4:112581"
+          ],
+          [
+            "d3:75351",
+            "d4:151642"
+          ],
+          [
+            "d3:75387",
+            "d4:202273"
+          ]
+        ]
+      },
+      "witnesses": {
+        "d3:101592": {
+          "id": "d3:101592",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            101472,
+            101653
+          ],
+          "verb": [
+            101592,
+            101597
+          ],
+          "predicate": "throw around",
+          "passage": "f070a73557d8ee03935a9346fd6e8284ee8f12d7ed2ba4bb041e89180c99ee1e",
+          "proposition": "7969041498bfc852138a5e38feea5312731987bc7b2f1067f52714addf4bc2e6",
+          "bindings": {}
+        },
+        "d3:108946": {
+          "id": "d3:108946",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            108911,
+            108963
+          ],
+          "verb": [
+            108946,
+            108951
+          ],
+          "predicate": "prove",
+          "passage": "b6f264b0edc3832b87ceb13ce1935d7459ba31da8e0ccb4abef867f32c4ed40d",
+          "proposition": "ad60bccc9816fc377d6ed58601c6c4dc42e62df03cba572e67a717fe3eefa16f",
+          "bindings": {}
+        },
+        "d3:13464": {
+          "id": "d3:13464",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            13446,
+            13591
+          ],
+          "verb": [
+            13464,
+            13470
+          ],
+          "predicate": "become",
+          "passage": "3d864a50dc030a61793bbbcc7f0d351efc29f90a16b8677d17b9f41c1ef9e6f4",
+          "proposition": "3009973c9f833b05255181cca64ccabd8938f088de58a701175bcd11a140a238",
+          "bindings": {}
+        },
+        "d3:19462": {
+          "id": "d3:19462",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            19333,
+            19500
+          ],
+          "verb": [
+            19462,
+            19470
+          ],
+          "predicate": "perceive",
+          "passage": "7bbf22693a2e4d59393c2755ff93fc740ddca7f861ab926c0f457f750c994720",
+          "proposition": "e7f1b26020759f51bcafe719d2f9b8dbcdde1ce70fb1ff37e4cff8d3267f3735",
+          "bindings": {}
+        },
+        "d3:22987": {
+          "id": "d3:22987",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            22806,
+            23301
+          ],
+          "verb": [
+            22987,
+            22993
+          ],
+          "predicate": "pull",
+          "passage": "3f44ab1c44078ef9dee8d504d022109f2c881a89e9224eef4cf47c5f3557a24d",
+          "proposition": "8e5092a0352909843d88f3a5953b0a4aefb6b65102d36ca2e5cf472ffd90b30a",
+          "bindings": {}
+        },
+        "d3:28506": {
+          "id": "d3:28506",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            28436,
+            28527
+          ],
+          "verb": [
+            28506,
+            28513
+          ],
+          "predicate": "think",
+          "passage": "9ec3390ad32448f40f17fffbbd32c48d9190d5dfa18d0fe508849c676221542e",
+          "proposition": "79cea1a74515d7638832eea505dddb43de163d3d45f52268e698cd6b87652387",
+          "bindings": {}
+        },
+        "d3:39920": {
+          "id": "d3:39920",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            39742,
+            39933
+          ],
+          "verb": [
+            39920,
+            39927
+          ],
+          "predicate": "believe",
+          "passage": "09c5e120b670b87538da7378e11ef79cc5d55cbc61c1bae32f6c87c51caa8f6d",
+          "proposition": "276ed4ff59d5d47e9c59db80d8d8757d85814570134d55aacbdf885acc5886f9",
+          "bindings": {}
+        },
+        "d3:40025": {
+          "id": "d3:40025",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            39934,
+            40133
+          ],
+          "verb": [
+            40025,
+            40032
+          ],
+          "predicate": "believe",
+          "passage": "05d5e9ab85a9cc997c48beec92bae9515d1be68f4d2d0608c31765731290c0f4",
+          "proposition": "76b286c121005bfda6cccb1763727f924489eb191ded8f9a9aa2cb8a1effde45",
+          "bindings": {}
+        },
+        "d3:42899": {
+          "id": "d3:42899",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            42764,
+            43054
+          ],
+          "verb": [
+            42899,
+            42902
+          ],
+          "predicate": "have",
+          "passage": "12d3ecf47663330de093c2c0998740fcaf137df4caa978c7d4bbc8c74eb94994",
+          "proposition": "f6164dd0d0716820d6aed8de8fc8902d13aa4cd4967a9a9aaf14637beafe9346",
+          "bindings": {}
+        },
+        "d3:46377": {
+          "id": "d3:46377",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            46363,
+            46440
+          ],
+          "verb": [
+            46377,
+            46385
+          ],
+          "predicate": "detect",
+          "passage": "a452cceceab11600a1ccd069db47f4e25d171791c339d6ac3e01fec78dee0e4a",
+          "proposition": "174f169e9168fb05e48168c5cc4d080acb57828911e90940721ee4483832d530",
+          "bindings": {}
+        },
+        "d3:63303": {
+          "id": "d3:63303",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            63273,
+            63718
+          ],
+          "verb": [
+            63303,
+            63308
+          ],
+          "predicate": "ask",
+          "passage": "765554baa7b2391b9529213bf650f3b01c9c860237410ec8a991b37dabbc2bb4",
+          "proposition": "97fef945feb11adb9a6d735f41b748f7d6d84cc36bcdb802ded27d9ccbc9db9c",
+          "bindings": {}
+        },
+        "d3:66309": {
+          "id": "d3:66309",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            66132,
+            66320
+          ],
+          "verb": [
+            66309,
+            66316
+          ],
+          "predicate": "mention",
+          "passage": "3291a8a2b73ac13ab0b648d5992118d5e121b183f3bb53c654b3298e2f4dfd61",
+          "proposition": "e71b0fd341ddce9f2580cfb2e758d03bffd0d1ba921677863d46a9a4647dc51b",
+          "bindings": {}
+        },
+        "d3:71456": {
+          "id": "d3:71456",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            71445,
+            71466
+          ],
+          "verb": [
+            71456,
+            71460
+          ],
+          "predicate": "know",
+          "passage": "e5bbf2bbc78f4100a99001de576b25a3b7ee1e2afb79c411387e8d14196cdc50",
+          "proposition": "00318374be45c727cf31433dc4ae284037e02ab0fa6b8b11e083f0fe23f14091",
+          "bindings": {}
+        },
+        "d3:75351": {
+          "id": "d3:75351",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            75340,
+            75430
+          ],
+          "verb": [
+            75351,
+            75360
+          ],
+          "predicate": "explain",
+          "passage": "b2d03cd57c355548e63eb7d23ad81152b6fbdf7db9f6919f097990a0d9b411d7",
+          "proposition": "9290d99dc673d9e73cbd514e08623e70e0ffe5930ea5a73ad5891b47e1256c4c",
+          "bindings": {}
+        },
+        "d3:75387": {
+          "id": "d3:75387",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            75340,
+            75430
+          ],
+          "verb": [
+            75387,
+            75391
+          ],
+          "predicate": "know",
+          "passage": "b2d03cd57c355548e63eb7d23ad81152b6fbdf7db9f6919f097990a0d9b411d7",
+          "proposition": "2c1ddef6b7d81c8ba61fe456dd28704509a5d9b3d62c66935b2cb1790003b1e7",
+          "bindings": {}
+        },
+        "d3:80930": {
+          "id": "d3:80930",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            80901,
+            81232
+          ],
+          "verb": [
+            80930,
+            80933
+          ],
+          "predicate": "have",
+          "passage": "b1689d8e39617f92a425dc8689918d5149343035fcb5355b019825c146e3dce3",
+          "proposition": "f475f81cbd2372f1edc5d561f312db97956295afda62b3e2497c1b202c28914b",
+          "bindings": {
+            "thiokol": [
+              [
+                "d3",
+                15739,
+                15753
+              ],
+              [
+                "d3",
+                17862,
+                17876
+              ],
+              [
+                "d3",
+                30512,
+                30526
+              ],
+              [
+                "d3",
+                31036,
+                31050
+              ],
+              [
+                "d3",
+                53694,
+                53708
+              ],
+              [
+                "d3",
+                58153,
+                58167
+              ],
+              [
+                "d3",
+                80317,
+                80331
+              ],
+              [
+                "d3",
+                82107,
+                82121
+              ],
+              [
+                "d3",
+                82383,
+                82397
+              ],
+              [
+                "d3",
+                82521,
+                82535
+              ],
+              [
+                "d3",
+                83185,
+                83199
+              ],
+              [
+                "d3",
+                83493,
+                83507
+              ],
+              [
+                "d3",
+                89559,
+                89573
+              ],
+              [
+                "d4",
+                215621,
+                215635
+              ],
+              [
+                "d4",
+                217007,
+                217021
+              ],
+              [
+                "d4",
+                217474,
+                217488
+              ]
+            ]
+          }
+        },
+        "d4:112581": {
+          "id": "d4:112581",
+          "source": "d4",
+          "origin": "archive",
+          "span": [
+            112449,
+            112629
+          ],
+          "verb": [
+            112581,
+            112584
+          ],
+          "predicate": "say",
+          "passage": "0cfd53098fa876acdf9f91195c0c15481510dbce9aefdd048726788280464ada",
+          "proposition": "124a390b42dda68a4a501c186e63970b957e1b4b637520411a12b0eef949ac69",
+          "bindings": {}
+        },
+        "d4:124084": {
+          "id": "d4:124084",
+          "source": "d4",
+          "origin": "archive",
+          "span": [
+            124062,
+            124093
+          ],
+          "verb": [
+            124084,
+            124087
+          ],
+          "predicate": "say",
+          "passage": "5e6db9553be13cb21b00d61df39dc9dc4ed9294bd7208248ce44d2e4a72c380f",
+          "proposition": "3e6a84f233f2b55a09b48594885bd758cdabb8a2aa8b600d835ccfe34e4b9325",
+          "bindings": {}
+        },
+        "d4:129608": {
+          "id": "d4:129608",
+          "source": "d4",
+          "origin": "archive",
+          "span": [
+            129582,
+            129729
+          ],
+          "verb": [
+            129608,
+            129611
+          ],
+          "predicate": "see",
+          "passage": "e0f961a8eccc6a25aa47cb3fbb696ae76c65b56d47c1fe9d35729dcf792c5b82",
+          "proposition": "2cd7d543fd1a55de73d731e3f539f209ae10742e033f56bc104f551375d9ce3d",
+          "bindings": {}
+        },
+        "d4:131742": {
+          "id": "d4:131742",
+          "source": "d4",
+          "origin": "archive",
+          "span": [
+            131713,
+            131752
+          ],
+          "verb": [
+            131742,
+            131746
+          ],
+          "predicate": "say",
+          "passage": "d1796fce86e13a98a71b1c0ece5a268e7067600d66284650c9442be1517dc556",
+          "proposition": "df53da9bee60c7c4f0c4fc53baf4727b53d77207d26a939961203a027ee8d3df",
+          "bindings": {}
+        },
+        "d4:134197": {
+          "id": "d4:134197",
+          "source": "d4",
+          "origin": "archive",
+          "span": [
+            134126,
+            134276
+          ],
+          "verb": [
+            134197,
+            134205
+          ],
+          "predicate": "execute",
+          "passage": "01445982a9370cbeb8e7391d2c25884c2ed0fa3025c907095e9310af846d942c",
+          "proposition": "6ab214c84c42a51cc6056f6dd290e1e7d8c594fa1123bca3659fc1ebc3fb2530",
+          "bindings": {}
+        },
+        "d4:145440": {
+          "id": "d4:145440",
+          "source": "d4",
+          "origin": "archive",
+          "span": [
+            145371,
+            145907
+          ],
+          "verb": [
+            145440,
+            145444
+          ],
+          "predicate": "tell",
+          "passage": "9a394f9f68bdfd346dbb9c5323f4e63017f867b87fed9041167eb078fc123d63",
+          "proposition": "026ddd3b96d93aceed720501587e1ee781ec19b91b20919fc1f9fe052c42bc91",
+          "bindings": {}
+        },
+        "d4:151642": {
+          "id": "d4:151642",
+          "source": "d4",
+          "origin": "archive",
+          "span": [
+            151617,
+            151774
+          ],
+          "verb": [
+            151642,
+            151652
+          ],
+          "predicate": "understand",
+          "passage": "09dba30e31de1ba4d2d31eae6d4a61342b93c84db885e5bcb371e77621f3001e",
+          "proposition": "131f67eac609c12a4b04ee3ff34c1931a3b1e4918b505209c5972f455411bee6",
+          "bindings": {}
+        },
+        "d4:154206": {
+          "id": "d4:154206",
+          "source": "d4",
+          "origin": "archive",
+          "span": [
+            154155,
+            154268
+          ],
+          "verb": [
+            154206,
+            154214
+          ],
+          "predicate": "receive",
+          "passage": "08387fabcb65297340837d462bc1f513047f9544b3a8e5c59aa0b0ef38d85803",
+          "proposition": "41a727bdf1d2b23c9503f81f1a165f661692c8f386725fb0e30333f6e8d3de0d",
+          "bindings": {}
+        },
+        "d4:158603": {
+          "id": "d4:158603",
+          "source": "d4",
+          "origin": "archive",
+          "span": [
+            158566,
+            158620
+          ],
+          "verb": [
+            158603,
+            158609
+          ],
+          "predicate": "raise",
+          "passage": "19f9f64ae7104bd4d67b0decde199f229613e0e57e5c64e8efba5d9c6f71b056",
+          "proposition": "c543f76d97a4da3fafe68b1bbfa595eb72b974fad4fe254bb1536910141b0ff8",
+          "bindings": {
+            "thiokol": [
+              [
+                "d3",
+                15739,
+                15753
+              ],
+              [
+                "d3",
+                17862,
+                17876
+              ],
+              [
+                "d3",
+                30512,
+                30526
+              ],
+              [
+                "d3",
+                31036,
+                31050
+              ],
+              [
+                "d3",
+                53694,
+                53708
+              ],
+              [
+                "d3",
+                58153,
+                58167
+              ],
+              [
+                "d3",
+                80317,
+                80331
+              ],
+              [
+                "d3",
+                82107,
+                82121
+              ],
+              [
+                "d3",
+                82383,
+                82397
+              ],
+              [
+                "d3",
+                82521,
+                82535
+              ],
+              [
+                "d3",
+                83185,
+                83199
+              ],
+              [
+                "d3",
+                83493,
+                83507
+              ],
+              [
+                "d3",
+                89559,
+                89573
+              ],
+              [
+                "d4",
+                215621,
+                215635
+              ],
+              [
+                "d4",
+                217007,
+                217021
+              ],
+              [
+                "d4",
+                217474,
+                217488
+              ]
+            ]
+          }
+        },
+        "d4:164215": {
+          "id": "d4:164215",
+          "source": "d4",
+          "origin": "archive",
+          "span": [
+            164079,
+            164269
+          ],
+          "verb": [
+            164215,
+            164219
+          ],
+          "predicate": "say",
+          "passage": "4d00c11702f143184feb31ee80365c0a465118cd6ef39ae12529577503a03efd",
+          "proposition": "0a24eb571f2b6dc84af22d48c5d4e9928d5d7615f325ad7a2b555a04f26bd07e",
+          "bindings": {}
+        },
+        "d4:186320": {
+          "id": "d4:186320",
+          "source": "d4",
+          "origin": "archive",
+          "span": [
+            186294,
+            186336
+          ],
+          "verb": [
+            186320,
+            186330
+          ],
+          "predicate": "understand",
+          "passage": "010f9c31a2fad79419680fc88c84d64d93cff329d8f064bec5e279c1da144efa",
+          "proposition": "1370ac706deed7f1ea458f8d5bda6da058690eac0c1b695e79c4ac90cfb8653d",
+          "bindings": {}
+        },
+        "d4:202273": {
+          "id": "d4:202273",
+          "source": "d4",
+          "origin": "archive",
+          "span": [
+            202143,
+            202292
+          ],
+          "verb": [
+            202273,
+            202276
+          ],
+          "predicate": "say",
+          "passage": "172317526e6dd18ba0a724cafcf04a6157bafc052079b76926cd831d7af560d3",
+          "proposition": "3f4762dac8d9d1ca296f65f5495d7be6671f3d91e2b24bd331d13071707fabe2",
+          "bindings": {}
+        },
+        "d4:217704": {
+          "id": "d4:217704",
+          "source": "d4",
+          "origin": "archive",
+          "span": [
+            217676,
+            217769
+          ],
+          "verb": [
+            217704,
+            217706
+          ],
+          "predicate": "be",
+          "passage": "57b3d802cd6958ef5a67c444004dbd74d99569fa6172cabcb72ad287c236a1e5",
+          "proposition": "1fd3b7cdb58100353caa2b349d3a845a9066b0b84d003cc4cca78c9ae5eedc35",
+          "bindings": {}
+        },
+        "d4:223362": {
+          "id": "d4:223362",
+          "source": "d4",
+          "origin": "archive",
+          "span": [
+            223310,
+            223572
+          ],
+          "verb": [
+            223362,
+            223367
+          ],
+          "predicate": "ask",
+          "passage": "85b5656677b03837e54f1fededc1934fe037ef736f33fab85f60a38482052a82",
+          "proposition": "e58442f62513966ca5819578e30e242a3945cc8cc51b5c72ca50ef5e98cf9210",
+          "bindings": {}
+        },
+        "d4:239348": {
+          "id": "d4:239348",
+          "source": "d4",
+          "origin": "archive",
+          "span": [
+            239025,
+            239361
+          ],
+          "verb": [
+            239348,
+            239352
+          ],
+          "predicate": "have",
+          "passage": "19eecbec582890e6687fb09b230848ce8403ca3c019df3019fae1de4f436ce00",
+          "proposition": "fd5bd0a35a2b4bc32f7b3611b83cbfeed759edbadc25487b92748b31877689ad",
+          "bindings": {}
+        },
+        "d4:26876": {
+          "id": "d4:26876",
+          "source": "d4",
+          "origin": "archive",
+          "span": [
+            26834,
+            26890
+          ],
+          "verb": [
+            26876,
+            26886
+          ],
+          "predicate": "understand",
+          "passage": "c25590a9e0836a8617477ea0a6acd682aff7a3eefba88e5425db334b31b52e35",
+          "proposition": "ea2597a89b3990f72957814f4e0ba5961b924aa21c5d97fcf847c9b178a676ae",
+          "bindings": {}
+        },
+        "d4:43158": {
+          "id": "d4:43158",
+          "source": "d4",
+          "origin": "archive",
+          "span": [
+            43135,
+            43187
+          ],
+          "verb": [
+            43158,
+            43160
+          ],
+          "predicate": "do",
+          "passage": "92d2c6dea76a4ba3fce23aef5ce9d717fd1f1fd45f5783128aef2e97eb1b6220",
+          "proposition": "43ad9954eb9fbb57b169b4d99ea048356bdb3abdc38a01703784cdf267dba163",
+          "bindings": {}
+        },
+        "d4:46396": {
+          "id": "d4:46396",
+          "source": "d4",
+          "origin": "archive",
+          "span": [
+            46248,
+            46409
+          ],
+          "verb": [
+            46396,
+            46400
+          ],
+          "predicate": "show",
+          "passage": "2c2e3ab6f8d5a86d380c68011ee8b5ff00949e9bca780ecc30eb7d7222a74214",
+          "proposition": "7438397722b4ab3d63f9165873892bcc558ad11c9a9cebd664c59b831df80945",
+          "bindings": {}
+        },
+        "d4:59265": {
+          "id": "d4:59265",
+          "source": "d4",
+          "origin": "archive",
+          "span": [
+            59122,
+            59479
+          ],
+          "verb": [
+            59265,
+            59270
+          ],
+          "predicate": "turn",
+          "passage": "43db0ab75712967ee82e3e4562a5e6e747a6cc2d32a5b6014ddd562540fb5b06",
+          "proposition": "f80f34d767587389fbbab9a9c6d694570b3805fcaa1d51eb155576ef3640547f",
+          "bindings": {}
+        }
+      },
+      "scores_sha256": "9cf9a752a30f10ebc9729e9349214c46383a21031632dd91600a8f1c73fcac6e",
+      "labeled": {
+        "p14": {
+          "predicate": 0.54123349,
+          "row": 0.86731969,
+          "context": 0.911307,
+          "explicit": false,
+          "veto": "polarity"
+        },
+        "p15": {
+          "predicate": 0.575401,
+          "row": 0.88234864,
+          "context": 0.93219207,
+          "explicit": false,
+          "veto": "embedded"
+        },
+        "p20": {
+          "predicate": 0.3168293,
+          "row": 0.82018868,
+          "context": 0.88479598,
+          "explicit": false,
+          "veto": "polarity"
+        },
+        "p23": {
+          "predicate": 0.35613065,
+          "row": 0.82922902,
+          "context": 0.88664785,
+          "explicit": false,
+          "veto": "modal"
+        },
+        "p24": {
+          "predicate": 0.44028369,
+          "row": 0.81949391,
+          "context": 0.80217009,
+          "explicit": true,
+          "veto": "conditional"
+        },
+        "p38": {
+          "predicate": 0.71819882,
+          "row": 0.90842662,
+          "context": 0.93951113,
+          "explicit": false,
+          "veto": "embedded"
+        },
+        "p48": null,
+        "p54": {
+          "predicate": 0.78892543,
+          "row": 0.91560741,
+          "context": 0.95058587,
+          "explicit": false,
+          "veto": "polarity"
+        },
+        "p56": {
+          "predicate": 0.2766228,
+          "row": 0.80674071,
+          "context": 0.8793323,
+          "explicit": false,
+          "veto": "polarity"
+        },
+        "p58": {
+          "predicate": 0.34037979,
+          "row": 0.78224956,
+          "context": 0.84067663,
+          "explicit": false,
+          "veto": "polarity"
+        },
+        "p60": {
+          "predicate": 0.62239057,
+          "row": 0.88642153,
+          "context": 0.92384262,
+          "explicit": false,
+          "veto": "embedded"
+        }
+      },
+      "inspected": {
+        "predicate": [
+          "p54",
+          "p38",
+          "p60",
+          "p15",
+          "p14"
+        ],
+        "row": [
+          "p54",
+          "p38",
+          "p60",
+          "p15",
+          "p14"
+        ],
+        "context": [
+          "p54",
+          "p38",
+          "p15",
+          "p60",
+          "p14"
+        ],
+        "structured": [
+          "p24",
+          "p54",
+          "p38",
+          "p15",
+          "p60"
+        ]
+      }
+    },
+    "pentagon": {
+      "source_files": {
+        "d1": "usbrief",
+        "d2": "nytbrief",
+        "d3": "wpbrief",
+        "d4": "amicibrief",
+        "d5": "argument",
+        "d6": "court",
+        "d7": "study",
+        "d8": "second",
+        "d9": "dc",
+        "d10": "release",
+        "d11": "nara"
+      },
+      "full": {
+        "seed": 42,
+        "anchors": [
+          "d7:337409",
+          "d7:384082",
+          "d5:37446",
+          "d7:236561",
+          "d5:22800",
+          "d3:31346",
+          "d7:402716",
+          "d7:405109",
+          "d7:255900",
+          "d7:233238",
+          "d6:91263",
+          "d7:332588",
+          "d5:6149",
+          "d7:441050",
+          "d7:412531",
+          "d5:21454",
+          "d2:16931",
+          "d7:545709",
+          "d7:449222",
+          "d5:29250",
+          "d7:351928",
+          "d7:423904",
+          "d7:67211",
+          "d2:116311",
+          "d5:61886",
+          "d2:32897",
+          "d7:379018",
+          "d7:103861",
+          "d5:6300",
+          "d5:30605",
+          "d5:58810",
+          "d5:23739",
+          "d5:92434",
+          "d7:421233",
+          "d7:218514",
+          "d1:10240",
+          "d7:419997",
+          "d5:38550",
+          "d7:290217",
+          "d5:105482",
+          "d7:270858",
+          "d5:102290",
+          "d7:358149",
+          "d7:239557",
+          "d7:22952",
+          "d7:105893",
+          "d7:380621",
+          "d7:109990",
+          "d5:25842",
+          "d2:115071",
+          "d6:4828",
+          "d2:98367",
+          "d7:75867",
+          "d5:28327",
+          "d7:188464",
+          "d6:27957",
+          "d7:538272",
+          "d7:146131",
+          "d6:83931",
+          "d7:38956",
+          "d7:380086",
+          "d5:78526",
+          "d7:440159",
+          "d6:74669",
+          "d1:15715",
+          "d7:357014",
+          "d6:6325",
+          "d7:549480",
+          "d7:386104",
+          "d7:399603",
+          "d5:107493",
+          "d7:390759",
+          "d7:425010",
+          "d1:31524",
+          "d5:85228",
+          "d2:113822",
+          "d7:486773",
+          "d7:60679",
+          "d2:95080",
+          "d7:379558",
+          "d1:1254",
+          "d3:26106",
+          "d7:143780",
+          "d7:229103",
+          "d5:103353",
+          "d7:284168",
+          "d5:77581",
+          "d7:386015",
+          "d7:291592",
+          "d7:92010",
+          "d5:106363",
+          "d7:55947",
+          "d5:61765",
+          "d1:22730",
+          "d7:328680",
+          "d1:24177",
+          "d2:11347",
+          "d7:542625",
+          "d7:29587",
+          "d7:427037",
+          "d1:21015",
+          "d7:541036",
+          "d5:95359",
+          "d5:4052",
+          "d5:48135",
+          "d3:23016",
+          "d6:50733",
+          "d7:352939",
+          "d5:108059",
+          "d6:9560",
+          "d7:549090",
+          "d7:254421",
+          "d7:504555",
+          "d5:83447",
+          "d5:81000",
+          "d2:67154",
+          "d1:19498",
+          "d7:311432",
+          "d7:369445",
+          "d2:79437",
+          "d6:98519",
+          "d6:86521",
+          "d5:6624",
+          "d7:431779",
+          "d5:47512",
+          "d7:405276",
+          "d6:72868",
+          "d5:64973"
+        ],
+        "graph_sha256": "e397bc9dae11fbf6329d5022126e055bad938d3b3cf0285640a9783742e45d94",
+        "sources": {
+          "d1": "bf88109bb4042bdeffac2aa97d9d42c4fad630ea851ebc86a39bb6adb7bb9f9c",
+          "d10": "11cda3265e0047a6bcc7f8b0defc3197762e349706285fac212b15489aeddaec",
+          "d11": "951201621a9c97ed41ce3cc46796f0462ba9291ff283cf3f9ca8545ce6a7a128",
+          "d2": "2288545d0f99ff18df8490d660b6a2574fdd55da2cb28f48127dc2223aedea1d",
+          "d3": "dbe8a0dcb4c83f333568c0976882f2e82abfe8a2a4c39ffd34f66f6704ba9c57",
+          "d4": "71aaddb36e9f164b3d76e34fb60f509e23748d24f3747d8cd3b856c9107338a4",
+          "d5": "d1dd24e6aa81b0ab8478e6629c6b01103ca9e0ab51eef81a7885de3aa42ffad3",
+          "d6": "e637135ed1d7b41d5725535589f1050ad87c288f8ac1950f9ebdf0349c8a0d26",
+          "d7": "27c4e975768f4d83d5d2729268e404e4b0efd2d50b8a425d42368aba510ddf23",
+          "d8": "07bc8e77da2db01948e00de142d28ffe9f998f2471479be2eafc381ddb599c91",
+          "d9": "f47041edae9843b8430d8e60c42458d78783c011e65d21e7198278ffc5235096"
+        },
+        "origins": {
+          "d1": "archive",
+          "d10": "archive",
+          "d11": "archive",
+          "d2": "archive",
+          "d3": "archive",
+          "d4": "archive",
+          "d5": "archive",
+          "d6": "archive",
+          "d7": "archive",
+          "d8": "archive",
+          "d9": "archive"
+        },
+        "pool": 604,
+        "scored": 581,
+        "exclusions": {
+          "modal": 124,
+          "polarity": 105,
+          "embedded": 300,
+          "time": 2,
+          "unresolved": 62,
+          "conditional": 11
+        }
+      },
+      "evidence": {
+        "signed": {
+          "Supported": 3347,
+          "Unknown": 7754
+        },
+        "modal": {
+          "Unknown": 25
+        },
+        "conflicts": []
+      },
+      "seed_overlap": {
+        "7": {
+          "predicate": 5,
+          "row": 5,
+          "context": 3,
+          "structured": 4
+        },
+        "99": {
+          "predicate": 5,
+          "row": 5,
+          "context": 3,
+          "structured": 4
+        }
+      },
+      "withdraw": [
+        "d6"
+      ],
+      "reduced": {
+        "seed": 42,
+        "anchors": [
+          "d7:337409",
+          "d7:384082",
+          "d5:37446",
+          "d7:236561",
+          "d5:22800",
+          "d3:31346",
+          "d7:402716",
+          "d7:405109",
+          "d7:255900",
+          "d7:233238",
+          "d7:332588",
+          "d5:6149",
+          "d7:441050",
+          "d7:412531",
+          "d5:21454",
+          "d2:16931",
+          "d7:545709",
+          "d7:449222",
+          "d5:29250",
+          "d7:351928",
+          "d7:423904",
+          "d7:67211",
+          "d2:116311",
+          "d5:61886",
+          "d2:32897",
+          "d7:379018",
+          "d7:103861",
+          "d5:6300",
+          "d5:30605",
+          "d5:58810",
+          "d5:23739",
+          "d5:92434",
+          "d7:421233",
+          "d7:218514",
+          "d1:10240",
+          "d7:419997",
+          "d5:38550",
+          "d7:290217",
+          "d5:105482",
+          "d7:270858",
+          "d5:102290",
+          "d7:358149",
+          "d7:239557",
+          "d7:22952",
+          "d7:105893",
+          "d7:380621",
+          "d7:109990",
+          "d5:25842",
+          "d2:115071",
+          "d2:98367",
+          "d7:75867",
+          "d5:28327",
+          "d7:188464",
+          "d7:538272",
+          "d7:146131",
+          "d7:38956",
+          "d7:380086",
+          "d5:78526",
+          "d7:440159",
+          "d1:15715",
+          "d7:357014",
+          "d7:549480",
+          "d7:386104",
+          "d7:399603",
+          "d5:107493",
+          "d7:390759",
+          "d7:425010",
+          "d1:31524",
+          "d5:85228",
+          "d2:113822",
+          "d7:486773",
+          "d7:60679",
+          "d2:95080",
+          "d7:379558",
+          "d1:1254",
+          "d3:26106",
+          "d7:143780",
+          "d7:229103",
+          "d5:103353",
+          "d7:284168",
+          "d5:77581",
+          "d7:386015",
+          "d7:291592",
+          "d7:92010",
+          "d5:106363",
+          "d7:55947",
+          "d5:61765",
+          "d1:22730",
+          "d7:328680",
+          "d1:24177",
+          "d2:11347",
+          "d7:542625",
+          "d7:29587",
+          "d7:427037",
+          "d1:21015",
+          "d7:541036",
+          "d5:95359",
+          "d5:4052",
+          "d5:48135",
+          "d3:23016",
+          "d7:352939",
+          "d5:108059",
+          "d7:549090",
+          "d7:254421",
+          "d7:504555",
+          "d5:83447",
+          "d5:81000",
+          "d2:67154",
+          "d1:19498",
+          "d7:311432",
+          "d7:369445",
+          "d2:79437",
+          "d5:6624",
+          "d7:431779",
+          "d5:47512",
+          "d7:405276",
+          "d5:64973",
+          "d1:22489",
+          "d7:192370",
+          "d7:246188",
+          "d2:33064",
+          "d7:407024",
+          "d5:88665",
+          "d7:207069",
+          "d7:94736",
+          "d5:85753",
+          "d7:418110",
+          "d5:11501"
+        ],
+        "graph_sha256": "946c8142ea92d28b6a5b24472da61f7d4e630c45d4a33f7cfca1a7993230283f",
+        "sources": {
+          "d1": "bf88109bb4042bdeffac2aa97d9d42c4fad630ea851ebc86a39bb6adb7bb9f9c",
+          "d10": "11cda3265e0047a6bcc7f8b0defc3197762e349706285fac212b15489aeddaec",
+          "d11": "951201621a9c97ed41ce3cc46796f0462ba9291ff283cf3f9ca8545ce6a7a128",
+          "d2": "2288545d0f99ff18df8490d660b6a2574fdd55da2cb28f48127dc2223aedea1d",
+          "d3": "dbe8a0dcb4c83f333568c0976882f2e82abfe8a2a4c39ffd34f66f6704ba9c57",
+          "d4": "71aaddb36e9f164b3d76e34fb60f509e23748d24f3747d8cd3b856c9107338a4",
+          "d5": "d1dd24e6aa81b0ab8478e6629c6b01103ca9e0ab51eef81a7885de3aa42ffad3",
+          "d7": "27c4e975768f4d83d5d2729268e404e4b0efd2d50b8a425d42368aba510ddf23",
+          "d8": "07bc8e77da2db01948e00de142d28ffe9f998f2471479be2eafc381ddb599c91",
+          "d9": "f47041edae9843b8430d8e60c42458d78783c011e65d21e7198278ffc5235096"
+        },
+        "origins": {
+          "d1": "archive",
+          "d10": "archive",
+          "d11": "archive",
+          "d2": "archive",
+          "d3": "archive",
+          "d4": "archive",
+          "d5": "archive",
+          "d7": "archive",
+          "d8": "archive",
+          "d9": "archive"
+        },
+        "pool": 416,
+        "scored": 400,
+        "exclusions": {
+          "embedded": 204,
+          "modal": 83,
+          "polarity": 83,
+          "time": 2,
+          "unresolved": 36,
+          "conditional": 8
+        }
+      },
+      "reduced_evidence": {
+        "signed": {
+          "Supported": 3034,
+          "Unknown": 6971
+        },
+        "modal": {
+          "Unknown": 19
+        },
+        "conflicts": []
+      },
+      "common": 400,
+      "changed_context": 400,
+      "retained_overlap": {
+        "predicate": 5,
+        "row": 5,
+        "context": 3,
+        "structured": 5
+      },
+      "withdrawal_verified": true,
+      "reversed_restoration_verified": true,
+      "top": {
+        "predicate": [
+          [
+            "d2:107518",
+            "d7:379182"
+          ],
+          [
+            "d2:107518",
+            "d7:426376"
+          ],
+          [
+            "d1:33282",
+            "d6:9963"
+          ],
+          [
+            "d5:61201",
+            "d7:418669"
+          ],
+          [
+            "d5:61427",
+            "d7:418669"
+          ]
+        ],
+        "row": [
+          [
+            "d2:107518",
+            "d7:379182"
+          ],
+          [
+            "d1:33282",
+            "d6:9963"
+          ],
+          [
+            "d2:23237",
+            "d7:37615"
+          ],
+          [
+            "d2:88224",
+            "d7:37615"
+          ],
+          [
+            "d1:28761",
+            "d5:81392"
+          ]
+        ],
+        "context": [
+          [
+            "d2:107518",
+            "d7:379182"
+          ],
+          [
+            "d1:33282",
+            "d6:9963"
+          ],
+          [
+            "d6:67608",
+            "d7:483457"
+          ],
+          [
+            "d3:43370",
+            "d7:318396"
+          ],
+          [
+            "d5:72767",
+            "d7:418669"
+          ]
+        ],
+        "structured": [
+          [
+            "d1:33282",
+            "d6:9963"
+          ],
+          [
+            "d1:3152",
+            "d3:6620"
+          ],
+          [
+            "d3:39144",
+            "d5:107761"
+          ],
+          [
+            "d2:49044",
+            "d6:2125"
+          ],
+          [
+            "d1:33021",
+            "d2:104400"
+          ]
+        ]
+      },
+      "witnesses": {
+        "d1:1039": {
+          "id": "d1:1039",
+          "source": "d1",
+          "origin": "archive",
+          "span": [
+            992,
+            1228
+          ],
+          "verb": [
+            1039,
+            1043
+          ],
+          "predicate": "bar",
+          "passage": "b3b11c8283748820d3f7fd47beee7773a81290c214b5f4a7011c23fe7181ae23",
+          "proposition": "ce136a58cc2f73888b923c273a4763e88c2b29b461bdcc15574fec3010b2ca31",
+          "bindings": {}
+        },
+        "d1:12394": {
+          "id": "d1:12394",
+          "source": "d1",
+          "origin": "archive",
+          "span": [
+            12317,
+            12489
+          ],
+          "verb": [
+            12394,
+            12398
+          ],
+          "predicate": "bar",
+          "passage": "2b88e023b8d4c52e251df81e0dbcbe8cece00346ecd231fd4a7f0fc6d04d6a22",
+          "proposition": "c4f544a420da0c8bc6bad51d2c6b5bce909bd607559823ffa06e6be861ff0f35",
+          "bindings": {}
+        },
+        "d1:22062": {
+          "id": "d1:22062",
+          "source": "d1",
+          "origin": "archive",
+          "span": [
+            21965,
+            22137
+          ],
+          "verb": [
+            22062,
+            22069
+          ],
+          "predicate": "nullify",
+          "passage": "5793d3f423c6b9b5815690ce6f2fd6b88a2d0174694f8f587bdb73d1a1c189b8",
+          "proposition": "085ce6816f64534711cf15ccb99c15be1f6e9bfc3e8d6b3b5dcb41331053c7ee",
+          "bindings": {}
+        },
+        "d1:28761": {
+          "id": "d1:28761",
+          "source": "d1",
+          "origin": "archive",
+          "span": [
+            28758,
+            28940
+          ],
+          "verb": [
+            28761,
+            28764
+          ],
+          "predicate": "be",
+          "passage": "1ae2c311d0a29250061b69f8f4f9228cc179cf1829fa11c7a7830f950ddf659d",
+          "proposition": "be42a74a21da7e47f367e75557088a4092e26d34858f72f81febe4bde09da11a",
+          "bindings": {}
+        },
+        "d1:3152": {
+          "id": "d1:3152",
+          "source": "d1",
+          "origin": "archive",
+          "span": [
+            3137,
+            3263
+          ],
+          "verb": [
+            3152,
+            3158
+          ],
+          "predicate": "seek",
+          "passage": "89591baf183d143ec03ab32f8a7ab55f8e598861b9eba8d6f256ec15636ef978",
+          "proposition": "29493cea50df25f2ba2835ae08a2ba8eefa7e1c786dfea759a8b98ec78e0c4d9",
+          "bindings": {}
+        },
+        "d1:31642": {
+          "id": "d1:31642",
+          "source": "d1",
+          "origin": "archive",
+          "span": [
+            31518,
+            31860
+          ],
+          "verb": [
+            31642,
+            31648
+          ],
+          "predicate": "breach",
+          "passage": "8062f72c6c1f658785ffed7c03e7063607fdea627041e4decd5451bf9fd5fd41",
+          "proposition": "c676e9df497a01eba43b9d05bffef607a82c1fda352c7fc92cfb2f7cae1eb664",
+          "bindings": {}
+        },
+        "d1:32423": {
+          "id": "d1:32423",
+          "source": "d1",
+          "origin": "archive",
+          "span": [
+            32367,
+            32491
+          ],
+          "verb": [
+            32423,
+            32426
+          ],
+          "predicate": "bar",
+          "passage": "fa4205f6d84f53c37e4b8e0de72944546c9121f0d15d8c395796a933008ac489",
+          "proposition": "e497ba88832eed8160390913357ad7a802ccb8eb3eb128e222e07767292e5776",
+          "bindings": {}
+        },
+        "d1:33021": {
+          "id": "d1:33021",
+          "source": "d1",
+          "origin": "archive",
+          "span": [
+            32824,
+            33031
+          ],
+          "verb": [
+            33021,
+            33030
+          ],
+          "predicate": "develop",
+          "passage": "1bbda4a6fb01834d54f5267bb381ffe05265d4d868978dd0a0b5be0a40c0657c",
+          "proposition": "75d90ff4134e6c3708c257447346471c96980ad83b880933a2f79ec2aa56994a",
+          "bindings": {}
+        },
+        "d1:33282": {
+          "id": "d1:33282",
+          "source": "d1",
+          "origin": "archive",
+          "span": [
+            33032,
+            33428
+          ],
+          "verb": [
+            33282,
+            33290
+          ],
+          "predicate": "threaten",
+          "passage": "c1ed35fd3fa99ef4230c54972f4c2ad0523b986015e25c40968065b96a1071a6",
+          "proposition": "e66cedd22afb774d98568f8ab5ddc5b93ce2de640230885d122b62d070aa84d1",
+          "bindings": {}
+        },
+        "d1:6119": {
+          "id": "d1:6119",
+          "source": "d1",
+          "origin": "archive",
+          "span": [
+            6070,
+            6286
+          ],
+          "verb": [
+            6119,
+            6125
+          ],
+          "predicate": "deny",
+          "passage": "0200f81297dc4456209a1505a1910586e20f5208af333f43836cc677d6f7bc71",
+          "proposition": "5ddae532e25eccf9296d9171f1f7a09a69971ab4a19a4c540f120a14b668acb5",
+          "bindings": {}
+        },
+        "d1:7984": {
+          "id": "d1:7984",
+          "source": "d1",
+          "origin": "archive",
+          "span": [
+            7911,
+            8217
+          ],
+          "verb": [
+            7984,
+            7993
+          ],
+          "predicate": "prohibit",
+          "passage": "08677f057e0d78b40965583354cba8b92b93b336cb3c3895f27530f979cd374d",
+          "proposition": "ea8362bd85fc432fbdf0615909a08cb3781077541b0823ad510880efd1c357c9",
+          "bindings": {}
+        },
+        "d1:9624": {
+          "id": "d1:9624",
+          "source": "d1",
+          "origin": "archive",
+          "span": [
+            9571,
+            9722
+          ],
+          "verb": [
+            9624,
+            9629
+          ],
+          "predicate": "file",
+          "passage": "eb134b7a99cae5b3bfc1b405e7310981ccb82cd223013b561ed889358a9eea50",
+          "proposition": "78be08cc75a0ac30c54364c2f02a9e16eb0a0388f48649e0bb115cc556eab2c0",
+          "bindings": {}
+        },
+        "d2:104098": {
+          "id": "d2:104098",
+          "source": "d2",
+          "origin": "archive",
+          "span": [
+            104095,
+            104560
+          ],
+          "verb": [
+            104098,
+            104103
+          ],
+          "predicate": "seem",
+          "passage": "8e2c4cf1c700a579afa9f6f5f001a22bd3d3976d059599b8ff6b5ca88ae5aa6e",
+          "proposition": "b49ed905bbd24652b0479b641f8e29c5b88ae3295a36a97fe04a911c389f4bc5",
+          "bindings": {}
+        },
+        "d2:104400": {
+          "id": "d2:104400",
+          "source": "d2",
+          "origin": "archive",
+          "span": [
+            104095,
+            104560
+          ],
+          "verb": [
+            104400,
+            104409
+          ],
+          "predicate": "indicate",
+          "passage": "8e2c4cf1c700a579afa9f6f5f001a22bd3d3976d059599b8ff6b5ca88ae5aa6e",
+          "proposition": "286da38fe2471939b4b49232627ee8de72bc741a5622a217c14dac24ee3e08e9",
+          "bindings": {}
+        },
+        "d2:107518": {
+          "id": "d2:107518",
+          "source": "d2",
+          "origin": "archive",
+          "span": [
+            107341,
+            107536
+          ],
+          "verb": [
+            107518,
+            107524
+          ],
+          "predicate": "want",
+          "passage": "b001f73692ef3fd96b560bf12b118f5969d824be1e49627bfccc190129375fb8",
+          "proposition": "8a18a6aa4eba17ee531d6f2dc1feb300474cb37499bfa04b6405c901a3541607",
+          "bindings": {}
+        },
+        "d2:12592": {
+          "id": "d2:12592",
+          "source": "d2",
+          "origin": "archive",
+          "span": [
+            12521,
+            12625
+          ],
+          "verb": [
+            12592,
+            12598
+          ],
+          "predicate": "remand",
+          "passage": "a54c8b1a535acacf44c9de948dcb9f623fdaf9712627221772b99330fad71460",
+          "proposition": "fb23f5b53424c8951f2daf886f5cf3d16497356751044a4f6698f6ed7f1636d3",
+          "bindings": {}
+        },
+        "d2:13203": {
+          "id": "d2:13203",
+          "source": "d2",
+          "origin": "archive",
+          "span": [
+            13132,
+            13645
+          ],
+          "verb": [
+            13203,
+            13209
+          ],
+          "predicate": "remand",
+          "passage": "ed4fe3596fe4246ffd88ade22185f4fe8d9db8ac683f77da0baba3028ecd5c3f",
+          "proposition": "538665dc873040f2f755a88acbb1d613db120e6686cfb2a9c6b14f921e4e19b5",
+          "bindings": {}
+        },
+        "d2:20199": {
+          "id": "d2:20199",
+          "source": "d2",
+          "origin": "archive",
+          "span": [
+            20096,
+            20371
+          ],
+          "verb": [
+            20199,
+            20206
+          ],
+          "predicate": "enter",
+          "passage": "8933dcac4753cdc930843d31120d830964b6ef740d26222df615291c3543280c",
+          "proposition": "635803c23fc3c1b7bf2cfdcf07c7134600d1b3e9bcd0362ca504ee33240ae82b",
+          "bindings": {}
+        },
+        "d2:2287": {
+          "id": "d2:2287",
+          "source": "d2",
+          "origin": "archive",
+          "span": [
+            2255,
+            2341
+          ],
+          "verb": [
+            2287,
+            2295
+          ],
+          "predicate": "remand",
+          "passage": "79bdf0f2191a4b57f6adba44bdf618c83a5474583b4c7834bfb07c8df32eb6aa",
+          "proposition": "2a278d2f8d1cbd6a08d99f29edde1c9953690deb3b60c4c3fa1eccde1a983876",
+          "bindings": {}
+        },
+        "d2:22872": {
+          "id": "d2:22872",
+          "source": "d2",
+          "origin": "archive",
+          "span": [
+            22563,
+            22901
+          ],
+          "verb": [
+            22872,
+            22878
+          ],
+          "predicate": "breach",
+          "passage": "f28ae5c7584c1e4dc62ef1c58456fe89030524e13ae1cf495f20c10f5cd90e4b",
+          "proposition": "c676e9df497a01eba43b9d05bffef607a82c1fda352c7fc92cfb2f7cae1eb664",
+          "bindings": {}
+        },
+        "d2:22905": {
+          "id": "d2:22905",
+          "source": "d2",
+          "origin": "archive",
+          "span": [
+            22902,
+            23233
+          ],
+          "verb": [
+            22905,
+            22907
+          ],
+          "predicate": "be",
+          "passage": "cce0bdd7222f03d54daa7291fd0674ce2647de2f7475d24e3e14c273e1831289",
+          "proposition": "90b35313f8523b5f240c329acdeae91d4ceb6bc0236d4f73ec020976dad94a36",
+          "bindings": {}
+        },
+        "d2:23237": {
+          "id": "d2:23237",
+          "source": "d2",
+          "origin": "archive",
+          "span": [
+            23234,
+            23785
+          ],
+          "verb": [
+            23237,
+            23239
+          ],
+          "predicate": "be",
+          "passage": "30fdc7d5af1770a954c767816125641a179b3e25bff0f62f13e9b340e2277c3f",
+          "proposition": "15dcd0582be24900c828c9ab71068c8876df3f3fd068594c9a748c8d371128b2",
+          "bindings": {}
+        },
+        "d2:44570": {
+          "id": "d2:44570",
+          "source": "d2",
+          "origin": "archive",
+          "span": [
+            44386,
+            44599
+          ],
+          "verb": [
+            44570,
+            44580
+          ],
+          "predicate": "compromise",
+          "passage": "90001c7b1f8a50fb2b8d82155b7a86ea6a8a4a38b08a3b0fb0d94338a803f1c1",
+          "proposition": "873da37ac1b87b235315a6a429babb0669eee40bb88f107923defae3acd01202",
+          "bindings": {}
+        },
+        "d2:48815": {
+          "id": "d2:48815",
+          "source": "d2",
+          "origin": "archive",
+          "span": [
+            48768,
+            48849
+          ],
+          "verb": [
+            48815,
+            48825
+          ],
+          "predicate": "disfavor",
+          "passage": "ff469dbd68cbabebe9a798561b3dc28d146c8610d114f76418073ba48d2fbcfd",
+          "proposition": "c44ea4aa16222f3f9ecd48791c14e3ea7a3e74ea5e5fd9ce3af0b595e9c5686d",
+          "bindings": {}
+        },
+        "d2:49044": {
+          "id": "d2:49044",
+          "source": "d2",
+          "origin": "archive",
+          "span": [
+            49020,
+            49164
+          ],
+          "verb": [
+            49044,
+            49049
+          ],
+          "predicate": "bear",
+          "passage": "2cefde696f96c6b9c1a4a24d56030ee7e13005d8b6f72325476a5caa5b509b3f",
+          "proposition": "ca90ab2d942b0bbde250dd48fc261a1c90878d55ccd98ad8391f3174b6955caa",
+          "bindings": {}
+        },
+        "d2:62269": {
+          "id": "d2:62269",
+          "source": "d2",
+          "origin": "archive",
+          "span": [
+            62208,
+            62435
+          ],
+          "verb": [
+            62269,
+            62272
+          ],
+          "predicate": "suc",
+          "passage": "2c79e639af1b17d5d9dccc0ead4560a4ded4921489e1104373caa53c5ba6b562",
+          "proposition": "af817293d212195ef767a0e63c8c67a95d220295b7996e3785792e3baefa3b2a",
+          "bindings": {}
+        },
+        "d2:68131": {
+          "id": "d2:68131",
+          "source": "d2",
+          "origin": "archive",
+          "span": [
+            67731,
+            68263
+          ],
+          "verb": [
+            68131,
+            68138
+          ],
+          "predicate": "publish",
+          "passage": "fb0f3de51db362637b79c3368c6767d72444811f23c54a481c25895baf1236bc",
+          "proposition": "bb00fcdd55e2c9c3a638aaafe8c6e349c9af36820e736d56be93044875efc337",
+          "bindings": {}
+        },
+        "d2:88224": {
+          "id": "d2:88224",
+          "source": "d2",
+          "origin": "archive",
+          "span": [
+            88074,
+            88464
+          ],
+          "verb": [
+            88224,
+            88228
+          ],
+          "predicate": "be",
+          "passage": "efd194154dd1d9836363d033befc00af6c8d7ae8c741c13f3e67a3404ddcc960",
+          "proposition": "6dac5c40b114060dd0a647ca02d0fe0600ffa95455b6ba60adec2d721ec74ece",
+          "bindings": {}
+        },
+        "d3:17025": {
+          "id": "d3:17025",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            16859,
+            17292
+          ],
+          "verb": [
+            17025,
+            17034
+          ],
+          "predicate": "review",
+          "passage": "e0e3a0af26d69f9c329c716490ee7e59cc04b5367b199af8e6f423479e6ff167",
+          "proposition": "2080cf2d34f6ddee439f857626597331598fcc424614bf01ad560ffaa5634173",
+          "bindings": {}
+        },
+        "d3:29221": {
+          "id": "d3:29221",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            28661,
+            29277
+          ],
+          "verb": [
+            29221,
+            29229
+          ],
+          "predicate": "preclude",
+          "passage": "2272811e76ec65084fc2cbd3125d535cc6b49d6c4d6f1aa715b85a78141b25b5",
+          "proposition": "0def41bef640bd6ba48ce097da9e3dc32c8df01c78388789c51c7615bc4bb332",
+          "bindings": {}
+        },
+        "d3:39144": {
+          "id": "d3:39144",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            39112,
+            39210
+          ],
+          "verb": [
+            39144,
+            39147
+          ],
+          "predicate": "have",
+          "passage": "7e1eb627f97786057ef75e356db69228f41674f204dcb90c70013c4d10a12dba",
+          "proposition": "aa5fb4d850a8481450aa06817d3b13eb19e866033fd726a9bbc77e7e45451f02",
+          "bindings": {}
+        },
+        "d3:43370": {
+          "id": "d3:43370",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            43355,
+            43514
+          ],
+          "verb": [
+            43370,
+            43376
+          ],
+          "predicate": "become",
+          "passage": "56cbd03d0dbde88063d83286c0862529f0aceaf2568958cb29f6d113a92e6c29",
+          "proposition": "fcd4d82cb9cbd1ac4e5a386402679d2a2a972cffbe48b09250eb08cbcea8d11e",
+          "bindings": {}
+        },
+        "d3:6620": {
+          "id": "d3:6620",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            6441,
+            6691
+          ],
+          "verb": [
+            6620,
+            6628
+          ],
+          "predicate": "obtain",
+          "passage": "3c3209f4a5e6b176ce94c447115785cf0ceb22200a9305241fb9cf556899eca8",
+          "proposition": "6412775369329f1c93af1d2ab47960883757437c1f184856972ddb4a0da5a3b1",
+          "bindings": {}
+        },
+        "d3:7946": {
+          "id": "d3:7946",
+          "source": "d3",
+          "origin": "archive",
+          "span": [
+            7475,
+            7971
+          ],
+          "verb": [
+            7946,
+            7952
+          ],
+          "predicate": "damage",
+          "passage": "ac570468509e22e694cd6b98e12e09d575521c1b8b8d1d215a342491ee5bd3c9",
+          "proposition": "5857a277f403c6993a49db9bd2ed07b4096363cc06761f45218c91fcf5beb7f1",
+          "bindings": {}
+        },
+        "d4:23502": {
+          "id": "d4:23502",
+          "source": "d4",
+          "origin": "archive",
+          "span": [
+            23495,
+            23647
+          ],
+          "verb": [
+            23502,
+            23507
+          ],
+          "predicate": "seem",
+          "passage": "8dfa1cbbc7538d494cb0d08681625e76800e0c663afc19a6e95ba04ef8201599",
+          "proposition": "7441468136e515598df35c2237ad78b21d2d1ddba46d27b02ee0f2902190c9e9",
+          "bindings": {}
+        },
+        "d5:101736": {
+          "id": "d5:101736",
+          "source": "d5",
+          "origin": "archive",
+          "span": [
+            101706,
+            101754
+          ],
+          "verb": [
+            101736,
+            101743
+          ],
+          "predicate": "start",
+          "passage": "258cd03ecaf3a821745c0af8439a0079a989d823a6e7a922b0fcd65152bac391",
+          "proposition": "828b438f66b401819e1f64a397312e019be39d30af7b904fcf9b759749ce9fe1",
+          "bindings": {}
+        },
+        "d5:107761": {
+          "id": "d5:107761",
+          "source": "d5",
+          "origin": "archive",
+          "span": [
+            107602,
+            107790
+          ],
+          "verb": [
+            107761,
+            107768
+          ],
+          "predicate": "lack",
+          "passage": "41d80da6ce5bff8e4618dbf376ebf0249980b1e0b5ba3c885eb6d69a073d39c4",
+          "proposition": "aeed540e8359231a9b58a0ff9b59732c3e3d4f4e4710bd90ebf016cef85bb831",
+          "bindings": {}
+        },
+        "d5:38379": {
+          "id": "d5:38379",
+          "source": "d5",
+          "origin": "archive",
+          "span": [
+            38214,
+            38618
+          ],
+          "verb": [
+            38379,
+            38384
+          ],
+          "predicate": "mean",
+          "passage": "aa2c1c9179c290458e175f484db50a7060727bdeafea4955bed46c31dbe3186a",
+          "proposition": "ea3db9312ddaa7a3992c8cc8c6be5430d19f279a47fef45853f53b2bc3cdd108",
+          "bindings": {}
+        },
+        "d5:4305": {
+          "id": "d5:4305",
+          "source": "d5",
+          "origin": "archive",
+          "span": [
+            4302,
+            4488
+          ],
+          "verb": [
+            4305,
+            4307
+          ],
+          "predicate": "be",
+          "passage": "7dac21e36e5d340ae51f7149554da4facfd9e82fc757c2f1aefdf4d9558df618",
+          "proposition": "23deaa88e84cc59d0103bd528442ba0a60813cd1283a05af8750795bcb25f3a7",
+          "bindings": {}
+        },
+        "d5:45703": {
+          "id": "d5:45703",
+          "source": "d5",
+          "origin": "archive",
+          "span": [
+            45675,
+            45858
+          ],
+          "verb": [
+            45703,
+            45707
+          ],
+          "predicate": "view",
+          "passage": "4ecf98fd2661d602c88d849b0cbe5971be8ea3219acac3fa295503886313c295",
+          "proposition": "4c138fe263b772f51fe01e253b254d6c8e6451ad900fcd1e303b7940f499832c",
+          "bindings": {}
+        },
+        "d5:61001": {
+          "id": "d5:61001",
+          "source": "d5",
+          "origin": "archive",
+          "span": [
+            60873,
+            61185
+          ],
+          "verb": [
+            61001,
+            61010
+          ],
+          "predicate": "convince",
+          "passage": "9230516b3a8f8bd2bdf1f6c003c5b7061b8214b7a527dc5863ac12b2b9f4bb1a",
+          "proposition": "4675ef8625d033d4a6ac89e8e681bc39a7977912eeec92f1e41490614cc8a9ab",
+          "bindings": {}
+        },
+        "d5:61201": {
+          "id": "d5:61201",
+          "source": "d5",
+          "origin": "archive",
+          "span": [
+            61186,
+            61204
+          ],
+          "verb": [
+            61201,
+            61203
+          ],
+          "predicate": "do",
+          "passage": "6a9669931e234e3de695f4f1e7a972b9810d149b38267e132e58d06126f0de72",
+          "proposition": "f951a4d536884538108e8bf5bd002474da8575fd312f73614d988e31bcd8c0ae",
+          "bindings": {}
+        },
+        "d5:61427": {
+          "id": "d5:61427",
+          "source": "d5",
+          "origin": "archive",
+          "span": [
+            61358,
+            61430
+          ],
+          "verb": [
+            61427,
+            61429
+          ],
+          "predicate": "do",
+          "passage": "2724140be7a9e99dba60c18536b2ac193a8040060584b6aa2ffc2ae05857618a",
+          "proposition": "a13b6373d8145e553e3950604417abf8de4b6c37610d4d8bc9abef2b8d9d5094",
+          "bindings": {}
+        },
+        "d5:72767": {
+          "id": "d5:72767",
+          "source": "d5",
+          "origin": "archive",
+          "span": [
+            72702,
+            72818
+          ],
+          "verb": [
+            72767,
+            72771
+          ],
+          "predicate": "have",
+          "passage": "def0e03a80a8e2c9f9c427112d2230e90d68c9cc92ec79675f0dccd6e985990b",
+          "proposition": "ed67854f01a413ef9905c66f50a85267017a4001729572c0b9a229a9e4246299",
+          "bindings": {}
+        },
+        "d5:76807": {
+          "id": "d5:76807",
+          "source": "d5",
+          "origin": "archive",
+          "span": [
+            76513,
+            76876
+          ],
+          "verb": [
+            76807,
+            76811
+          ],
+          "predicate": "have",
+          "passage": "68f490a62af71ecb2428b6da045e8dd6a6661c099ba5ce8ac9cc0c741384f10b",
+          "proposition": "b43732260bbb51c2b13deb0b8e9d53904a283103df7e3c140200660921b8364f",
+          "bindings": {}
+        },
+        "d5:78758": {
+          "id": "d5:78758",
+          "source": "d5",
+          "origin": "archive",
+          "span": [
+            78699,
+            78821
+          ],
+          "verb": [
+            78758,
+            78761
+          ],
+          "predicate": "have",
+          "passage": "c8c08206a28d86e990b577b4f1a408e68f56e884987ab24285fcd4302d82acdb",
+          "proposition": "19a9aff3060842ec3481413f9398ab5e812cb16f60e9b2cf9ad52b9a6ab9975a",
+          "bindings": {}
+        },
+        "d5:81392": {
+          "id": "d5:81392",
+          "source": "d5",
+          "origin": "archive",
+          "span": [
+            81323,
+            81721
+          ],
+          "verb": [
+            81392,
+            81396
+          ],
+          "predicate": "have",
+          "passage": "6bb7bd0ab3c5bb69d34adba84e09b537afbd122e082f2f285c84ec2ec2d3df6e",
+          "proposition": "87a3977b724e4760a1919d51c40e477d609a194a5dae35fbc32ca66f82779fbc",
+          "bindings": {}
+        },
+        "d5:81619": {
+          "id": "d5:81619",
+          "source": "d5",
+          "origin": "archive",
+          "span": [
+            81323,
+            81721
+          ],
+          "verb": [
+            81619,
+            81623
+          ],
+          "predicate": "show",
+          "passage": "6bb7bd0ab3c5bb69d34adba84e09b537afbd122e082f2f285c84ec2ec2d3df6e",
+          "proposition": "3f2ba106733ccafcfad82c244988ba37d3d890a89c5b0f8ed37679cdef05d92b",
+          "bindings": {}
+        },
+        "d6:2125": {
+          "id": "d6:2125",
+          "source": "d6",
+          "origin": "archive",
+          "span": [
+            2104,
+            2213
+          ],
+          "verb": [
+            2125,
+            2132
+          ],
+          "predicate": "carry",
+          "passage": "4a7c410072b1414ccfe3b0a1029a229cdd6e62288906b7dbc7a099e5f50434f8",
+          "proposition": "ee7ce8fb9d05eaa2839392a58bba3cc9c10c95e0a5352c3abd21163e9d00c036",
+          "bindings": {}
+        },
+        "d6:34831": {
+          "id": "d6:34831",
+          "source": "d6",
+          "origin": "archive",
+          "span": [
+            34767,
+            35118
+          ],
+          "verb": [
+            34831,
+            34837
+          ],
+          "predicate": "permit",
+          "passage": "599c009bb8b835fb9add59a64cf6524d80acbe21568ea418813408fca6fde4d1",
+          "proposition": "1cdfd9760d4ef74ffc38394610438c446f717ce74c92df670e59cbf8b5b0f764",
+          "bindings": {}
+        },
+        "d6:4380": {
+          "id": "d6:4380",
+          "source": "d6",
+          "origin": "archive",
+          "span": [
+            4172,
+            4467
+          ],
+          "verb": [
+            4380,
+            4384
+          ],
+          "predicate": "halt",
+          "passage": "ea6f3add7f26bfb2354e0697e291d0e63671b80caf29834c71d1257184594c64",
+          "proposition": "306c1c0777ae28a1a4e1ed1efe2e8f2b7c7fc9b795f43ddd8d9d29520e07ce6a",
+          "bindings": {}
+        },
+        "d6:55763": {
+          "id": "d6:55763",
+          "source": "d6",
+          "origin": "archive",
+          "span": [
+            55727,
+            55928
+          ],
+          "verb": [
+            55763,
+            55772
+          ],
+          "predicate": "address",
+          "passage": "75428765762517df7847badddb7797957e0def6b6c00eb0d1e7037de220a5640",
+          "proposition": "aa9977ff75026d98a18862144d36e461ebc6a82073312d84eb82796b2d01b8d1",
+          "bindings": {}
+        },
+        "d6:67608": {
+          "id": "d6:67608",
+          "source": "d6",
+          "origin": "archive",
+          "span": [
+            67456,
+            67802
+          ],
+          "verb": [
+            67608,
+            67610
+          ],
+          "predicate": "be",
+          "passage": "259e5b2f8dccdc7455e6d37bf7d787dc8dc0afef3870fcb8756528746b119399",
+          "proposition": "a290072ea9dbfcefca3008a03162a90d231f6e4139b0fd7dc194347279b0ba2b",
+          "bindings": {}
+        },
+        "d6:75676": {
+          "id": "d6:75676",
+          "source": "d6",
+          "origin": "archive",
+          "span": [
+            75489,
+            75681
+          ],
+          "verb": [
+            75676,
+            75680
+          ],
+          "predicate": "envy",
+          "passage": "b1b458f7b0fccc9cce8e561424d97bb4646525a5f17292c1948243c4cef96bc3",
+          "proposition": "45d132c195a11e63f635f1d8de3e4cf7b8cf362954ca9d289e03754876f34318",
+          "bindings": {}
+        },
+        "d6:9200": {
+          "id": "d6:9200",
+          "source": "d6",
+          "origin": "archive",
+          "span": [
+            9147,
+            9211
+          ],
+          "verb": [
+            9200,
+            9207
+          ],
+          "predicate": "respect",
+          "passage": "a80fca2a2308ec670a499372c8b76c670501ff896c91b34950e0183b749c05a0",
+          "proposition": "66ef0d80721e4fc7cc6845d6bb30522f11fe4868652b54ca97e2317f746d60ce",
+          "bindings": {
+            "i": [
+              [
+                "d2",
+                53096,
+                53104
+              ]
+            ]
+          }
+        },
+        "d6:9963": {
+          "id": "d6:9963",
+          "source": "d6",
+          "origin": "archive",
+          "span": [
+            9761,
+            10150
+          ],
+          "verb": [
+            9963,
+            9971
+          ],
+          "predicate": "endanger",
+          "passage": "7e581604e2ffc243435f70c6df9f07b3960a58b751eb9e9d8ad1cd9d7d5aff9c",
+          "proposition": "11c6db373d8b984af64dfc273431e14bdc200cce0bd49aa2fd20f3c4625b05ed",
+          "bindings": {}
+        },
+        "d6:99902": {
+          "id": "d6:99902",
+          "source": "d6",
+          "origin": "archive",
+          "span": [
+            99882,
+            99940
+          ],
+          "verb": [
+            99902,
+            99909
+          ],
+          "predicate": "decide",
+          "passage": "bea357df6e314083ef889f853e8ef684993a031e1408b429a0faf1084272f614",
+          "proposition": "94f8698bfd01786cbc6e4d19194b9c203f010e314707258c573691b5ad50bb89",
+          "bindings": {}
+        },
+        "d7:102934": {
+          "id": "d7:102934",
+          "source": "d7",
+          "origin": "archive",
+          "span": [
+            102867,
+            102999
+          ],
+          "verb": [
+            102934,
+            102939
+          ],
+          "predicate": "seem",
+          "passage": "d5314a8cbdc8e120257d8b5ae03c0669fe88b9ee31c57bb883069de566c2e97d",
+          "proposition": "97e1537998a9c6257cd85acf97043795ec8864a2b3e45eb7395e3413eb30edb6",
+          "bindings": {}
+        },
+        "d7:115966": {
+          "id": "d7:115966",
+          "source": "d7",
+          "origin": "archive",
+          "span": [
+            115905,
+            116084
+          ],
+          "verb": [
+            115966,
+            115968
+          ],
+          "predicate": "be",
+          "passage": "b4a90bfdd50aa6a0a57e531754d13a6aa1a14c8ddf45631baf2b100145caf6e5",
+          "proposition": "e85b86a13955871bee5164d1ca2eb10c14053fec45de574761043ea83abcc725",
+          "bindings": {}
+        },
+        "d7:127996": {
+          "id": "d7:127996",
+          "source": "d7",
+          "origin": "archive",
+          "span": [
+            127975,
+            128382
+          ],
+          "verb": [
+            127996,
+            128005
+          ],
+          "predicate": "express",
+          "passage": "94f34c2451cb0df7c95893bcfe4709f112d17b0b9f95674197f7a86f20b5d04f",
+          "proposition": "b5d58e62ebd86673515c72e4c61f126073447327168c41f962d7e0a827f7cfd4",
+          "bindings": {}
+        },
+        "d7:129182": {
+          "id": "d7:129182",
+          "source": "d7",
+          "origin": "archive",
+          "span": [
+            129136,
+            129267
+          ],
+          "verb": [
+            129182,
+            129192
+          ],
+          "predicate": "understand",
+          "passage": "9623d087d0653efa93637fd06207576b93fb1d4b7805c0f1f204eebcc1e2bbec",
+          "proposition": "51fb266c9fb3a6ff098f66a727552169aa5073857256a4b17f0a51f48c2d9998",
+          "bindings": {
+            "i": [
+              [
+                "d2",
+                53096,
+                53104
+              ]
+            ]
+          }
+        },
+        "d7:200114": {
+          "id": "d7:200114",
+          "source": "d7",
+          "origin": "archive",
+          "span": [
+            200025,
+            200142
+          ],
+          "verb": [
+            200114,
+            200124
+          ],
+          "predicate": "annihilate",
+          "passage": "d7e268b457cefe90c0fcdcde42f11ebe8432eb656de80020af39889ddfdefa8d",
+          "proposition": "c164db6b23fc355dd93431f9277bdce9ed7c1c01a0687b25017207918eaa5bbb",
+          "bindings": {}
+        },
+        "d7:241113": {
+          "id": "d7:241113",
+          "source": "d7",
+          "origin": "archive",
+          "span": [
+            241035,
+            241204
+          ],
+          "verb": [
+            241113,
+            241117
+          ],
+          "predicate": "face",
+          "passage": "cf3f287cfd49ec10405b285f5893d2bba9727c1c1b9959a9ec2b3a2ad91c1723",
+          "proposition": "3b641a71de12b1d49c7af1a6e826546c3068a0c9898c4956b7f062144b2fc2af",
+          "bindings": {}
+        },
+        "d7:318396": {
+          "id": "d7:318396",
+          "source": "d7",
+          "origin": "archive",
+          "span": [
+            318393,
+            318469
+          ],
+          "verb": [
+            318396,
+            318398
+          ],
+          "predicate": "be",
+          "passage": "89ef42156ad7b83ec9eedcbf8d8da03bd1d09b2bddee6802c1b26bb1d1a4376f",
+          "proposition": "8903af714e572e79cdd3351068ab7fb572bf541f593725674d26ad4a4163a6d9",
+          "bindings": {}
+        },
+        "d7:37615": {
+          "id": "d7:37615",
+          "source": "d7",
+          "origin": "archive",
+          "span": [
+            37300,
+            37797
+          ],
+          "verb": [
+            37615,
+            37618
+          ],
+          "predicate": "have",
+          "passage": "0048cdd9fb5b11c6712f78da9fdc51acc52a5a29f536537ff1188672d35dd73b",
+          "proposition": "d179f43cfcd0e196c4080937aed3ab1f78b6b3fa6fa95d7da7cb3b1964a49e15",
+          "bindings": {}
+        },
+        "d7:379182": {
+          "id": "d7:379182",
+          "source": "d7",
+          "origin": "archive",
+          "span": [
+            379119,
+            379187
+          ],
+          "verb": [
+            379182,
+            379186
+          ],
+          "predicate": "do",
+          "passage": "f3f3630bb6a84250e90c46eec8af12bf5bfea84859559da300070d33e3f3ac3d",
+          "proposition": "970826d50031597e3fedc9f88b5c737e245d152ea32e02f3e61676f2201eca7b",
+          "bindings": {}
+        },
+        "d7:418669": {
+          "id": "d7:418669",
+          "source": "d7",
+          "origin": "archive",
+          "span": [
+            418653,
+            418713
+          ],
+          "verb": [
+            418669,
+            418673
+          ],
+          "predicate": "need",
+          "passage": "03ce60114167ad6707a64410dd6fcf18e156d75ee7ada7c1e07c2b4f3f8fd3f1",
+          "proposition": "7aab3ea0953cc140ece52baac39c7b0993b6eefd5a498eadc25ef1094bda2ca0",
+          "bindings": {}
+        },
+        "d7:426376": {
+          "id": "d7:426376",
+          "source": "d7",
+          "origin": "archive",
+          "span": [
+            426277,
+            426415
+          ],
+          "verb": [
+            426376,
+            426380
+          ],
+          "predicate": "say",
+          "passage": "4ce55cda952c1cbad602390ecbaed59c25717b6a38278ff088781a3a5b25ffec",
+          "proposition": "fb7792e935781770dfb0806c0c5687caf65e9bdb7974666008a05aad2958257f",
+          "bindings": {}
+        },
+        "d7:483457": {
+          "id": "d7:483457",
+          "source": "d7",
+          "origin": "archive",
+          "span": [
+            483454,
+            483543
+          ],
+          "verb": [
+            483457,
+            483463
+          ],
+          "predicate": "become",
+          "passage": "45ff31ead7a79080d915f445eeffb9704dd1657729fdaaaffbdd5fc307336da0",
+          "proposition": "73faf4ad49b156dec60a9cd1e022f605d25c477f4571102da26384c900ff5b2f",
+          "bindings": {}
+        },
+        "d7:540317": {
+          "id": "d7:540317",
+          "source": "d7",
+          "origin": "archive",
+          "span": [
+            540204,
+            540361
+          ],
+          "verb": [
+            540317,
+            540324
+          ],
+          "predicate": "support",
+          "passage": "4980c9d8763904ee0926c4e17906cd19e4b0b8b38500ab049d9f63c1e3750aad",
+          "proposition": "e83afea814392c0eb04005ecaea7ec490a3206a7204ad4d9729027e4190959f0",
+          "bindings": {}
+        }
+      },
+      "scores_sha256": "79d81d32db7d7daa483bb31099fd034b811432eb12967013d5a9efc3909b12c6",
+      "labeled": {
+        "p00": {
+          "predicate": 0.25884657,
+          "row": 0.80004864,
+          "context": 0.81366682,
+          "explicit": true,
+          "veto": "modal"
+        },
+        "p01": {
+          "predicate": 0.31429807,
+          "row": 0.79163803,
+          "context": 0.86284983,
+          "explicit": true,
+          "veto": "embedded"
+        },
+        "p02": {
+          "predicate": 0.25884657,
+          "row": 0.79789851,
+          "context": 0.80945473,
+          "explicit": true,
+          "veto": "modal"
+        },
+        "p03": {
+          "predicate": 0.64794346,
+          "row": 0.89955169,
+          "context": 0.92386096,
+          "explicit": false,
+          "veto": "embedded"
+        },
+        "p04": {
+          "predicate": 0.32236439,
+          "row": 0.82375052,
+          "context": 0.85861522,
+          "explicit": true,
+          "veto": "modal"
+        },
+        "p05": {
+          "predicate": 0.43184145,
+          "row": 0.82995369,
+          "context": 0.88134582,
+          "explicit": false,
+          "veto": "embedded"
+        },
+        "p06": {
+          "predicate": 0.19835663,
+          "row": 0.76991677,
+          "context": 0.86137555,
+          "explicit": true,
+          "veto": "embedded"
+        },
+        "p08": {
+          "predicate": 0.21662632,
+          "row": 0.78339006,
+          "context": 0.83430158,
+          "explicit": true,
+          "veto": "modal"
+        },
+        "p13": {
+          "predicate": -0.01339379,
+          "row": 0.72151014,
+          "context": 0.80196595,
+          "explicit": false,
+          "veto": "embedded"
+        },
+        "p16": {
+          "predicate": 0.21662632,
+          "row": 0.79439237,
+          "context": 0.84537453,
+          "explicit": true,
+          "veto": "polarity"
+        },
+        "p17": {
+          "predicate": 0.64794346,
+          "row": 0.90697371,
+          "context": 0.92862269,
+          "explicit": false,
+          "veto": "unresolved"
+        },
+        "p18": {
+          "predicate": 0.28455548,
+          "row": 0.79257652,
+          "context": 0.81378213,
+          "explicit": true,
+          "veto": "time"
+        },
+        "p19": {
+          "predicate": 0.0989475,
+          "row": 0.75558374,
+          "context": 0.8339414,
+          "explicit": true,
+          "veto": "modal"
+        },
+        "p21": {
+          "predicate": 0.61002442,
+          "row": 0.88354518,
+          "context": 0.91951096,
+          "explicit": true,
+          "veto": "embedded"
+        },
+        "p26": {
+          "predicate": 0.65106213,
+          "row": 0.88651755,
+          "context": 0.93402513,
+          "explicit": false,
+          "veto": "embedded"
+        },
+        "p27": {
+          "predicate": 0.39118999,
+          "row": 0.83532348,
+          "context": 0.87555022,
+          "explicit": true,
+          "veto": "modal"
+        },
+        "p28": {
+          "predicate": 0.41180589,
+          "row": 0.84847345,
+          "context": 0.89577201,
+          "explicit": true,
+          "veto": "modal"
+        },
+        "p29": {
+          "predicate": 0.59920034,
+          "row": 0.87444417,
+          "context": 0.91410124,
+          "explicit": false,
+          "veto": "embedded"
+        },
+        "p30": {
+          "predicate": 0.09697897,
+          "row": 0.7636136,
+          "context": 0.83033153,
+          "explicit": true,
+          "veto": "modal"
+        },
+        "p32": {
+          "predicate": 0.34434127,
+          "row": 0.81953084,
+          "context": 0.84679839,
+          "explicit": true,
+          "veto": "time"
+        },
+        "p35": {
+          "predicate": 0.74632178,
+          "row": 0.92753406,
+          "context": 0.95297758,
+          "explicit": true,
+          "veto": "modal"
+        },
+        "p36": {
+          "predicate": 0.57275318,
+          "row": 0.8830285,
+          "context": 0.907258,
+          "explicit": true,
+          "veto": "modal"
+        },
+        "p37": {
+          "predicate": 0.39118999,
+          "row": 0.84176207,
+          "context": 0.88032588,
+          "explicit": true,
+          "veto": "modal"
+        },
+        "p40": {
+          "predicate": 0.21662632,
+          "row": 0.79382445,
+          "context": 0.84778422,
+          "explicit": true,
+          "veto": "modal"
+        },
+        "p42": {
+          "predicate": 0.31902293,
+          "row": 0.82077132,
+          "context": 0.8746618,
+          "explicit": true,
+          "veto": "modal"
+        },
+        "p43": {
+          "predicate": 0.38205397,
+          "row": 0.84063881,
+          "context": 0.89614403,
+          "explicit": true,
+          "veto": "embedded"
+        },
+        "p44": {
+          "predicate": 0.17475897,
+          "row": 0.78058888,
+          "context": 0.83599277,
+          "explicit": true,
+          "veto": "modal"
+        },
+        "p47": {
+          "predicate": 0.35849604,
+          "row": 0.82900233,
+          "context": 0.83022139,
+          "explicit": true,
+          "veto": "conditional"
+        },
+        "p50": {
+          "predicate": 0.74366762,
+          "row": 0.92390168,
+          "context": 0.94505792,
+          "explicit": false,
+          "veto": "embedded"
+        },
+        "p53": {
+          "predicate": 0.31988483,
+          "row": 0.8170893,
+          "context": 0.87315502,
+          "explicit": false,
+          "veto": "embedded"
+        },
+        "p57": {
+          "predicate": 0.44458185,
+          "row": 0.84225224,
+          "context": 0.90661531,
+          "explicit": true,
+          "veto": "embedded"
+        },
+        "p61": {
+          "predicate": 0.40475483,
+          "row": 0.83829701,
+          "context": 0.89788612,
+          "explicit": false,
+          "veto": "embedded"
+        },
+        "p62": {
+          "predicate": 0.64794346,
+          "row": 0.89879947,
+          "context": 0.92320773,
+          "explicit": false,
+          "veto": "modal"
+        },
+        "p64": {
+          "predicate": 0.24404189,
+          "row": 0.80021826,
+          "context": 0.84255712,
+          "explicit": true,
+          "veto": "modal"
+        },
+        "p65": {
+          "predicate": 0.03869864,
+          "row": 0.75145378,
+          "context": 0.80147965,
+          "explicit": true,
+          "veto": "modal"
+        }
+      },
+      "inspected": {
+        "predicate": [
+          "p35",
+          "p50",
+          "p26",
+          "p17",
+          "p62"
+        ],
+        "row": [
+          "p35",
+          "p50",
+          "p17",
+          "p03",
+          "p62"
+        ],
+        "context": [
+          "p35",
+          "p50",
+          "p26",
+          "p17",
+          "p03"
+        ],
+        "structured": [
+          "p35",
+          "p21",
+          "p36",
+          "p57",
+          "p43"
+        ]
+      }
+    },
+    "nixon": {
+      "source_files": {
+        "d1": "0.html",
+        "d2": "1.pdf",
+        "d3": "2.pdf",
+        "d4": "3.html",
+        "d5": "6.pdf",
+        "d6": "5.pdf"
+      },
+      "full": {
+        "seed": 42,
+        "anchors": [
+          "d5:94648",
+          "d6:42448",
+          "d2:19408",
+          "d2:145860",
+          "d5:100170",
+          "d2:123111",
+          "d5:6478",
+          "d5:44076",
+          "d2:63074",
+          "d2:76227",
+          "d2:146649",
+          "d5:29250",
+          "d2:93225",
+          "d5:11575",
+          "d2:129982",
+          "d2:131348",
+          "d2:38168",
+          "d5:91407",
+          "d5:67567",
+          "d5:49751",
+          "d5:85136",
+          "d2:66052",
+          "d2:144999",
+          "d2:115071",
+          "d5:10156",
+          "d2:64792",
+          "d2:153779",
+          "d2:124635",
+          "d5:86626",
+          "d2:135174",
+          "d3:18652",
+          "d6:24942",
+          "d2:72741",
+          "d2:50323",
+          "d5:78909",
+          "d5:28024",
+          "d2:17790",
+          "d2:57245",
+          "d2:84191",
+          "d2:9903",
+          "d6:3058",
+          "d2:5759",
+          "d5:95133",
+          "d5:53457",
+          "d2:71604",
+          "d5:91816",
+          "d5:23191",
+          "d2:103228",
+          "d6:64755",
+          "d2:55932",
+          "d5:66032",
+          "d5:72816",
+          "d2:73867",
+          "d2:115872",
+          "d3:30533",
+          "d5:66318",
+          "d6:57890",
+          "d3:15445",
+          "d2:162093",
+          "d3:36817",
+          "d5:1985",
+          "d5:86645",
+          "d2:42273",
+          "d2:128031",
+          "d2:61281",
+          "d2:60616",
+          "d1:7138",
+          "d5:7492",
+          "d5:30989",
+          "d2:62011",
+          "d2:10272",
+          "d5:32744",
+          "d2:5557",
+          "d5:98287",
+          "d3:58828",
+          "d2:45544",
+          "d5:60926",
+          "d2:49669",
+          "d3:25903",
+          "d5:41105",
+          "d2:31206",
+          "d5:95667",
+          "d2:128166",
+          "d6:49241",
+          "d6:54373",
+          "d3:40377",
+          "d2:157775",
+          "d6:22837",
+          "d5:39805",
+          "d5:26026",
+          "d2:6337",
+          "d5:46648",
+          "d3:55184",
+          "d5:93232",
+          "d5:33338",
+          "d5:58235",
+          "d2:82417",
+          "d5:81405",
+          "d2:158075",
+          "d5:27980",
+          "d2:152153",
+          "d5:82972",
+          "d2:15824",
+          "d4:899",
+          "d5:91997",
+          "d2:49162",
+          "d2:135692",
+          "d5:77105",
+          "d6:5417",
+          "d2:116263",
+          "d5:15740",
+          "d5:44726",
+          "d2:38666",
+          "d2:163871",
+          "d6:9735",
+          "d2:84828",
+          "d2:47214",
+          "d6:59482",
+          "d3:7760",
+          "d2:124933",
+          "d5:37732",
+          "d2:11215",
+          "d2:155310"
+        ],
+        "graph_sha256": "66776c5e867adc5c4a22bf97272fbf496bf4c67eff4a316036e66af171e32b28",
+        "sources": {
+          "d1": "db708aeb2b8afc16c8d0c7e51dbd300e32c6628298b20a323434c536726f5615",
+          "d2": "d1bb82a465c22bde3bc32a89349891f45d913157cdd519f33c6f2f46f9389439",
+          "d3": "b24181d77393293dccd52578f79d029191ee182aad7e774f26077b8ede0e5951",
+          "d4": "dc032c1297e41582ff49be70437cfb2a65bcc09713bb1739f861a9c536d76e87",
+          "d5": "c15382e1bf5eaadc110b63576cd7b8e3505e47d0173fe8bd1528ca0088c6dd5d",
+          "d6": "572608103ba99fe325ec50ae4d115baa72d45334d6aa13d7b54306f5ba4d8094"
+        },
+        "origins": {
+          "d1": "o1",
+          "d2": "o2",
+          "d3": "o3",
+          "d4": "o4",
+          "d5": "o4",
+          "d6": "o6"
+        },
+        "pool": 1032,
+        "scored": 944,
+        "exclusions": {
+          "embedded": 512,
+          "modal": 308,
+          "polarity": 168,
+          "unresolved": 27,
+          "conditional": 17
+        }
+      },
+      "evidence": {
+        "signed": {
+          "Supported": 1810,
+          "Unknown": 4738
+        },
+        "modal": {
+          "Unknown": 6
+        },
+        "conflicts": []
+      },
+      "seed_overlap": {
+        "7": {
+          "predicate": 5,
+          "row": 5,
+          "context": 5,
+          "structured": 4
+        },
+        "99": {
+          "predicate": 5,
+          "row": 5,
+          "context": 4,
+          "structured": 4
+        }
+      },
+      "withdraw": [
+        "d3"
+      ],
+      "reduced": {
+        "seed": 42,
+        "anchors": [
+          "d5:94648",
+          "d6:42448",
+          "d2:19408",
+          "d2:145860",
+          "d5:100170",
+          "d2:123111",
+          "d5:6478",
+          "d5:44076",
+          "d2:63074",
+          "d2:76227",
+          "d2:146649",
+          "d5:29250",
+          "d2:93225",
+          "d5:11575",
+          "d2:129982",
+          "d2:131348",
+          "d2:38168",
+          "d5:91407",
+          "d5:67567",
+          "d5:49751",
+          "d5:85136",
+          "d2:66052",
+          "d2:144999",
+          "d2:115071",
+          "d5:10156",
+          "d2:64792",
+          "d2:153779",
+          "d2:124635",
+          "d5:86626",
+          "d2:135174",
+          "d6:24942",
+          "d2:72741",
+          "d2:50323",
+          "d5:78909",
+          "d5:28024",
+          "d2:17790",
+          "d2:57245",
+          "d2:84191",
+          "d2:9903",
+          "d6:3058",
+          "d2:5759",
+          "d5:95133",
+          "d5:53457",
+          "d2:71604",
+          "d5:91816",
+          "d5:23191",
+          "d2:103228",
+          "d6:64755",
+          "d2:55932",
+          "d5:66032",
+          "d5:72816",
+          "d2:73867",
+          "d2:115872",
+          "d5:66318",
+          "d6:57890",
+          "d2:162093",
+          "d5:1985",
+          "d5:86645",
+          "d2:42273",
+          "d2:128031",
+          "d2:61281",
+          "d2:60616",
+          "d1:7138",
+          "d5:7492",
+          "d5:30989",
+          "d2:62011",
+          "d2:10272",
+          "d5:32744",
+          "d2:5557",
+          "d5:98287",
+          "d2:45544",
+          "d5:60926",
+          "d2:49669",
+          "d5:41105",
+          "d2:31206",
+          "d5:95667",
+          "d2:128166",
+          "d6:49241",
+          "d6:54373",
+          "d2:157775",
+          "d6:22837",
+          "d5:39805",
+          "d5:26026",
+          "d2:6337",
+          "d5:46648",
+          "d5:93232",
+          "d5:33338",
+          "d5:58235",
+          "d2:82417",
+          "d5:81405",
+          "d2:158075",
+          "d5:27980",
+          "d2:152153",
+          "d5:82972",
+          "d2:15824",
+          "d4:899",
+          "d5:91997",
+          "d2:49162",
+          "d2:135692",
+          "d5:77105",
+          "d6:5417",
+          "d2:116263",
+          "d5:15740",
+          "d5:44726",
+          "d2:38666",
+          "d2:163871",
+          "d6:9735",
+          "d2:84828",
+          "d2:47214",
+          "d6:59482",
+          "d2:124933",
+          "d5:37732",
+          "d2:11215",
+          "d2:155310",
+          "d2:58427",
+          "d5:13730",
+          "d5:97421",
+          "d6:26249",
+          "d5:9068",
+          "d5:43500",
+          "d2:113640",
+          "d2:46093",
+          "d2:48021"
+        ],
+        "graph_sha256": "65ca12ce13bc5cc72a0a586916c26556f9b867f9c3d3705c650e05caaa8e9ffd",
+        "sources": {
+          "d1": "db708aeb2b8afc16c8d0c7e51dbd300e32c6628298b20a323434c536726f5615",
+          "d2": "d1bb82a465c22bde3bc32a89349891f45d913157cdd519f33c6f2f46f9389439",
+          "d4": "dc032c1297e41582ff49be70437cfb2a65bcc09713bb1739f861a9c536d76e87",
+          "d5": "c15382e1bf5eaadc110b63576cd7b8e3505e47d0173fe8bd1528ca0088c6dd5d",
+          "d6": "572608103ba99fe325ec50ae4d115baa72d45334d6aa13d7b54306f5ba4d8094"
+        },
+        "origins": {
+          "d1": "o1",
+          "d2": "o2",
+          "d4": "o4",
+          "d5": "o4",
+          "d6": "o6"
+        },
+        "pool": 993,
+        "scored": 905,
+        "exclusions": {
+          "embedded": 497,
+          "modal": 293,
+          "polarity": 162,
+          "unresolved": 25,
+          "conditional": 16
+        }
+      },
+      "reduced_evidence": {
+        "signed": {
+          "Supported": 1625,
+          "Unknown": 4279
+        },
+        "modal": {
+          "Unknown": 4
+        },
+        "conflicts": []
+      },
+      "common": 905,
+      "changed_context": 905,
+      "retained_overlap": {
+        "predicate": 5,
+        "row": 5,
+        "context": 4,
+        "structured": 5
+      },
+      "withdrawal_verified": true,
+      "reversed_restoration_verified": true,
+      "top": {
+        "predicate": [
+          [
+            "d2:15446",
+            "d5:100987"
+          ],
+          [
+            "d2:15446",
+            "d5:11648"
+          ],
+          [
+            "d2:15446",
+            "d5:27964"
+          ],
+          [
+            "d2:50323",
+            "d5:100987"
+          ],
+          [
+            "d2:50323",
+            "d5:11648"
+          ]
+        ],
+        "row": [
+          [
+            "d2:15446",
+            "d5:100987"
+          ],
+          [
+            "d2:50323",
+            "d5:11648"
+          ],
+          [
+            "d2:15446",
+            "d5:27964"
+          ],
+          [
+            "d2:15446",
+            "d5:11648"
+          ],
+          [
+            "d2:50323",
+            "d5:27964"
+          ]
+        ],
+        "context": [
+          [
+            "d2:15446",
+            "d5:100987"
+          ],
+          [
+            "d2:50323",
+            "d5:11648"
+          ],
+          [
+            "d2:15446",
+            "d5:27964"
+          ],
+          [
+            "d2:15446",
+            "d5:11648"
+          ],
+          [
+            "d2:32842",
+            "d5:28911"
+          ]
+        ],
+        "structured": [
+          [
+            "d2:19956",
+            "d3:20468"
+          ],
+          [
+            "d1:2045",
+            "d3:21033"
+          ],
+          [
+            "d1:2045",
+            "d2:19956"
+          ],
+          [
+            "d1:1158",
+            "d3:11024"
+          ],
+          [
+            "d2:78709",
+            "d3:20468"
+          ]
+        ]
+      },
+      "witnesses": {
+        "d1:1158": {
+          "id": "d1:1158",
+          "source": "d1",
+          "origin": "o1",
+          "span": [
+            1089,
+            1454
+          ],
+          "verb": [
+            1158,
+            1163
+          ],
+          "predicate": "file",
+          "passage": "3a94d290458ad152305b607b899c5798ce6fe1c13080fbdaa66faad3a51d6684",
+          "proposition": "3fca3786e6672c7db79530a56a39e3e7cce89b5f9bfbbf63a31dbbb7a28739d3",
+          "bindings": {}
+        },
+        "d1:2045": {
+          "id": "d1:2045",
+          "source": "d1",
+          "origin": "o1",
+          "span": [
+            1973,
+            2442
+          ],
+          "verb": [
+            2045,
+            2050
+          ],
+          "predicate": "lack",
+          "passage": "3ea36b354de974324e7e1f815891e3a764461cd9616d8bd5c11f24d5472cc756",
+          "proposition": "b1f8a1b96b0e28ae098e8ad242d4ee92d0cbe494d5c57afe361bd9a91915177d",
+          "bindings": {}
+        },
+        "d2:134604": {
+          "id": "d2:134604",
+          "source": "d2",
+          "origin": "o2",
+          "span": [
+            134477,
+            134649
+          ],
+          "verb": [
+            134604,
+            134608
+          ],
+          "predicate": "make",
+          "passage": "b767aea039119d6e88a756d75dee9bf4d60d2b74e1f69871fc180bce15587c56",
+          "proposition": "ed55f414489ecd346c63684e5569f4152fb9ef4191a85201dcdfeacf759e833a",
+          "bindings": {}
+        },
+        "d2:137643": {
+          "id": "d2:137643",
+          "source": "d2",
+          "origin": "o2",
+          "span": [
+            137368,
+            137648
+          ],
+          "verb": [
+            137643,
+            137647
+          ],
+          "predicate": "take",
+          "passage": "420513c25b336b1b0ec7c9fe00a43295f7022436c64ee13fbdbb796680b58c87",
+          "proposition": "2b09fddfabc56239ab97c4407d04c48a999ca2087f5ebbc59c205f5a2b6100b6",
+          "bindings": {}
+        },
+        "d2:148416": {
+          "id": "d2:148416",
+          "source": "d2",
+          "origin": "o2",
+          "span": [
+            148337,
+            148925
+          ],
+          "verb": [
+            148416,
+            148422
+          ],
+          "predicate": "accuse",
+          "passage": "29b467b03430a31d8d98cf6e6b175a584bb18369c70f0c89ed2e2b3af55c38ed",
+          "proposition": "b1143aeac2eddb0c64cab3363df09f0519ec7505ffd326ccd380211fec01f6fe",
+          "bindings": {}
+        },
+        "d2:148540": {
+          "id": "d2:148540",
+          "source": "d2",
+          "origin": "o2",
+          "span": [
+            148337,
+            148925
+          ],
+          "verb": [
+            148540,
+            148546
+          ],
+          "predicate": "accuse",
+          "passage": "29b467b03430a31d8d98cf6e6b175a584bb18369c70f0c89ed2e2b3af55c38ed",
+          "proposition": "e8f58f731495bb668778edf1d781162af2415dab2e72260cfe1810c2de9d0e3e",
+          "bindings": {}
+        },
+        "d2:15446": {
+          "id": "d2:15446",
+          "source": "d2",
+          "origin": "o2",
+          "span": [
+            15425,
+            15480
+          ],
+          "verb": [
+            15446,
+            15451
+          ],
+          "predicate": "think",
+          "passage": "d1ff8cb3f08eb61fc625a85c10a6e1ca29f9bd3ead7634ac54f3a1bce86c0f17",
+          "proposition": "1ad7a1117ad6018487cc28c1e6f905175abe6a026f1d17cd6d29a7a8d709bf7a",
+          "bindings": {}
+        },
+        "d2:16710": {
+          "id": "d2:16710",
+          "source": "d2",
+          "origin": "o2",
+          "span": [
+            16662,
+            16888
+          ],
+          "verb": [
+            16710,
+            16714
+          ],
+          "predicate": "take",
+          "passage": "71fc9df84c8714f92512f8713b6ed22e3cb39b37b91b9315f589be8bdbce3e93",
+          "proposition": "61b39de98ea7f929b1f85ffc9554920795961efa5bc4f22deffdbd6de02b06c2",
+          "bindings": {}
+        },
+        "d2:19314": {
+          "id": "d2:19314",
+          "source": "d2",
+          "origin": "o2",
+          "span": [
+            19262,
+            19389
+          ],
+          "verb": [
+            19314,
+            19317
+          ],
+          "predicate": "say",
+          "passage": "e95cadbbbea4a672ecb778f66bdf11a4c14a2a7838692b8813251238114e83fb",
+          "proposition": "2a32587aab5160f2f915ccaff9cb426248df75c5af4906888933475e2376e8f9",
+          "bindings": {}
+        },
+        "d2:19956": {
+          "id": "d2:19956",
+          "source": "d2",
+          "origin": "o2",
+          "span": [
+            19929,
+            20143
+          ],
+          "verb": [
+            19956,
+            19959
+          ],
+          "predicate": "have",
+          "passage": "4e7400147b68acb384ff4a5b4acfe9de6a78ec29189674979dbbbac254efc248",
+          "proposition": "0b8d543e460f0105569e1cf4c77680080e134e29b5c3f6996ee08a51833812b9",
+          "bindings": {}
+        },
+        "d2:32842": {
+          "id": "d2:32842",
+          "source": "d2",
+          "origin": "o2",
+          "span": [
+            32064,
+            33007
+          ],
+          "verb": [
+            32842,
+            32847
+          ],
+          "predicate": "give",
+          "passage": "a25e3ed6c9cd27b34ba182e10d8f71f0e9c98052a2a103dd3a0e65b0d13ad06e",
+          "proposition": "81bf21ee3257374e3f94feb845903206a1d9048fb19669d8275b965b54370cdc",
+          "bindings": {}
+        },
+        "d2:47801": {
+          "id": "d2:47801",
+          "source": "d2",
+          "origin": "o2",
+          "span": [
+            47710,
+            47918
+          ],
+          "verb": [
+            47801,
+            47808
+          ],
+          "predicate": "discuss",
+          "passage": "95d0aae0bcfda91e4caa60f7661305a227edf3f54f230099b9a0d3e1b2c73a83",
+          "proposition": "4b75807e455881ecc842ebb01c00c8fe00fa684ef615471f7c8b8303618cf6b0",
+          "bindings": {}
+        },
+        "d2:50323": {
+          "id": "d2:50323",
+          "source": "d2",
+          "origin": "o2",
+          "span": [
+            50272,
+            50631
+          ],
+          "verb": [
+            50323,
+            50328
+          ],
+          "predicate": "think",
+          "passage": "61904a745d8c4ec57fa40bd93af4533af3b9151448a2c0b02a15c77fa7c1119b",
+          "proposition": "09a0fa18f23520598002a963e83a13c4510bfd56e77e4c10e36dfe341111fa6a",
+          "bindings": {}
+        },
+        "d2:51722": {
+          "id": "d2:51722",
+          "source": "d2",
+          "origin": "o2",
+          "span": [
+            51670,
+            51727
+          ],
+          "verb": [
+            51722,
+            51726
+          ],
+          "predicate": "want",
+          "passage": "6392a2b52cad6244a5603c1415c057da69a798eb63ef1fff03c451a811535d58",
+          "proposition": "31c41933df866caf0d07292d1f9fa89140220b8b0c1e655daefc396b3d278262",
+          "bindings": {}
+        },
+        "d2:6600": {
+          "id": "d2:6600",
+          "source": "d2",
+          "origin": "o2",
+          "span": [
+            6542,
+            6736
+          ],
+          "verb": [
+            6600,
+            6609
+          ],
+          "predicate": "indicate",
+          "passage": "7d8ae1bba16a01efc70b0ccba378ecb7ecf8745e9f86180f10fc1ba2ca07f7af",
+          "proposition": "1c9a8599a5bd05baee02ae8029cf0d07bf9962070386c7c3efa3767ec6e043c9",
+          "bindings": {}
+        },
+        "d2:78709": {
+          "id": "d2:78709",
+          "source": "d2",
+          "origin": "o2",
+          "span": [
+            78688,
+            78729
+          ],
+          "verb": [
+            78709,
+            78715
+          ],
+          "predicate": "accept",
+          "passage": "4386f1ef6b9472f45c0074e782ab06e65c4d9d7d46634bf3b48c779924940ed5",
+          "proposition": "382781f5bfb70e70cb180ae0e2d8fa89738bf43f5a3a878073d40fdb00f472d4",
+          "bindings": {}
+        },
+        "d2:95641": {
+          "id": "d2:95641",
+          "source": "d2",
+          "origin": "o2",
+          "span": [
+            95610,
+            95816
+          ],
+          "verb": [
+            95641,
+            95650
+          ],
+          "predicate": "furnish",
+          "passage": "4b7da0927b54469121cbbe60fc7151576e1e31251e04b170ab31ca51662f79ae",
+          "proposition": "8cb18e89d40d65940b99aa47ec3004b7ed5cbd042fd06dd860595b0ad47316c7",
+          "bindings": {}
+        },
+        "d2:9589": {
+          "id": "d2:9589",
+          "source": "d2",
+          "origin": "o2",
+          "span": [
+            9587,
+            9605
+          ],
+          "verb": [
+            9589,
+            9599
+          ],
+          "predicate": "understand",
+          "passage": "1349875042c350eaacf13b6bc4bedf630cc21fe027077f3b69a9435477a07ccc",
+          "proposition": "66bc035ecef8671d518e410ffe3638baead23a8645944596bcf1c3e8aa5b98ad",
+          "bindings": {}
+        },
+        "d3:11024": {
+          "id": "d3:11024",
+          "source": "d3",
+          "origin": "o3",
+          "span": [
+            11010,
+            11262
+          ],
+          "verb": [
+            11024,
+            11031
+          ],
+          "predicate": "enter",
+          "passage": "b4ae97966c1f18b0662a3692c32fa43d0eae903496c15698ae685a5652234830",
+          "proposition": "64c0d60be37a233228707f26af8057e39b8f9647b14f235fea11d458b11f5aff",
+          "bindings": {}
+        },
+        "d3:14087": {
+          "id": "d3:14087",
+          "source": "d3",
+          "origin": "o3",
+          "span": [
+            13747,
+            14139
+          ],
+          "verb": [
+            14087,
+            14095
+          ],
+          "predicate": "release",
+          "passage": "df25a8eba4146b6d924b05d76b50ee3acfc85870e47cb4e166b58fb5a461654e",
+          "proposition": "86ff6b812aca034b2d3a8cc099c97d116cf1c33ce92d824a92eb8d5da25378bd",
+          "bindings": {}
+        },
+        "d3:20468": {
+          "id": "d3:20468",
+          "source": "d3",
+          "origin": "o3",
+          "span": [
+            20344,
+            20669
+          ],
+          "verb": [
+            20468,
+            20474
+          ],
+          "predicate": "lack",
+          "passage": "971629bca0126a311c008ea4148d5c9474ef30ead91ca916bccab4e7d2cb68e0",
+          "proposition": "58241057700be05587f3f3a98cef238dc28ac646c08f43203c6a019a39c553b5",
+          "bindings": {}
+        },
+        "d3:21033": {
+          "id": "d3:21033",
+          "source": "d3",
+          "origin": "o3",
+          "span": [
+            20990,
+            21067
+          ],
+          "verb": [
+            21033,
+            21036
+          ],
+          "predicate": "have",
+          "passage": "ac71764d4673da3cb97d6971bd339665b74e47f6f0e42629e809b0d2cf5f6aec",
+          "proposition": "78be2c461b587b6eabf0e6c71aed9889a44ed52f3111672f9bd7d1a4a11bbb65",
+          "bindings": {}
+        },
+        "d3:9761": {
+          "id": "d3:9761",
+          "source": "d3",
+          "origin": "o3",
+          "span": [
+            9688,
+            9871
+          ],
+          "verb": [
+            9761,
+            9766
+          ],
+          "predicate": "name",
+          "passage": "14beb6a58f0d1582cabb2ee6ec6c0b0c5677c5aa88039dbf4cadb0f1ab15f604",
+          "proposition": "3187349b9d722ee68a2d7615df613c2192043dbe7f3318a0c7a14ff559bfea85",
+          "bindings": {}
+        },
+        "d4:1459": {
+          "id": "d4:1459",
+          "source": "d4",
+          "origin": "o4",
+          "span": [
+            1368,
+            1466
+          ],
+          "verb": [
+            1459,
+            1465
+          ],
+          "predicate": "regret",
+          "passage": "242ecc04c649073e2ff1ac13894d88a89794b2c6d6c2131f76cb8e7fde7eef63",
+          "proposition": "0b99cd6e6c50d0b0c9c65057c64d0eaa51955a0df8ea39821a84e8755130e27b",
+          "bindings": {}
+        },
+        "d4:3203": {
+          "id": "d4:3203",
+          "source": "d4",
+          "origin": "o4",
+          "span": [
+            3091,
+            3213
+          ],
+          "verb": [
+            3203,
+            3212
+          ],
+          "predicate": "submit",
+          "passage": "ad0cf22dc612b39e556a608908430f3e37c6f92ca88547295dd468f00c97c1d7",
+          "proposition": "b732b3b8de62a77529bf6a6b64432ff55a8eabe81648e884c212559c4fdc4657",
+          "bindings": {}
+        },
+        "d5:100987": {
+          "id": "d5:100987",
+          "source": "d5",
+          "origin": "o4",
+          "span": [
+            100937,
+            101002
+          ],
+          "verb": [
+            100987,
+            100993
+          ],
+          "predicate": "say",
+          "passage": "ac59857d0d8c6325dc0b9def3147199c45c3cbf7e6e0a56dc00ac2d5c79a21ac",
+          "proposition": "8c399c0a8f2370cc527feb4bf285280149d4ecbf644fe87ab3a185369b0fd380",
+          "bindings": {}
+        },
+        "d5:11648": {
+          "id": "d5:11648",
+          "source": "d5",
+          "origin": "o4",
+          "span": [
+            11388,
+            11843
+          ],
+          "verb": [
+            11648,
+            11651
+          ],
+          "predicate": "say",
+          "passage": "7c97a333fc7dd87401d3f9a2b09b81aaf95a8988bf8eeed3b670a7423a3a7cfd",
+          "proposition": "3615dadd5f0bad4d61d91deeead1816c9ee8327c55a9a0aaaefd0506a94e41a6",
+          "bindings": {}
+        },
+        "d5:21843": {
+          "id": "d5:21843",
+          "source": "d5",
+          "origin": "o4",
+          "span": [
+            21686,
+            21852
+          ],
+          "verb": [
+            21843,
+            21845
+          ],
+          "predicate": "do",
+          "passage": "b312a92345e9d6179e5ab351a763806f5599ee97948489a085cc7a735f86c6b5",
+          "proposition": "c00e8aa7775cda3b409f69db746356f059da253d7bd6d64415ee91fcd15f8d0e",
+          "bindings": {}
+        },
+        "d5:27964": {
+          "id": "d5:27964",
+          "source": "d5",
+          "origin": "o4",
+          "span": [
+            27941,
+            28063
+          ],
+          "verb": [
+            27964,
+            27967
+          ],
+          "predicate": "say",
+          "passage": "9127b447fce7a8c8ddeec9a2c8cf5ae22deb4ddcb47053d6921aa1346ec8d6a0",
+          "proposition": "15193e6dc9bfc35a9c3ff461400f14b310a87bc992fdaf25b506e7d831376cb3",
+          "bindings": {}
+        },
+        "d5:28911": {
+          "id": "d5:28911",
+          "source": "d5",
+          "origin": "o4",
+          "span": [
+            28844,
+            29081
+          ],
+          "verb": [
+            28911,
+            28915
+          ],
+          "predicate": "make",
+          "passage": "e27cedb9570a99f50e33a76df6b26e1fd904a3691d9642d9b639c4f267d0c2fe",
+          "proposition": "58e188f20c713c954702933a0d7c5e3f9460296e90ce8642ba54ba17a5813376",
+          "bindings": {}
+        },
+        "d5:50050": {
+          "id": "d5:50050",
+          "source": "d5",
+          "origin": "o4",
+          "span": [
+            50004,
+            50384
+          ],
+          "verb": [
+            50050,
+            50059
+          ],
+          "predicate": "indicate",
+          "passage": "b6218cf74ae82aa9442928a05565eb0a82bc9d5fedaba9cc85066b0d65fc4e8f",
+          "proposition": "dc277e27bc8150a16e8d9b0559856ca09fed0372c1ab97def84f68bee3cb65d5",
+          "bindings": {}
+        },
+        "d5:60038": {
+          "id": "d5:60038",
+          "source": "d5",
+          "origin": "o4",
+          "span": [
+            59629,
+            60158
+          ],
+          "verb": [
+            60038,
+            60048
+          ],
+          "predicate": "consider",
+          "passage": "be2f32cfcd630cf7aca2c4648dcfc29d64874bea7489d1b1b52aebdf2fa24f7a",
+          "proposition": "3ff640b0a81e51116c8523f93245968a020870a3ecd88a34079967b672efe92d",
+          "bindings": {}
+        },
+        "d5:66145": {
+          "id": "d5:66145",
+          "source": "d5",
+          "origin": "o4",
+          "span": [
+            66048,
+            66220
+          ],
+          "verb": [
+            66145,
+            66153
+          ],
+          "predicate": "promise",
+          "passage": "e3348fbcacc833c1a71a4bb7a0e388021fc6ef7843023bafee8a864853a602a9",
+          "proposition": "4f5fabde59c854f7b87ad71219e2c284a2fc1d70346b6b002de6a245104de4c0",
+          "bindings": {}
+        },
+        "d5:68209": {
+          "id": "d5:68209",
+          "source": "d5",
+          "origin": "o4",
+          "span": [
+            67526,
+            68404
+          ],
+          "verb": [
+            68209,
+            68213
+          ],
+          "predicate": "feel",
+          "passage": "83fe4aaac2f3fc4e4f1cbeeb34de81ec9ac445e9cbb56e1a876fcaffdab4790b",
+          "proposition": "cc7d2732ef9a43498fded77b49909e917b9d8e73fe570851ef76f3f62fc07758",
+          "bindings": {}
+        },
+        "d5:71796": {
+          "id": "d5:71796",
+          "source": "d5",
+          "origin": "o4",
+          "span": [
+            71723,
+            71860
+          ],
+          "verb": [
+            71796,
+            71800
+          ],
+          "predicate": "mark",
+          "passage": "fd76afa6d075333668ad02911c815676344c699f2c89f51f1b4d1dc3a7480df7",
+          "proposition": "edb37749af933d1967641c75651e7de8bb44b533c864512c2141ebea9aef3f45",
+          "bindings": {}
+        },
+        "d5:8655": {
+          "id": "d5:8655",
+          "source": "d5",
+          "origin": "o4",
+          "span": [
+            8553,
+            8684
+          ],
+          "verb": [
+            8655,
+            8665
+          ],
+          "predicate": "understand",
+          "passage": "5d62404dda17ce37d40412e9b15047ea6d985ab1e6868621ce94b7bd0353200d",
+          "proposition": "af9cbc3857a73824676ca85d61e106c70fb27356ecf5bcbf82f4483f4dee76e8",
+          "bindings": {}
+        },
+        "d6:13360": {
+          "id": "d6:13360",
+          "source": "d6",
+          "origin": "o6",
+          "span": [
+            13357,
+            13509
+          ],
+          "verb": [
+            13360,
+            13364
+          ],
+          "predicate": "note",
+          "passage": "3a8e2e6b72baf25a1c6d86aba9902ee3bda8cfe53ec1551d74dbc1e1800b0b41",
+          "proposition": "076bbe887e1de23dc664f838d422d6e94163c340e7059d16734ba0353e78124e",
+          "bindings": {}
+        }
+      },
+      "scores_sha256": "e461fdf56fabd82123148ca2fa70b430c03dfcc73d9e9eb20fb690ebf594f9f7",
+      "labeled": {
+        "p07": {
+          "predicate": 0.41133692,
+          "row": 0.82507877,
+          "context": 0.86850628,
+          "explicit": true,
+          "veto": "modal"
+        },
+        "p09": {
+          "predicate": 0.24353318,
+          "row": 0.78121121,
+          "context": 0.81117387,
+          "explicit": false,
+          "veto": "embedded"
+        },
+        "p10": {
+          "predicate": 0.44173871,
+          "row": 0.82632299,
+          "context": 0.84853534,
+          "explicit": false,
+          "veto": "unresolved"
+        },
+        "p11": {
+          "predicate": 0.34360493,
+          "row": 0.8188088,
+          "context": 0.80346268,
+          "explicit": true,
+          "veto": "embedded"
+        },
+        "p12": {
+          "predicate": 0.57275318,
+          "row": 0.87797292,
+          "context": 0.88920419,
+          "explicit": true,
+          "veto": "embedded"
+        },
+        "p22": {
+          "predicate": 0.42301845,
+          "row": 0.81077282,
+          "context": 0.8692242,
+          "explicit": false,
+          "veto": "embedded"
+        },
+        "p25": {
+          "predicate": 0.49112551,
+          "row": 0.8601351,
+          "context": 0.92067905,
+          "explicit": false,
+          "veto": "polarity"
+        },
+        "p31": {
+          "predicate": 0.0657653,
+          "row": 0.75279737,
+          "context": 0.80965073,
+          "explicit": true,
+          "veto": "embedded"
+        },
+        "p33": {
+          "predicate": 0.57275318,
+          "row": 0.87710806,
+          "context": 0.88807507,
+          "explicit": true,
+          "veto": "embedded"
+        },
+        "p34": {
+          "predicate": 0.41133692,
+          "row": 0.82703844,
+          "context": 0.86885649,
+          "explicit": true,
+          "veto": "modal"
+        },
+        "p39": {
+          "predicate": 0.73815293,
+          "row": 0.91824573,
+          "context": 0.9500724,
+          "explicit": false,
+          "veto": "embedded"
+        },
+        "p41": {
+          "predicate": 0.34337727,
+          "row": 0.81432338,
+          "context": 0.85183296,
+          "explicit": false,
+          "veto": "embedded"
+        },
+        "p45": {
+          "predicate": 0.63647514,
+          "row": 0.90077687,
+          "context": 0.93290121,
+          "explicit": false,
+          "veto": "modal"
+        },
+        "p46": {
+          "predicate": 0.7527908,
+          "row": 0.91980998,
+          "context": 0.94911655,
+          "explicit": false,
+          "veto": "embedded"
+        },
+        "p49": {
+          "predicate": 0.52152624,
+          "row": 0.85309202,
+          "context": 0.8375973,
+          "explicit": true,
+          "veto": "modal"
+        },
+        "p51": {
+          "predicate": 0.32780625,
+          "row": 0.81482143,
+          "context": 0.88685623,
+          "explicit": false,
+          "veto": "modal"
+        },
+        "p52": {
+          "predicate": 0.17809204,
+          "row": 0.77619881,
+          "context": 0.77929848,
+          "explicit": true,
+          "veto": "polarity"
+        },
+        "p55": {
+          "predicate": 0.57275318,
+          "row": 0.87894414,
+          "context": 0.88792508,
+          "explicit": true,
+          "veto": "embedded"
+        },
+        "p59": {
+          "predicate": 0.29435154,
+          "row": 0.81651895,
+          "context": 0.8767893,
+          "explicit": true,
+          "veto": "embedded"
+        },
+        "p63": {
+          "predicate": 0.31519743,
+          "row": 0.81581913,
+          "context": 0.89301426,
+          "explicit": false,
+          "veto": "polarity"
+        },
+        "p66": {
+          "predicate": 0.17809204,
+          "row": 0.77619881,
+          "context": 0.77929848,
+          "explicit": true,
+          "veto": "modal"
+        }
+      },
+      "inspected": {
+        "predicate": [
+          "p46",
+          "p39",
+          "p45",
+          "p55",
+          "p33"
+        ],
+        "row": [
+          "p46",
+          "p39",
+          "p45",
+          "p55",
+          "p12"
+        ],
+        "context": [
+          "p39",
+          "p46",
+          "p45",
+          "p25",
+          "p63"
+        ],
+        "structured": [
+          "p12",
+          "p33",
+          "p55",
+          "p59",
+          "p34"
+        ]
+      }
+    }
+  },
+  "disagreements": [
+    "p11",
+    "p24",
+    "p28",
+    "p41",
+    "p51",
+    "p59",
+    "p62"
+  ],
+  "exact_agreement": 60,
+  "reviews": {
+    "judge1.json": {
+      "all": {
+        "spent": 67,
+        "useful": 24,
+        "categories": {
+          "E": 1,
+          "C": 0,
+          "R": 23,
+          "N": 18,
+          "U": 25
+        }
+      },
+      "predicate": {
+        "cases": {
+          "challenger": {
+            "spent": 5,
+            "useful": 0,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 0,
+              "N": 1,
+              "U": 4
+            }
+          },
+          "pentagon": {
+            "spent": 5,
+            "useful": 2,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 2,
+              "N": 2,
+              "U": 1
+            }
+          },
+          "nixon": {
+            "spent": 5,
+            "useful": 1,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 1,
+              "N": 3,
+              "U": 1
+            }
+          }
+        },
+        "total": {
+          "spent": 15,
+          "useful": 3,
+          "categories": {
+            "E": 0,
+            "C": 0,
+            "R": 3,
+            "N": 6,
+            "U": 6
+          }
+        }
+      },
+      "row": {
+        "cases": {
+          "challenger": {
+            "spent": 5,
+            "useful": 0,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 0,
+              "N": 1,
+              "U": 4
+            }
+          },
+          "pentagon": {
+            "spent": 5,
+            "useful": 2,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 2,
+              "N": 1,
+              "U": 2
+            }
+          },
+          "nixon": {
+            "spent": 5,
+            "useful": 2,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 2,
+              "N": 3,
+              "U": 0
+            }
+          }
+        },
+        "total": {
+          "spent": 15,
+          "useful": 4,
+          "categories": {
+            "E": 0,
+            "C": 0,
+            "R": 4,
+            "N": 5,
+            "U": 6
+          }
+        }
+      },
+      "context": {
+        "cases": {
+          "challenger": {
+            "spent": 5,
+            "useful": 0,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 0,
+              "N": 1,
+              "U": 4
+            }
+          },
+          "pentagon": {
+            "spent": 5,
+            "useful": 2,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 2,
+              "N": 2,
+              "U": 1
+            }
+          },
+          "nixon": {
+            "spent": 5,
+            "useful": 0,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 0,
+              "N": 4,
+              "U": 1
+            }
+          }
+        },
+        "total": {
+          "spent": 15,
+          "useful": 2,
+          "categories": {
+            "E": 0,
+            "C": 0,
+            "R": 2,
+            "N": 7,
+            "U": 6
+          }
+        }
+      },
+      "structured": {
+        "cases": {
+          "challenger": {
+            "spent": 5,
+            "useful": 1,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 1,
+              "N": 1,
+              "U": 3
+            }
+          },
+          "pentagon": {
+            "spent": 5,
+            "useful": 3,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 3,
+              "N": 0,
+              "U": 2
+            }
+          },
+          "nixon": {
+            "spent": 5,
+            "useful": 3,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 3,
+              "N": 0,
+              "U": 2
+            }
+          }
+        },
+        "total": {
+          "spent": 15,
+          "useful": 7,
+          "categories": {
+            "E": 0,
+            "C": 0,
+            "R": 7,
+            "N": 1,
+            "U": 7
+          }
+        }
+      }
+    },
+    "judge2.json": {
+      "all": {
+        "spent": 67,
+        "useful": 22,
+        "categories": {
+          "E": 1,
+          "C": 0,
+          "R": 21,
+          "N": 22,
+          "U": 23
+        }
+      },
+      "predicate": {
+        "cases": {
+          "challenger": {
+            "spent": 5,
+            "useful": 0,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 0,
+              "N": 1,
+              "U": 4
+            }
+          },
+          "pentagon": {
+            "spent": 5,
+            "useful": 2,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 2,
+              "N": 3,
+              "U": 0
+            }
+          },
+          "nixon": {
+            "spent": 5,
+            "useful": 1,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 1,
+              "N": 3,
+              "U": 1
+            }
+          }
+        },
+        "total": {
+          "spent": 15,
+          "useful": 3,
+          "categories": {
+            "E": 0,
+            "C": 0,
+            "R": 3,
+            "N": 7,
+            "U": 5
+          }
+        }
+      },
+      "row": {
+        "cases": {
+          "challenger": {
+            "spent": 5,
+            "useful": 0,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 0,
+              "N": 1,
+              "U": 4
+            }
+          },
+          "pentagon": {
+            "spent": 5,
+            "useful": 2,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 2,
+              "N": 2,
+              "U": 1
+            }
+          },
+          "nixon": {
+            "spent": 5,
+            "useful": 2,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 2,
+              "N": 3,
+              "U": 0
+            }
+          }
+        },
+        "total": {
+          "spent": 15,
+          "useful": 4,
+          "categories": {
+            "E": 0,
+            "C": 0,
+            "R": 4,
+            "N": 6,
+            "U": 5
+          }
+        }
+      },
+      "context": {
+        "cases": {
+          "challenger": {
+            "spent": 5,
+            "useful": 0,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 0,
+              "N": 1,
+              "U": 4
+            }
+          },
+          "pentagon": {
+            "spent": 5,
+            "useful": 2,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 2,
+              "N": 2,
+              "U": 1
+            }
+          },
+          "nixon": {
+            "spent": 5,
+            "useful": 0,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 0,
+              "N": 4,
+              "U": 1
+            }
+          }
+        },
+        "total": {
+          "spent": 15,
+          "useful": 2,
+          "categories": {
+            "E": 0,
+            "C": 0,
+            "R": 2,
+            "N": 7,
+            "U": 6
+          }
+        }
+      },
+      "structured": {
+        "cases": {
+          "challenger": {
+            "spent": 5,
+            "useful": 0,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 0,
+              "N": 1,
+              "U": 4
+            }
+          },
+          "pentagon": {
+            "spent": 5,
+            "useful": 3,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 3,
+              "N": 0,
+              "U": 2
+            }
+          },
+          "nixon": {
+            "spent": 5,
+            "useful": 2,
+            "categories": {
+              "E": 0,
+              "C": 0,
+              "R": 2,
+              "N": 1,
+              "U": 2
+            }
+          }
+        },
+        "total": {
+          "spent": 15,
+          "useful": 5,
+          "categories": {
+            "E": 0,
+            "C": 0,
+            "R": 5,
+            "N": 2,
+            "U": 8
+          }
+        }
+      }
+    }
+  },
+  "further_evaluation": [
+    "row",
+    "structured"
+  ]
+}
