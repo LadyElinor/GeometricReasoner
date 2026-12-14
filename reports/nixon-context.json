@@ -1,0 +1,932 @@
+{
+  "source_hashes": {
+    "d1": "db708aeb2b8afc16c8d0c7e51dbd300e32c6628298b20a323434c536726f5615",
+    "d2": "d1bb82a465c22bde3bc32a89349891f45d913157cdd519f33c6f2f46f9389439",
+    "d3": "b24181d77393293dccd52578f79d029191ee182aad7e774f26077b8ede0e5951",
+    "d4": "dc032c1297e41582ff49be70437cfb2a65bcc09713bb1739f861a9c536d76e87",
+    "d5": "c15382e1bf5eaadc110b63576cd7b8e3505e47d0173fe8bd1528ca0088c6dd5d",
+    "d6": "572608103ba99fe325ec50ae4d115baa72d45334d6aa13d7b54306f5ba4d8094"
+  },
+  "phases": {
+    "early": {
+      "eligible": 29,
+      "complete": 27,
+      "links": {
+        "request_role": false,
+        "subpoena_to_direction": false,
+        "motion_to_claim": true,
+        "motion_to_denial": true,
+        "oral_and_opinion_denial": true,
+        "order_and_appeal": true,
+        "denial_and_stay": true
+      },
+      "single_role": {
+        "complete": 25,
+        "links": 3,
+        "coverage": 7
+      },
+      "coverage": {
+        "motion_denied": true,
+        "presumption_acknowledged": true,
+        "delivery_duty_with_return_date": true,
+        "conditional_stay": true,
+        "timely_appeal": true,
+        "affirmance": true,
+        "permission_subject_to_condition": true
+      },
+      "conflicts": [],
+      "modal_status": {
+        "d1:10086": "Unknown",
+        "d2:78570": "Unknown",
+        "d2:81040": "Unknown",
+        "d3:33032": "Unknown",
+        "d3:62754": "Unknown"
+      }
+    },
+    "statement_added": {
+      "eligible": 33,
+      "complete": 31,
+      "links": {
+        "request_role": false,
+        "subpoena_to_direction": false,
+        "motion_to_claim": true,
+        "motion_to_denial": true,
+        "oral_and_opinion_denial": true,
+        "order_and_appeal": true,
+        "denial_and_stay": true
+      },
+      "single_role": {
+        "complete": 29,
+        "links": 3,
+        "coverage": 8
+      },
+      "coverage": {
+        "motion_denied": true,
+        "presumption_acknowledged": true,
+        "delivery_duty_with_return_date": true,
+        "conditional_stay": true,
+        "timely_appeal": true,
+        "affirmance": true,
+        "limited_turnover_report": true,
+        "permission_subject_to_condition": true
+      },
+      "conflicts": [],
+      "modal_status": {
+        "d1:10086": "Unknown",
+        "d2:78570": "Unknown",
+        "d2:81040": "Unknown",
+        "d3:33032": "Unknown",
+        "d3:62754": "Unknown"
+      }
+    },
+    "testimony_added": {
+      "eligible": 35,
+      "complete": 32,
+      "links": {
+        "request_role": false,
+        "subpoena_to_direction": false,
+        "motion_to_claim": true,
+        "motion_to_denial": true,
+        "oral_and_opinion_denial": true,
+        "order_and_appeal": true,
+        "denial_and_stay": true
+      },
+      "single_role": {
+        "complete": 30,
+        "links": 3,
+        "coverage": 8
+      },
+      "coverage": {
+        "motion_denied": true,
+        "presumption_acknowledged": true,
+        "delivery_duty_with_return_date": true,
+        "conditional_stay": true,
+        "timely_appeal": true,
+        "affirmance": true,
+        "limited_turnover_report": true,
+        "permission_subject_to_condition": true
+      },
+      "conflicts": [],
+      "modal_status": {
+        "d1:10086": "Unknown",
+        "d2:78570": "Unknown",
+        "d2:81040": "Unknown",
+        "d3:33032": "Unknown",
+        "d3:62754": "Unknown"
+      }
+    },
+    "full": {
+      "eligible": 40,
+      "complete": 36,
+      "links": {
+        "request_role": false,
+        "subpoena_to_direction": false,
+        "motion_to_claim": true,
+        "motion_to_denial": true,
+        "oral_and_opinion_denial": true,
+        "order_and_appeal": true,
+        "denial_and_stay": true,
+        "same_production": false,
+        "later_account_of_denial": true
+      },
+      "single_role": {
+        "complete": 32,
+        "links": 4,
+        "coverage": 8
+      },
+      "coverage": {
+        "motion_denied": true,
+        "presumption_acknowledged": true,
+        "delivery_duty_with_return_date": true,
+        "conditional_stay": true,
+        "timely_appeal": true,
+        "affirmance": true,
+        "limited_turnover_report": true,
+        "copying_report": true,
+        "permission_subject_to_condition": true
+      },
+      "conflicts": [],
+      "modal_status": {
+        "d1:10086": "Unknown",
+        "d2:78570": "Unknown",
+        "d2:81040": "Unknown",
+        "d3:33032": "Unknown",
+        "d3:62754": "Unknown",
+        "d6:38529": "Unknown"
+      }
+    },
+    "without_opinion": {
+      "eligible": 26,
+      "complete": 22,
+      "links": {
+        "request_role": false,
+        "same_production": false,
+        "later_account_of_denial": true
+      },
+      "single_role": {
+        "complete": 19,
+        "links": 1,
+        "coverage": 5
+      },
+      "coverage": {
+        "motion_denied": true,
+        "presumption_acknowledged": true,
+        "delivery_duty_with_return_date": true,
+        "conditional_stay": true,
+        "limited_turnover_report": true,
+        "copying_report": true
+      },
+      "conflicts": [],
+      "modal_status": {
+        "d1:10086": "Unknown",
+        "d2:78570": "Unknown",
+        "d2:81040": "Unknown",
+        "d6:38529": "Unknown"
+      }
+    },
+    "without_judicial_accounts": {
+      "eligible": 10,
+      "complete": 8,
+      "links": {},
+      "single_role": {
+        "complete": 8,
+        "links": 0,
+        "coverage": 2
+      },
+      "coverage": {
+        "motion_denied": true,
+        "limited_turnover_report": true
+      },
+      "conflicts": [],
+      "modal_status": {
+        "d2:78570": "Unknown",
+        "d2:81040": "Unknown"
+      }
+    },
+    "without_presidential_sources": {
+      "eligible": 34,
+      "complete": 31,
+      "links": {
+        "request_role": false,
+        "subpoena_to_direction": false,
+        "motion_to_claim": true,
+        "motion_to_denial": true,
+        "oral_and_opinion_denial": true,
+        "order_and_appeal": true,
+        "denial_and_stay": true,
+        "later_account_of_denial": true
+      },
+      "single_role": {
+        "complete": 27,
+        "links": 4,
+        "coverage": 8
+      },
+      "coverage": {
+        "motion_denied": true,
+        "presumption_acknowledged": true,
+        "delivery_duty_with_return_date": true,
+        "conditional_stay": true,
+        "timely_appeal": true,
+        "affirmance": true,
+        "limited_turnover_report": true,
+        "copying_report": true,
+        "permission_subject_to_condition": true
+      },
+      "conflicts": [],
+      "modal_status": {
+        "d1:10086": "Unknown",
+        "d2:78570": "Unknown",
+        "d2:81040": "Unknown",
+        "d3:33032": "Unknown",
+        "d3:62754": "Unknown",
+        "d6:38529": "Unknown"
+      }
+    }
+  },
+  "additional_mentions": {
+    "motion": {
+      "id": "d1:1158/object/1189",
+      "event": "d1:1158",
+      "source": "d1",
+      "sentence": [
+        1089,
+        1454
+      ],
+      "role": "object",
+      "kind": "coordinate",
+      "span": [
+        1189,
+        1195
+      ],
+      "name": "motion",
+      "head": "motion",
+      "group": [
+        "motion",
+        [
+          "Sing"
+        ],
+        [],
+        []
+      ],
+      "antecedent": null,
+      "purpose": []
+    },
+    "filed": {
+      "id": "d3:12542/object/12577",
+      "event": "d3:12542",
+      "source": "d3",
+      "sentence": [
+        12502,
+        12625
+      ],
+      "role": "object",
+      "kind": "coordinate",
+      "span": [
+        12577,
+        12583
+      ],
+      "name": "motion",
+      "head": "motion",
+      "group": [
+        "motion",
+        [
+          "Sing"
+        ],
+        [
+          "quash"
+        ],
+        [
+          "subpoena"
+        ]
+      ],
+      "antecedent": null,
+      "purpose": [
+        [
+          12587,
+          12592
+        ]
+      ]
+    },
+    "copying": {
+      "id": "d6:10135/object/10157",
+      "event": "d6:10135",
+      "source": "d6",
+      "sentence": [
+        10048,
+        10273
+      ],
+      "role": "object",
+      "kind": "participle",
+      "span": [
+        10157,
+        10170
+      ],
+      "name": "conversation",
+      "head": "conversation",
+      "group": [
+        "conversation",
+        [
+          "Plur"
+        ],
+        [],
+        []
+      ],
+      "antecedent": null,
+      "purpose": []
+    },
+    "admission": {
+      "id": "d6:10932/object/10921",
+      "event": "d6:10932",
+      "source": "d6",
+      "sentence": [
+        10845,
+        10955
+      ],
+      "role": "object",
+      "kind": "partitive",
+      "span": [
+        10907,
+        10926
+      ],
+      "name": "copy a series tape",
+      "head": "tape",
+      "group": [
+        "copy a series tape",
+        [
+          "Plur"
+        ],
+        [],
+        []
+      ],
+      "antecedent": null,
+      "purpose": []
+    }
+  },
+  "summary": {
+    "events": 6557,
+    "propositions": 6548,
+    "repeated_groups": 611,
+    "bindings": 77
+  },
+  "link_endpoints": {
+    "request.actor": {
+      "id": "d1:259/actor/250",
+      "event": "d1:259",
+      "source": "d1",
+      "sentence": [
+        207,
+        521
+      ],
+      "role": "actor",
+      "kind": "direct",
+      "span": [
+        226,
+        258
+      ],
+      "name": "special prosecutor leon jaworski",
+      "head": "jaworski",
+      "group": [
+        "special prosecutor leon jaworski",
+        [
+          "Sing"
+        ],
+        [],
+        []
+      ],
+      "antecedent": null,
+      "purpose": []
+    },
+    "oral_request.actor": null,
+    "issue.object": {
+      "id": "d3:11795/object/11785",
+      "event": "d3:11795",
+      "source": "d3",
+      "sentence": [
+        11667,
+        11914
+      ],
+      "role": "object",
+      "kind": "direct",
+      "span": [
+        11770,
+        11790
+      ],
+      "name": "subpoena duce tecum",
+      "head": "tecum",
+      "group": [
+        "subpoena duce tecum",
+        [
+          "Sing"
+        ],
+        [],
+        []
+      ],
+      "antecedent": null,
+      "purpose": []
+    },
+    "direct.actor": {
+      "id": "d3:8172/actor/8163",
+      "event": "d3:8172",
+      "source": "d3",
+      "sentence": [
+        8159,
+        8298
+      ],
+      "role": "actor",
+      "kind": "direct",
+      "span": [
+        8163,
+        8171
+      ],
+      "name": "subpoena",
+      "head": "subpoena",
+      "group": [
+        "subpoena",
+        [
+          "Sing"
+        ],
+        [],
+        []
+      ],
+      "antecedent": null,
+      "purpose": []
+    },
+    "filed.object": {
+      "id": "d3:12542/object/12577",
+      "event": "d3:12542",
+      "source": "d3",
+      "sentence": [
+        12502,
+        12625
+      ],
+      "role": "object",
+      "kind": "coordinate",
+      "span": [
+        12577,
+        12583
+      ],
+      "name": "motion",
+      "head": "motion",
+      "group": [
+        "motion",
+        [
+          "Sing"
+        ],
+        [
+          "quash"
+        ],
+        [
+          "subpoena"
+        ]
+      ],
+      "antecedent": null,
+      "purpose": [
+        [
+          12587,
+          12592
+        ]
+      ]
+    },
+    "privilege_claim.object": {
+      "id": "d3:12642/object/12631",
+      "event": "d3:12642",
+      "source": "d3",
+      "sentence": [
+        12626,
+        12685
+      ],
+      "role": "object",
+      "kind": "direct",
+      "span": [
+        12631,
+        12637
+      ],
+      "name": "motion",
+      "head": "motion",
+      "group": [
+        "motion",
+        [
+          "Sing"
+        ],
+        [
+          "quash"
+        ],
+        [
+          "subpoena"
+        ]
+      ],
+      "antecedent": "d3:12542/object/12577",
+      "purpose": []
+    },
+    "denial.object": {
+      "id": "d3:12978/object/12989",
+      "event": "d3:12978",
+      "source": "d3",
+      "sentence": [
+        12942,
+        13058
+      ],
+      "role": "object",
+      "kind": "direct",
+      "span": [
+        12989,
+        12995
+      ],
+      "name": "motion",
+      "head": "motion",
+      "group": [
+        "motion",
+        [
+          "Sing"
+        ],
+        [
+          "quash"
+        ],
+        [
+          "subpoena"
+        ]
+      ],
+      "antecedent": "d3:12642/object/12631",
+      "purpose": [
+        [
+          12999,
+          13004
+        ]
+      ]
+    },
+    "oral_denial.actor": {
+      "id": "d2:8865/actor/8859",
+      "event": "d2:8865",
+      "source": "d2",
+      "sentence": [
+        8846,
+        8941
+      ],
+      "role": "actor",
+      "kind": "direct",
+      "span": [
+        8850,
+        8864
+      ],
+      "name": "district court",
+      "head": "court",
+      "group": [
+        "district court",
+        [
+          "Sing"
+        ],
+        [],
+        []
+      ],
+      "antecedent": null,
+      "purpose": []
+    },
+    "denial.actor": {
+      "id": "d3:12978/actor/12972",
+      "event": "d3:12978",
+      "source": "d3",
+      "sentence": [
+        12942,
+        13058
+      ],
+      "role": "actor",
+      "kind": "direct",
+      "span": [
+        12963,
+        12977
+      ],
+      "name": "district court",
+      "head": "court",
+      "group": [
+        "district court",
+        [
+          "Sing"
+        ],
+        [],
+        []
+      ],
+      "antecedent": null,
+      "purpose": []
+    },
+    "delivery_duty.actor": {
+      "id": "d1:9530/actor/9336",
+      "event": "d1:9530",
+      "source": "d1",
+      "sentence": [
+        9130,
+        10131
+      ],
+      "role": "actor",
+      "kind": "direct",
+      "span": [
+        9336,
+        9345
+      ],
+      "name": "president",
+      "head": "president",
+      "group": [
+        "president",
+        [
+          "Sing"
+        ],
+        [],
+        []
+      ],
+      "antecedent": null,
+      "purpose": []
+    },
+    "appeal.actor": {
+      "id": "d3:15622/actor/15612",
+      "event": "d3:15622",
+      "source": "d3",
+      "sentence": [
+        15591,
+        15875
+      ],
+      "role": "actor",
+      "kind": "direct",
+      "span": [
+        15612,
+        15621
+      ],
+      "name": "president",
+      "head": "president",
+      "group": [
+        "president",
+        [
+          "Sing"
+        ],
+        [],
+        []
+      ],
+      "antecedent": null,
+      "purpose": []
+    },
+    "stay.actor": {
+      "id": "d3:15374/actor/15368",
+      "event": "d3:15374",
+      "source": "d3",
+      "sentence": [
+        15355,
+        15475
+      ],
+      "role": "actor",
+      "kind": "direct",
+      "span": [
+        15359,
+        15373
+      ],
+      "name": "district court",
+      "head": "court",
+      "group": [
+        "district court",
+        [
+          "Sing"
+        ],
+        [],
+        []
+      ],
+      "antecedent": null,
+      "purpose": []
+    },
+    "turnover.object": {
+      "id": "d4:218/object/234",
+      "event": "d4:218",
+      "source": "d4",
+      "sentence": [
+        206,
+        350
+      ],
+      "role": "object",
+      "kind": "direct",
+      "span": [
+        234,
+        239
+      ],
+      "name": "tape",
+      "head": "tape",
+      "group": [
+        "tape",
+        [
+          "Plur"
+        ],
+        [],
+        []
+      ],
+      "antecedent": null,
+      "purpose": []
+    },
+    "later_turnover.object": {
+      "id": "d6:8047/object/8036",
+      "event": "d6:8047",
+      "source": "d6",
+      "sentence": [
+        7988,
+        8676
+      ],
+      "role": "object",
+      "kind": "direct",
+      "span": [
+        8025,
+        8041
+      ],
+      "name": "subpoena tape",
+      "head": "tape",
+      "group": [
+        "subpoena tape",
+        [
+          "Plur"
+        ],
+        [],
+        []
+      ],
+      "antecedent": null,
+      "purpose": []
+    },
+    "later_denial.actor": {
+      "id": "d6:7767/actor/7761",
+      "event": "d6:7767",
+      "source": "d6",
+      "sentence": [
+        7748,
+        7804
+      ],
+      "role": "actor",
+      "kind": "direct",
+      "span": [
+        7752,
+        7766
+      ],
+      "name": "district court",
+      "head": "court",
+      "group": [
+        "district court",
+        [
+          "Sing"
+        ],
+        [],
+        []
+      ],
+      "antecedent": null,
+      "purpose": []
+    }
+  },
+  "cross_document": [
+    [
+      {
+        "id": "d2:11869",
+        "span": [
+          11629,
+          11921
+        ],
+        "embedded": true,
+        "status": "Unknown"
+      },
+      {
+        "id": "d3:14087",
+        "span": [
+          13747,
+          14139
+        ],
+        "embedded": true,
+        "status": "Unknown"
+      }
+    ],
+    [
+      {
+        "id": "d2:30891",
+        "span": [
+          30718,
+          31158
+        ],
+        "embedded": true,
+        "status": "Unknown"
+      },
+      {
+        "id": "d3:26996",
+        "span": [
+          26720,
+          27262
+        ],
+        "embedded": true,
+        "status": "Unknown"
+      }
+    ]
+  ],
+  "prior_alerts": [
+    {
+      "same_proposition": false,
+      "spans": {
+        "d2:97169": {
+          "sentence": [
+            96822,
+            97324
+          ],
+          "parts": [
+            {
+              "role": "ccomp",
+              "root": [
+                97191,
+                97194
+              ],
+              "span": [
+                97174,
+                97226
+              ],
+              "digest": "9adacb77c5bde78cef845226d9d542d838bef7abb97442ce87fc38c468971d82"
+            }
+          ]
+        },
+        "d2:158284": {
+          "sentence": [
+            158187,
+            158447
+          ],
+          "parts": [
+            {
+              "role": "ccomp",
+              "root": [
+                158190,
+                158194
+              ],
+              "span": [
+                158187,
+                158263
+              ],
+              "digest": "6867ee2ccbadca778110d4e7e947887940082be84305b573a65949810a4da3bd"
+            },
+            {
+              "role": "ccomp",
+              "root": [
+                158429,
+                158433
+              ],
+              "span": [
+                158288,
+                158446
+              ],
+              "digest": "a85d1299e4cb08077fdc7ac5fbe3aeaaad1efeef9744b244b207f45828eb7f46"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "same_proposition": false,
+      "spans": {
+        "d2:84050": {
+          "sentence": [
+            84031,
+            84086
+          ],
+          "parts": [
+            {
+              "role": "intj",
+              "root": [
+                84031,
+                84035
+              ],
+              "span": [
+                84031,
+                84035
+              ],
+              "digest": "4662810bdc16a608c83d6602c70f727562102090c59da87a0f8cbe6648294a92"
+            },
+            {
+              "role": "ccomp",
+              "root": [
+                84053,
+                84055
+              ],
+              "span": [
+                84053,
+                84085
+              ],
+              "digest": "2864607c7adefd68895db2bc123e79fbc19bde0e3dfebb02a5d920d96c79c45a"
+            }
+          ]
+        },
+        "d6:3143": {
+          "sentence": [
+            3125,
+            3366
+          ],
+          "parts": [
+            {
+              "role": "ccomp",
+              "root": [
+                3176,
+                3185
+              ],
+              "span": [
+                3150,
+                3365
+              ],
+              "digest": "3cd90b24d2cdd02677bd10b42a48c3c3d314dc4ff3fcdba8c1d0d731605913e9"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

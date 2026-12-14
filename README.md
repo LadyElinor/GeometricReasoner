@@ -16,6 +16,8 @@ On **128 new pairs of controlled questions**, this model got both answers right 
 
 [Conditional reasoning follow-up](docs/conditional.md) recovered both labeled dependencies after the errors were known. It still leaves the historical compliance window open. The report separates text matches, rule applicability and time remaining.
 
+[Contextual identity and proposition preservation](docs/context.md) follows separately named items across sentences and keeps the content of reported statements in the graph. The Nixon report shows the original scores alongside an expanded measure for multiple participants.
+
 ## Run it
 
 Use Python 3.11 or newer from this checkout. The reasoner and its tests need only the standard library.
