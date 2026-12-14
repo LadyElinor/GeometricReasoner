@@ -24,6 +24,8 @@ On **128 new pairs of controlled questions**, this model got both answers right 
 
 [Participant resolution and attribution](docs/attribution.md) tests name links and signatures against two State Department volumes and quotation speakers against independent annotations. The optional review command preserves ambiguous spellings and reported claims as candidates.
 
+[Identity review with equal weight per person](docs/identity.md) compares date, position, neighboring names and document context across four historical volumes. The two fresh volumes show that detecting repeated names accounts for most of the gain.
+
 ## Run it
 
 Use Python 3.11 or newer from this checkout. The reasoner and its tests need only the standard library.

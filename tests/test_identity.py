@@ -95,3 +95,49 @@ class TemporalReview(unittest.TestCase):
         self.assertEqual(analyze([*docs, unknown], through=date(2024, 5, 2)), analyze(docs[:2]))
         self.assertEqual(graph["dates"]["c"]["span"], [0, 10])
         self.assertTrue(graph["review_only"])
+
+    def test_review_includes_both_possible_people(self):
+        from discovery.review.attribution import with_attribution
+        records = json.loads((ROOT / "examples/identity.json").read_text())
+        texts = {r["id"]: r["text"] for r in records}
+        origins = {r["id"]: r["origin"] for r in records}
+        event = {"id": "c:27", "source": "c", "verb": [27, 32]}
+        pair = {"left": event, "right": event, "veto": "modal"}
+        overlay, = with_attribution([pair], texts, origins, identity=True)
+        self.assertNotIn("attribution", event)
+        self.assertEqual(overlay["veto"], "modal")
+        people = overlay["left"]["attribution"]["mentions"]
+        decision = people["c:20:26"]["identity"]
+        self.assertEqual(decision["key"], "name:ben morgan")
+        self.assertEqual({people[o["via"]]["source"] for o in decision["options"]}, {"a", "b"})
+
+
+class IndependentReceipts(unittest.TestCase):
+    def test_saved_scores_recount_individuals(self):
+        from hashlib import sha256
+
+        from discovery.transfer.identity_eval import HERE, LOCKS, OUT, SOURCES
+        for path, expected in LOCKS.items():
+            self.assertEqual(sha256((HERE.parent / path).read_bytes()).hexdigest(), expected)
+        for case, inputs in SOURCES.items():
+            r = json.loads((OUT / f"{case}.json").read_text())
+            self.assertEqual(r["inputs"], inputs)
+            self.assertEqual(r["code"], LOCKS)
+            self.assertTrue(r["withdrawal_verified"] and r["restoration_verified"])
+            for arm in ("previous", "detection", "context", "combined"):
+                rows = {k: v[arm] for k, v in r["people"].items()}
+                total = sum(v["wrong"] for v in rows.values())
+                self.assertEqual(total % 2, 0)
+                self.assertEqual(summary(rows, total // 2), r["scores"][arm])
+                for x in rows.values():
+                    if x["gold"]:
+                        self.assertAlmostEqual(x["f1"], 2*x["correct"] /
+                                               (x["gold"] + x["correct"] + x["wrong"]))
+                    else:
+                        self.assertIsNone(x["f1"])
+
+    def test_reference_collision_preserves_both_ids(self):
+        from discovery.transfer.label_audit import collisions
+        records = [{"id": "d", "text": "Alex Lee met Alex Lee."}]
+        gold = {"d": [{"span": [0, 8], "person": "#1"}, {"span": [13, 21], "person": "#2"}]}
+        self.assertEqual(set(collisions(records, gold)["alex lee"]), {"#1", "#2"})

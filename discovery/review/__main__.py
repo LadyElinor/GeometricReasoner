@@ -19,6 +19,8 @@ def main():
     p.add_argument("--case-dir", type=Path, help="optional local SAP CASE checkpoint")
     p.add_argument("--header-only", action="store_true", help="disable context rows for SAP CASE")
     p.add_argument("--attribution", action="store_true", help="include source-bound people and speech")
+    p.add_argument("--identity", action="store_true",
+                   help="also trace contextual identity options and their witnesses")
     args = p.parse_args()
     if args.header_only and not args.case_dir:
         p.error("--header-only requires --case-dir")
@@ -32,9 +34,9 @@ def main():
         receipt, scores = rank(graph, texts, vectors("lg"), args.seed)
         receipt["backend"] = "en_core_web_lg 3.8.0"
     pairs = review(graph, texts, scores, args.method, args.limit)
-    if args.attribution:
+    if args.attribution or args.identity:
         from .attribution import with_attribution
-        pairs = with_attribution(pairs, texts, graph["origins"])
+        pairs = with_attribution(pairs, texts, graph["origins"], identity=args.identity)
     print(json.dumps({**receipt, "method": args.method, "review_only": True,
                       "pairs": pairs}, indent=2))
 

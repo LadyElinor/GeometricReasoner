@@ -1,0 +1,6 @@
+[
+  {"id":"a","origin":"first","text":"January 1, 2020.\nDirector Alice Morgan arrived."},
+  {"id":"b","origin":"second","text":"May 2, 2024.\nDirector Ben Morgan arrived."},
+  {"id":"c","origin":"third","text":"May 6, 2024.\nDirector Morgan approved the plan."},
+  {"id":"d","origin":"fourth","text":"January 6, 2020.\nDirector Morgan rejected the plan."}
+]

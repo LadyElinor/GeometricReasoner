@@ -1,0 +1,161 @@
+{
+  "china": {
+    "collisions": {
+      "jimmy carter": {
+        "#p_CJE3_1": [
+          [
+            "d005",
+            51,
+            63
+          ]
+        ],
+        "#p_CJE_1": [
+          [
+            "d041",
+            56,
+            68
+          ],
+          [
+            "d043",
+            4061,
+            4073
+          ],
+          [
+            "d066",
+            137,
+            149
+          ]
+        ]
+      }
+    },
+    "excluded_from_scoring": [
+      "#p_CJE3_1",
+      "#p_CJE_1"
+    ],
+    "scores": {
+      "previous": {
+        "eligible": 77,
+        "gold": 66396,
+        "correct": 47293,
+        "wrong": 385,
+        "wrong_singleton_ends": 0,
+        "macro_f1": 0.69053206,
+        "macro_recall": 0.64356476,
+        "pair_f1": 0.82916353
+      },
+      "detection": {
+        "eligible": 77,
+        "gold": 66396,
+        "correct": 48361,
+        "wrong": 385,
+        "wrong_singleton_ends": 0,
+        "macro_f1": 0.76591287,
+        "macro_recall": 0.72073493,
+        "pair_f1": 0.84002362
+      },
+      "context": {
+        "eligible": 77,
+        "gold": 66396,
+        "correct": 45638,
+        "wrong": 65,
+        "wrong_singleton_ends": 0,
+        "macro_f1": 0.6980859,
+        "macro_recall": 0.64995117,
+        "pair_f1": 0.81424455
+      },
+      "combined": {
+        "eligible": 77,
+        "gold": 66396,
+        "correct": 46710,
+        "wrong": 65,
+        "wrong_singleton_ends": 0,
+        "macro_f1": 0.77346202,
+        "macro_recall": 0.72712317,
+        "pair_f1": 0.82547649
+      },
+      "without_spelling": {
+        "eligible": 77,
+        "gold": 66396,
+        "correct": 25436,
+        "wrong": 65,
+        "wrong_singleton_ends": 0,
+        "macro_f1": 0.50533181,
+        "macro_recall": 0.47208254,
+        "pair_f1": 0.55357629
+      },
+      "without_fallback": {
+        "eligible": 77,
+        "gold": 66396,
+        "correct": 32376,
+        "wrong": 65,
+        "wrong_singleton_ends": 0,
+        "macro_f1": 0.75242105,
+        "macro_recall": 0.70367821,
+        "pair_f1": 0.65513927
+      },
+      "without_time": {
+        "eligible": 77,
+        "gold": 66396,
+        "correct": 46612,
+        "wrong": 65,
+        "wrong_singleton_ends": 0,
+        "macro_f1": 0.77348614,
+        "macro_recall": 0.72717403,
+        "pair_f1": 0.82445854
+      },
+      "without_position": {
+        "eligible": 77,
+        "gold": 66396,
+        "correct": 46670,
+        "wrong": 432,
+        "wrong_singleton_ends": 0,
+        "macro_f1": 0.76999885,
+        "macro_recall": 0.72628253,
+        "pair_f1": 0.82239335
+      },
+      "without_participants": {
+        "eligible": 77,
+        "gold": 66396,
+        "correct": 48981,
+        "wrong": 83,
+        "wrong_singleton_ends": 0,
+        "macro_f1": 0.77160833,
+        "macro_recall": 0.72631868,
+        "pair_f1": 0.84844968
+      },
+      "without_document": {
+        "eligible": 77,
+        "gold": 66396,
+        "correct": 49203,
+        "wrong": 78,
+        "wrong_singleton_ends": 0,
+        "macro_f1": 0.77320903,
+        "macro_recall": 0.72921119,
+        "pair_f1": 0.85069634
+      }
+    },
+    "versus_previous": {
+      "higher": 18,
+      "lower": 5,
+      "unchanged": 54,
+      "largest_gain": "#p_JDC_1",
+      "macro_gain_excluding_largest": 0.07086324
+    },
+    "versus_detection": {
+      "higher": 8,
+      "lower": 5,
+      "unchanged": 64,
+      "largest_gain": "#p_BGGS_1",
+      "macro_gain_excluding_largest": 0.0037417
+    }
+  },
+  "economy": {
+    "collisions": {}
+  },
+  "energy": {
+    "collisions": {}
+  },
+  "panama": {
+    "collisions": {}
+  }
+}
