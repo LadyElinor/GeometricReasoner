@@ -8,6 +8,8 @@ On **128 new pairs of controlled questions**, this model got both answers right 
 
 [Shared semantic layer](docs/semantics.md) tracks who said or did what, which authority applied, what time was available and which outcomes remain open. It includes a runnable packet and a comparison across both historical cases.
 
+[Typed relational coherence](docs/realizability.md) adds an explicit finite joint-feasibility checker separate from evidence closure and identity extraction.
+
 [Challenger launch decision](docs/challenger.md) runs a hand-coded historical case with source withdrawals, timed escalation and a reopened finding. [Extract the evidence from NASA records](docs/extraction.md) and compare it with both versions of the hand-coded case.
 
 [Pentagon Papers transfer experiment](docs/pentagon.md) compares 40 frozen targets with the unchanged reader and an adapted legal reader. It includes extraction failures, source withdrawals and wording controls.
