@@ -97,3 +97,9 @@ python -m verification.replay --show conflict --index 3
 [Reproduction instructions](docs/results.md#reproduce-the-run) include live Phase 4b inference, the external curriculum, the original scorer and a separate QSD check of the labels.
 
 See [dated evidence and control ancestry](docs/ancestry.md) for a review-only comparison of declared roots and unresolved ancestry.
+
+## Reconstructing consequential decisions
+
+[Review standard and worked example](DECISION_REVIEW.md) · [Offline evidence check](decision_review.py)
+
+Encode the hearing as a report about the original claim. Keep distinct edges for advice, receipt, consideration and causal influence. Test whether deleting the shared origin changes the query answer.
