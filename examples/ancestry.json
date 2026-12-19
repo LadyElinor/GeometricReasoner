@@ -1,0 +1,13 @@
+{
+  "through": "2026-12-18",
+  "pair": ["report-a", "report-b"],
+  "evidence": [
+    {"id":"report-a","admitted":"2026-12-18","parents":["wire-copy"],"root":null,"complete":true,"basis":"synthetic:report-a"},
+    {"id":"report-b","admitted":"2026-12-18","parents":["wire-copy"],"root":null,"complete":true,"basis":"synthetic:report-b"},
+    {"id":"wire-copy","admitted":"2026-12-18","parents":[],"root":"original-wire","complete":true,"basis":"synthetic:wire-copy"}
+  ],
+  "control": [
+    {"id":"report-a","admitted":"2026-12-18","parents":[],"root":"publisher-a","complete":true,"basis":"synthetic:publisher-a"},
+    {"id":"report-b","admitted":"2026-12-18","parents":[],"root":"publisher-b","complete":false,"basis":"synthetic:publisher-b"}
+  ]
+}

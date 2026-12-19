@@ -1,0 +1,74 @@
+{
+  "control": {
+    "independence_established": false,
+    "left": {
+      "bases": [
+        [
+          "report-a",
+          "synthetic:publisher-a"
+        ]
+      ],
+      "roots": [
+        "publisher-a"
+      ],
+      "unresolved": []
+    },
+    "review_only": true,
+    "right": {
+      "bases": [
+        [
+          "report-b",
+          "synthetic:publisher-b"
+        ]
+      ],
+      "roots": [
+        "publisher-b"
+      ],
+      "unresolved": [
+        "incomplete:report-b"
+      ]
+    },
+    "shared": [],
+    "verdict": "unresolved"
+  },
+  "evidence": {
+    "independence_established": false,
+    "left": {
+      "bases": [
+        [
+          "report-a",
+          "synthetic:report-a"
+        ],
+        [
+          "wire-copy",
+          "synthetic:wire-copy"
+        ]
+      ],
+      "roots": [
+        "original-wire"
+      ],
+      "unresolved": []
+    },
+    "review_only": true,
+    "right": {
+      "bases": [
+        [
+          "report-b",
+          "synthetic:report-b"
+        ],
+        [
+          "wire-copy",
+          "synthetic:wire-copy"
+        ]
+      ],
+      "roots": [
+        "original-wire"
+      ],
+      "unresolved": []
+    },
+    "shared": [
+      "original-wire"
+    ],
+    "verdict": "shared-declared-root"
+  }
+}
