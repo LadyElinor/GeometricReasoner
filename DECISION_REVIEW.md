@@ -46,7 +46,10 @@ Use **documented** for a record of the stated act, **corroborated** for independ
 
 Run `python3 decision_review.py --test` and `python3 decision_review.py --example` from the project root. The example is synthetic. Copy its JSON to a working file, edit it and run `python3 decision_review.py path/to/file.json`. Use one case per file. Times are inclusive integer intervals on one clock or null. A source origin identifies the underlying witness or observation, even across publications.
 
-The checker groups exact propositions, counts declared origins, preserves conflicting reports and tests whether receipt could precede a decision. Its labels describe supplied reports. Human reviewers must verify authenticity, actual independence, causation, authority and remedy. This exercise runs separately from production decisions and formal proofs.
+The checker groups exact propositions, counts declared origins, preserves conflicting reports and tests whether receipt could precede a decision. Its labels describe supplied reports. Human reviewers must verify authenticity, actual independence, causation, authority and remedy. The project command `python3 -m geometric_reasoner review-evidence packet.json` reads the same packet. Review mode performs no domain action and grants no permission. The timing result applies to one delivery and decision per packet. Duplicate JSON fields are rejected.
+
+[Lean model](formal/Local.lean) — Repeating a known claim and origin leaves support unchanged. Withdrawal leaves support exactly when some other origin supports that claim. Distinct labels do not certify independence. These theorems concern the model. They do not verify the Python parser.
+
 
 ## Historical calibration
 

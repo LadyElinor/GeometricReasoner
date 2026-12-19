@@ -116,3 +116,28 @@ theorem independent_shift {p : V → Rat} (ok : Fits Edge p)
 
 end Displacement
 end GeometricReasoner
+
+namespace GeometricReasoner.DecisionReview
+
+/-- Origin labels are supplied by a curator. Reprints share a label. -/
+def Supported (rows : List (Nat × Nat)) (claim origin : Nat) :=
+  (claim, origin) ∈ rows
+
+theorem duplicate_invariant (rows : List (Nat × Nat)) (r : Nat × Nat)
+    (known : r ∈ rows) (c o : Nat) :
+    Supported (r :: rows) c o ↔ Supported rows c o := by
+  simp only [Supported, List.mem_cons]
+  constructor
+  · rintro (h | h)
+    · exact h.symm ▸ known
+    · exact h
+  · exact Or.inr
+
+theorem survives_withdrawal (rows : List (Nat × Nat)) (c excluded : Nat) :
+    (∃ o, Supported (rows.filter (fun r => r.2 != excluded)) c o) ↔
+      ∃ o, Supported rows c o ∧ o ≠ excluded := by
+  simp [Supported, List.mem_filter]
+
+#print axioms duplicate_invariant
+#print axioms survives_withdrawal
+end GeometricReasoner.DecisionReview

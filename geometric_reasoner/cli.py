@@ -15,6 +15,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--checkpoint", type=Path, help="alternative validated weights")
     sub = parser.add_subparsers(dest="mode", required=True)
+    sub.add_parser("review-evidence", help="inspect a decision packet").add_argument("packet")
     ask = sub.add_parser("ask", help="controlled English")
     ask.add_argument("prompt")
     ask.add_argument("--policy", choices=["open", "minibench"], default="open")
@@ -32,6 +33,10 @@ def main():
     )
     args = parser.parse_args()
     try:
+        if args.mode == "review-evidence":
+            from .decision_review import read_review
+            print(json.dumps(read_review(args.packet), indent=2, sort_keys=True))
+            return 0
         model = load(args.checkpoint) if args.checkpoint else default_model()
         if args.mode == "ask":
             result = solve(

@@ -100,6 +100,11 @@ See [dated evidence and control ancestry](docs/ancestry.md) for a review-only co
 
 ## Reconstructing consequential decisions
 
-[Review standard and worked example](DECISION_REVIEW.md) · [Offline evidence check](decision_review.py)
+[Review standard and worked example](DECISION_REVIEW.md) · [Evidence check](decision_review.py)
+
+Run `python3 -m geometric_reasoner review-evidence packet.json` to inspect a case without executing it. Generate a sample with `python3 decision_review.py --example > packet.json`. See the guide for limits.
+
+[Lean model](formal/Local.lean) — Repeating a known claim and origin leaves support unchanged. Withdrawal leaves support exactly when some other origin supports that claim. Distinct labels do not certify independence. These theorems concern the model. They do not verify the Python parser.
+
 
 Encode the hearing as a report about the original claim. Keep distinct edges for advice, receipt, consideration and causal influence. Test whether deleting the shared origin changes the query answer.
