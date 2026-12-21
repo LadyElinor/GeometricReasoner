@@ -54,3 +54,21 @@ The checker groups exact propositions, counts declared origins, preserves confli
 ## Historical calibration
 
 In the [Senate hearing of February 7, 2013](https://www.govinfo.gov/content/pkg/CHRG-113shrg80718/html/CHRG-113shrg80718.htm), compare Senator Chambliss’s question about a cable with Brennan’s answer about advice. The answer supports opposition and consultation. It leaves transmission of the alleged cable unverified. Compare [Commission chapter 4](https://www.9-11commission.gov/report/911Report_Ch4.htm) with [notes 29–34](https://www.9-11commission.gov/report/911Report_Notes.htm). A dated field order cannot supply the date of a separate recommendation. These distinctions inform the exercise without deciding historical responsibility.
+
+## Dated ancestry-aware review (opt-in)
+
+Use `python -m geometric_reasoner review-evidence examples/decision-ancestry.json`.
+This derived example retains the exact evidence/control declarations in
+`examples/ancestry.json`: two declared reports have one shared evidence
+root, and one control chain remains incomplete. The new review includes
+dated report eligibility, separate ancestry diagnostics, typed propagated
+source withdrawals, and unresolved-survivor flags. Neither root disjointness
+nor common control establishes actual independence or causal influence.
+
+See [Relay Atlas intake contract](docs/relay-atlas-intake.md) for the sidecar
+format, output semantics, time boundaries, and limits. Packets without
+`ancestry` retain the original result; direct-label `without` remains available
+as a comparison, not as the propagated test. The separate
+[Lean specification](formal/DecisionAncestry.lean) models dated reachability,
+withdrawal, retained conflict and non-promotion; it does not prove the Python
+implementation or the truth of supplied declarations.

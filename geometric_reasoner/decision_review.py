@@ -45,6 +45,10 @@ def label(yes, no):
 def review(packet):
     if not isinstance(packet, dict) or not isinstance(packet.get("reports"), list):
         raise ValueError("Expected a case object with a report list")
+    dated = "ancestry" in packet
+    if dated:
+        from .decision_ancestry import attach, prepare
+        through, indices, admitted, excluded = prepare(packet)
     claims = packet["claims"]
     if not isinstance(claims, dict) or not claims:
         raise ValueError("Expected a nonempty claim map")
@@ -60,8 +64,10 @@ def review(packet):
         origin, locator = row["origin"], row["locator"]
         if not all(isinstance(x, str) and x.strip() for x in (origin, locator)):
             raise ValueError("Missing source origin or locator")
+        groups[row["claim"]][row["position"]]  # Validate excluded rows too.
+    for row in admitted if dated else packet["reports"]:
         bucket = groups[row["claim"]][row["position"]]
-        bucket.setdefault(origin.strip(), []).append(locator)
+        bucket.setdefault(row["origin"].strip(), []).append(row["locator"])
     findings = {}
     for key, records in groups.items():
         yes, no = set(records["supports"]), set(records["opposes"])
@@ -69,7 +75,10 @@ def review(packet):
                              origins=len(yes | no), status=label(yes, no),
                              without={x: label(yes - {x}, no - {x})
                                       for x in sorted(yes | no)})
-    return dict(timing=order(packet["receipt"], packet["decision"]), findings=findings)
+    result = dict(timing=order(packet["receipt"], packet["decision"]), findings=findings)
+    if dated:
+        result["ancestry_review"] = attach(findings, through, indices, admitted, excluded, label)
+    return result
 
 
 class EvidenceTests(unittest.TestCase):

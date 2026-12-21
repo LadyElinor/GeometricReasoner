@@ -1,0 +1,89 @@
+{
+  "claims": {
+    "observed": [
+      "reviewer",
+      "advised",
+      "chair"
+    ],
+    "inference": [
+      "warning",
+      "caused",
+      "delay"
+    ]
+  },
+  "reports": [
+    {
+      "claim": "observed",
+      "origin": "report-a",
+      "position": "supports",
+      "locator": "synthetic:report-a",
+      "admitted": "2026-12-18"
+    },
+    {
+      "claim": "observed",
+      "origin": "report-b",
+      "position": "supports",
+      "locator": "synthetic:report-b",
+      "admitted": "2026-12-18"
+    }
+  ],
+  "receipt": [
+    1,
+    1
+  ],
+  "decision": [
+    4,
+    4
+  ],
+  "ancestry": {
+    "through": "2026-12-18",
+    "evidence": [
+      {
+        "id": "report-a",
+        "admitted": "2026-12-18",
+        "parents": [
+          "wire-copy"
+        ],
+        "root": null,
+        "complete": true,
+        "basis": "synthetic:report-a"
+      },
+      {
+        "id": "report-b",
+        "admitted": "2026-12-18",
+        "parents": [
+          "wire-copy"
+        ],
+        "root": null,
+        "complete": true,
+        "basis": "synthetic:report-b"
+      },
+      {
+        "id": "wire-copy",
+        "admitted": "2026-12-18",
+        "parents": [],
+        "root": "original-wire",
+        "complete": true,
+        "basis": "synthetic:wire-copy"
+      }
+    ],
+    "control": [
+      {
+        "id": "report-a",
+        "admitted": "2026-12-18",
+        "parents": [],
+        "root": "publisher-a",
+        "complete": true,
+        "basis": "synthetic:publisher-a"
+      },
+      {
+        "id": "report-b",
+        "admitted": "2026-12-18",
+        "parents": [],
+        "root": "publisher-b",
+        "complete": false,
+        "basis": "synthetic:publisher-b"
+      }
+    ]
+  }
+}
