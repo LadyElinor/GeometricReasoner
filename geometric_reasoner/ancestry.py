@@ -34,38 +34,56 @@ def record(raw):
                   raw["root"],raw["complete"],raw["basis"])
 
 
+class AncestryIndex:
+    """Index declarations once; walk only edges known by the review cutoff."""
+
+    def __init__(self, records):
+        self.index = {}
+        for item in records:
+            if item.identifier in self.index:
+                raise ValueError("duplicate ancestry record")
+            self.index[item.identifier] = item
+
+    def trace(self, subject, through):
+        roots, unresolved, visited, active, bases = set(), set(), set(), set(), set()
+        # The explicit stack also handles deep forwarding chains without recursion.
+        stack = [(subject, False)]
+        while stack:
+            identifier, leaving = stack.pop()
+            if leaving:
+                active.remove(identifier)
+                continue
+            if identifier in active:
+                unresolved.add("cycle:" + identifier)
+                continue
+            if identifier in visited:
+                continue
+            visited.add(identifier)
+            r = self.index.get(identifier)
+            if r is None or r.admitted > through:
+                unresolved.add("unavailable:" + identifier)
+                continue
+            active.add(identifier)
+            bases.add((identifier, r.basis))
+            if not r.complete:
+                unresolved.add("incomplete:" + identifier)
+            if r.root is not None:
+                roots.add(r.root)
+            elif not r.parents:
+                unresolved.add("root-unknown:" + identifier)
+            stack.append((identifier, True))
+            stack.extend((parent, False) for parent in reversed(r.parents))
+        return {"roots": sorted(roots), "unresolved": sorted(unresolved),
+                "bases": [list(x) for x in sorted(bases)],
+                # Includes known references to unavailable parents, NOT their
+                # undisclosed ancestry or roots. IDs and root labels are typed.
+                "nodes": sorted(visited)}
+
+
 def trace(records, subject, through):
-    index={}
-    for item in records:
-        if item.identifier in index:
-            raise ValueError("duplicate ancestry record")
-        index[item.identifier]=item
-    roots, unresolved, visited, active, bases=set(),set(),set(),set(),set()
-    def walk(identifier):
-        if identifier in active:
-            unresolved.add("cycle:"+identifier)
-            return
-        if identifier in visited:
-            return
-        visited.add(identifier)
-        r=index.get(identifier)
-        if r is None or r.admitted>through:
-            unresolved.add("unavailable:"+identifier)
-            return
-        active.add(identifier)
-        bases.add((identifier,r.basis))
-        if not r.complete:
-            unresolved.add("incomplete:"+identifier)
-        if r.root is not None:
-            roots.add(r.root)
-        elif not r.parents:
-            unresolved.add("root-unknown:"+identifier)
-        for parent in r.parents:
-            walk(parent)
-        active.remove(identifier)
-    walk(subject)
-    return {"roots":sorted(roots),"unresolved":sorted(unresolved),
-            "bases":[list(x) for x in sorted(bases)]}
+    result = AncestryIndex(records).trace(subject, through)
+    del result["nodes"]  # Preserve the standalone public result contract.
+    return result
 
 
 def compare(records, left, right, through):

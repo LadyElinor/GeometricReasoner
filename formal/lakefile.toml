@@ -1,0 +1,9 @@
+name = "geometric_reasoner_formal"
+version = "0.1.0"
+defaultTargets = ["Local", "DecisionAncestry"]
+
+[[lean_lib]]
+name = "Local"
+
+[[lean_lib]]
+name = "DecisionAncestry"
