@@ -23,11 +23,11 @@ theorem reach_monotone {edges : DatedEdge} {early late a b : Nat}
   | step edge admitted _ ih => exact .step edge (Nat.le_trans admitted le) ih
 
 theorem reach_transitive {edges : DatedEdge} {cutoff a b c : Nat}
-    (ab : Reach edges cutoff a b) (bc : Reach edges cutoff b c) :
+    (ab : Reach edges cutoff a b) : Reach edges cutoff b c →
     Reach edges cutoff a c := by
   induction ab with
-  | self _ => exact bc
-  | step edge admitted _ ih => exact .step edge admitted ih
+  | self _ => exact fun bc => bc
+  | step edge admitted _ ih => exact fun bc => .step edge admitted (ih bc)
 
 inductive Target where
   | node : Node → Target
